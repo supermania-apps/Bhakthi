@@ -1,1 +1,14 @@
-[{"id":"gayatri","title":"Gayatri Mantra","kn":"ಗಾಯತ್ರೀ ಮಂತ್ರ","dv":"गायत्री मन्त्रः","group":"Devi","file":"gayatri.json"}]
+{"deities":[
+{"id":"ganesha","kn":"ಗಣೇಶ","en":"Ganesha"},
+{"id":"gayatri","kn":"ಗಾಯತ್ರಿ","en":"Gayatri"},
+{"id":"devi","kn":"ದೇವಿ","en":"Devi"},
+{"id":"lakshmi","kn":"ಲಕ್ಷ್ಮೀ","en":"Lakshmi"},
+{"id":"saraswati","kn":"ಸರಸ್ವತಿ","en":"Saraswati"},
+{"id":"vishnu","kn":"ವಿಷ್ಣು","en":"Vishnu"},
+{"id":"srinivasa","kn":"ಶ್ರೀನಿವಾಸ","en":"Srinivasa"},
+{"id":"narasimha","kn":"ನರಸಿಂಹ","en":"Narasimha"},
+{"id":"rama","kn":"ಶ್ರೀರಾಮ","en":"Rama"},
+{"id":"krishna","kn":"ಶ್ರೀಕೃಷ್ಣ","en":"Krishna"},
+{"id":"anjaneya","kn":"ಆಂಜನೇಯ","en":"Anjaneya"},
+{"id":"eshwara","kn":"ಈಶ್ವರ","en":"Eshwara"}],
+"stotras":[{"id":"gayatri","title":"Gayatri Mantra","kn":"ಗಾಯತ್ರೀ ಮಂತ್ರ","dv":"गायत्री मन्त्रः","deity":"gayatri","file":"gayatri.json"}]}
