@@ -1,0 +1,25 @@
+:root{--fs:26px;--lh:1.9;--ac:#7a1f2b;--bd:rgba(0,0,0,.36)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1a1a1a;font:17px/1.5 "Noto Sans Kannada","Noto Sans Devanagari",system-ui,sans-serif}
+body.b #verses{font-weight:700}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid var(--bd)}
+h1{flex:1;margin:0;font-size:20px;color:var(--ac)}
+button{font:inherit;padding:8px 14px;background:#fff;color:var(--ac);border:1px solid var(--bd);border-radius:8px}
+button.on{background:var(--ac);color:#fff}
+.dots{display:flex;flex-direction:column;gap:4px;padding:10px 14px}.dots i{width:5px;height:5px;border-radius:50%;background:var(--ac)}
+#menu{position:fixed;top:56px;right:8px;z-index:9;width:min(340px,94vw);background:#fff;border:1px solid var(--bd);border-radius:10px;padding:6px 14px;max-height:80vh;overflow:auto}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.12)}.row:last-child{border:0}
+.row span button{padding:6px 9px;margin-left:4px;font-size:15px}.row input[type=range]{width:55%}
+main{padding:12px 14px 110px}
+#q{width:100%;padding:12px;font:inherit;border:1px solid var(--bd);border-radius:8px;margin-bottom:8px}
+h2{font-size:16px;margin:18px 0 6px;color:var(--ac)}
+.it{display:block;width:100%;text-align:left;margin:0 0 8px;padding:14px;color:#1a1a1a}
+#verses .v{padding:10px 8px;border-left:4px solid transparent;border-bottom:1px solid rgba(0,0,0,.12)}
+#verses .v.cur{border-left-color:var(--ac);background:#fbf4f4}
+.t{margin:0;font-size:var(--fs);line-height:var(--lh);white-space:pre-line}.rp{font-size:.6em;color:var(--ac)}
+.m{margin:6px 0 0;font:16px/1.5 system-ui,sans-serif;color:#444}
+#bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 12px;background:#fff;border-top:1px solid var(--bd)}
+#bar button{flex:1;padding:16px 0;font-size:18px}
+#dlg{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center}
+#dlg>div{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:20px;width:min(320px,90vw);text-align:center}
+#dlg button{margin:6px;padding:12px 22px}[hidden]{display:none!important}
