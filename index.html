@@ -1,23 +1,25 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="kn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Stotra Reader</title>
-<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
-<meta name="theme-color" content="#ffffff"></head><body>
-<header><button id="back" hidden>Back</button><h1 id="title">Stotras</h1>
+<title>Bhakthi</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#ffffff"></head><body class="home">
+<header><button id="back" hidden></button><h1 id="title"></h1>
 <button id="more" class="dots" aria-label="More options"><i></i><i></i><i></i></button></header>
 <div id="menu" hidden>
-<div class="row"><b>Script</b><span><button data-s="kn">Kannada</button><button data-s="sa">Sanskrit</button><button data-s="en">English</button></span></div>
-<div class="row rd"><b>Translate</b><button id="mean">Show meaning</button></div>
-<div class="row rd"><b>Speed</b><input id="speed" type="range" min="5" max="120"></div>
-<div class="row"><b>Font size</b><input id="size" type="range" min="18" max="44"></div>
-<div class="row"><b>Line spacing</b><input id="lh" type="range" min="1.4" max="2.6" step="0.1"></div>
-<div class="row"><b>Bold text</b><input id="bold" type="checkbox"></div>
-<div class="row"><b>Keep screen on</b><input id="wake" type="checkbox"></div>
-<div class="row rd"><b>Favourite</b><button id="fav">Add</button></div>
+<div class="row"><b id="l-script"></b><span><button data-s="kn"></button><button data-s="sa"></button><button data-s="en"></button></span></div>
+<div class="row rd"><b id="l-mean"></b><button id="mean"></button></div>
+<div class="row rd"><b id="l-speed"></b><input id="speed" type="range" min="5" max="120"></div>
+<div class="row"><b id="l-size"></b><input id="size" type="range" min="18" max="44"></div>
+<div class="row"><b id="l-lh"></b><input id="lh" type="range" min="1.4" max="2.6" step="0.1"></div>
+<div class="row"><b id="l-bold"></b><input id="bold" type="checkbox"></div>
+<div class="row"><b id="l-wake"></b><input id="wake" type="checkbox"></div>
+<div class="row rd"><b id="l-fav"></b><button id="fav"></button></div>
 </div>
-<main id="list"><input id="q" type="search" placeholder="Search stotras"><div id="items"></div></main>
+<main id="home"><img class="logo" src="assets/logo.png" alt="Bhakthi"><div id="grid"></div>
+<footer><img src="assets/supermania.png" alt="Supermania Apps"></footer></main>
+<main id="list" hidden><input id="q" type="search"><div id="items"></div></main>
 <main id="reader" hidden><div id="verses"></div></main>
-<nav id="bar" hidden><button id="prev">Previous</button><button id="play">Play</button><button id="next">Next</button></nav>
-<div id="dlg" hidden><div><p id="dq"></p><button id="stay">Stay</button><button id="leave">Leave</button></div></div>
+<nav id="bar" hidden><button id="prev"></button><button id="play"></button><button id="next"></button></nav>
+<div id="dlg" hidden><div><p id="dq"></p><button id="stay"></button><button id="leave"></button></div></div>
 <script src="app.js"></script></body></html>

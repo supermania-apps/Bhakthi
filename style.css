@@ -1,8 +1,8 @@
 :root{--fs:26px;--lh:1.9;--ac:#7a1f2b;--bd:rgba(0,0,0,.36)}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#1a1a1a;font:17px/1.5 "Noto Sans Kannada","Noto Sans Devanagari",system-ui,sans-serif}
+body{margin:0;background:#fff7e6 url(assets/bg.jpg) center top/cover fixed no-repeat;color:#1a1a1a;font:17px/1.5 "Noto Sans Kannada","Noto Sans Devanagari",system-ui,sans-serif}
 body.b #verses{font-weight:700}
-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid var(--bd)}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(255,255,255,.94);border-bottom:1px solid var(--bd)}
 h1{flex:1;margin:0;font-size:20px;color:var(--ac)}
 button{font:inherit;padding:8px 14px;background:#fff;color:var(--ac);border:1px solid var(--bd);border-radius:8px}
 button.on{background:var(--ac);color:#fff}
@@ -14,7 +14,7 @@ main{padding:12px 14px 110px}
 #q{width:100%;padding:12px;font:inherit;border:1px solid var(--bd);border-radius:8px;margin-bottom:8px}
 h2{font-size:16px;margin:18px 0 6px;color:var(--ac)}
 .it{display:block;width:100%;text-align:left;margin:0 0 8px;padding:14px;color:#1a1a1a}
-#verses .v{padding:10px 8px;border-left:4px solid transparent;border-bottom:1px solid rgba(0,0,0,.12)}
+#verses{background:rgba(255,255,255,.9);border-radius:10px}#verses .v{padding:10px 8px;border-left:4px solid transparent;border-bottom:1px solid rgba(0,0,0,.12)}
 #verses .v.cur{border-left-color:var(--ac);background:#fbf4f4}
 .t{margin:0;font-size:var(--fs);line-height:var(--lh);white-space:pre-line}.rp{font-size:.6em;color:var(--ac)}
 .m{margin:6px 0 0;font:16px/1.5 system-ui,sans-serif;color:#444}
@@ -23,3 +23,12 @@ h2{font-size:16px;margin:18px 0 6px;color:var(--ac)}
 #dlg{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center}
 #dlg>div{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:20px;width:min(320px,90vw);text-align:center}
 #dlg button{margin:6px;padding:12px 22px}[hidden]{display:none!important}
+
+body.home header{background:transparent;border:0}body.home h1{display:none}.dots{margin-left:auto}
+.logo{display:block;width:58%;max-width:240px;margin:0 auto 14px}
+#grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{position:relative;aspect-ratio:1;padding:0;overflow:hidden;background:rgba(255,255,255,.92);border:1px solid var(--bd);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile span{position:relative}.tile img+span{position:absolute;left:10%;right:10%;bottom:8px;background:#fff;border:1px solid var(--bd);border-radius:8px;padding:4px 0;font-size:18px;text-align:center}
+footer{text-align:center;margin-top:22px}footer img{width:42%;max-width:190px}
+.em{color:#444;padding:16px 4px}
