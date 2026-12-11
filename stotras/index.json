@@ -1094,12 +1094,131 @@
 "type": "b",
 "file": "vitthala/bhakthigeethegalu/vitthala-b04.json"
 },
- {
+{
 "id": "bhagavad-gita-01",
 "kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 1",
 "deity": "bhagavadgite",
 "type": "s",
 "file": "bhagavadgite/shlokagalu/bhagavad-gita-01.json"
+}, 
+{
+"id": "bhagavad-gita-02",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 2",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-02.json"
+}, 
+{
+"id": "bhagavad-gita-03",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 3",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-03.json"
+}, 
+{
+"id": "bhagavad-gita-04",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 4",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-04.json"
+}, 
+{
+"id": "bhagavad-gita-05",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 5",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-05.json"
+}, 
+{
+"id": "bhagavad-gita-06",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 6",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-06.json"
+}, 
+{
+"id": "bhagavad-gita-07",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 7",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-07.json"
+}, 
+{
+"id": "bhagavad-gita-08",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 8",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-08.json"
+}, 
+{
+"id": "bhagavad-gita-09",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 9",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-09.json"
+}, 
+ {
+"id": "bhagavad-gita-10",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 10",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-10.json"
+}, 
+{
+"id": "bhagavad-gita-11",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 11",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-11.json"
+}, 
+{
+"id": "bhagavad-gita-12",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 12",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-12.json"
+}, 
+{
+"id": "bhagavad-gita-13",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 13",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-13.json"
+}, 
+{
+"id": "bhagavad-gita-14",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 14",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-14.json"
+}, 
+{
+"id": "bhagavad-gita-15",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 15",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-15.json"
+}, 
+{
+"id": "bhagavad-gita-16",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 16",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-16.json"
+}, 
+{
+"id": "bhagavad-gita-17",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 17",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-17.json"
+}, 
+{
+"id": "bhagavad-gita-18",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 18",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-18.json"
 }, 
 {
 "id": "mangalam-b01",
