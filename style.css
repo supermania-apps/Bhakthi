@@ -26,10 +26,10 @@ h2{font-size:16px;margin:18px 0 6px;color:var(--ac)}
 
 body.home header{background:transparent;border:0}body.home h1{display:none}.dots{margin-left:auto}
 .logo{display:block;width:58%;max-width:240px;margin:0 auto 14px}
-#grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.tile{position:relative;aspect-ratio:1;padding:0;overflow:hidden;background:rgba(255,255,255,.92);border:1px solid var(--bd);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{position:relative;aspect-ratio:1;padding:0;overflow:hidden;background:rgba(255,255,255,.92);border:1px solid var(--bd);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tile span{position:relative}.tile img+span{position:absolute;left:10%;right:10%;bottom:8px;background:#fff;border:1px solid var(--bd);border-radius:8px;padding:4px 0;font-size:18px;text-align:center}
-footer{text-align:center;margin-top:22px}footer img{width:42%;max-width:190px}
+.tile span{position:relative}.tile img+span{position:absolute;left:8%;right:8%;bottom:5px;background:#fff;border:1px solid var(--bd);border-radius:8px;padding:2px 0;font-size:12px;text-align:center}
+footer{text-align:right;margin-top:22px}footer img{width:30%;max-width:120px}
 .em{color:#444;padding:16px 4px}
-.inst{display:block;margin:0 auto 14px;background:var(--ac);color:#fff;padding:12px 22px;font-weight:700}
+.hlogo{display:none;height:40px}body.home .hlogo{display:block}#tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#tools button{padding:5px 12px;font-size:14px}.inst{background:var(--ac);color:#fff}

@@ -46,7 +46,7 @@ function render(){if(view==='home')drawHome();else if(view==='list')drawList();e
 function tile(label,img,fn){const b=document.createElement('button');b.className='tile';if(img){const i=document.createElement('img');i.src=img;i.alt='';i.onerror=()=>i.remove();b.append(i)}
 const s=document.createElement('span');s.textContent=label;b.append(s);b.onclick=fn;return b}
 function drawHome(){$('#title').textContent='';const g=$('#grid');g.textContent='';
-g.append(tile(T.search,'',()=>openL('all')));if(S.fav.length)g.append(tile(T.favs,'',()=>openL('fav')));
+$('#favb').hidden=!S.fav.length;
 dei.filter(d=>idx.some(e=>e.deity===d.id)).forEach(d=>g.append(tile(dn(d),'images/'+d.id+'.jpg',()=>openL(d.id))))}
 function openL(d){ld=d;$('#q').value='';history.pushState({l:1},'');show('list')}
 function drawList(){const d=dei.find(x=>x.id===ld);$('#title').textContent=ld==='all'?T.search:ld==='fav'?T.favs:dn(d);
@@ -88,6 +88,7 @@ let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e})
 const inst=$('#inst');inst.textContent=T.inst;if(matchMedia('(display-mode: standalone)').matches)inst.hidden=true;
 inst.onclick=async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null}else alert(T.ihelp)};
 addEventListener('appinstalled',()=>inst.hidden=true);
+$('#srch').textContent=T.search;$('#srch').onclick=()=>openL('all');$('#favb').textContent=T.favs;$('#favb').onclick=()=>openL('fav');
 // start
 history.replaceState({h:1},'');history.pushState({g:1},'');
 fetch('stotras/index.json').then(r=>r.json()).then(j=>{idx=j.stotras;dei=j.deities;render()}).catch(()=>{$('#grid').textContent=T.err});

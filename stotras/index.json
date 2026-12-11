@@ -85,6 +85,38 @@
 "deity": "ganesha",
 "type": "s",
 "file": "ganesha/shlokagalu/ganesha-sankashta.json"
+},
+{
+"id": "ganesha-vandipe",
+"title": "Vandipe Ninage Gananatha",
+"kn": "ವಂದಿಪೆ ನಿನಗೆ ಗಣನಾಥ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/vandipe-ninage.json"
+},
+{
+"id": "ganesha-sharavu",
+"title": "Sharavu Maha Ganapati",
+"kn": "ಶರವು ಮಹಾ ಗಣಪತಿ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/sharavu-maha-ganapati.json"
+},
+{
+"id": "ganesha-sharanu",
+"title": "Sharanu Sharanayya Sharanu Benaka",
+"kn": "ಶರಣು ಶರಣಯ್ಯ ಶರಣು ಬೆನಕಾ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/sharanu-sharanayya.json"
+},
+{
+"id": "ganesha-gajamukhane",
+"title": "Gajamukhane Ganapatiye",
+"kn": "ಗಜಮುಖನೆ ಗಣಪತಿಯೇ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/gajamukhane-ganapatiye.json"
 }
 ]
 }
