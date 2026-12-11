@@ -1,6 +1,6 @@
 :root{--fs:26px;--lh:1.9;--ac:#7a1f2b;--bd:rgba(0,0,0,.36)}
 *{box-sizing:border-box}
-body{margin:0;background:#fff7e6 url(assets/bg.jpg) center top/cover fixed no-repeat;color:#1a1a1a;font:17px/1.5 "Noto Sans Kannada","Noto Sans Devanagari",system-ui,sans-serif}
+body{margin:0;background:#fff7e6;background-image:url(assets/bg.jpg),url(bg.jpg);background-position:center top;background-size:cover;background-attachment:fixed;background-repeat:no-repeat;color:#1a1a1a;font:17px/1.5 "Noto Sans Kannada","Noto Sans Devanagari",system-ui,sans-serif}
 body.b #verses{font-weight:700}
 header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(255,255,255,.94);border-bottom:1px solid var(--bd)}
 h1{flex:1;margin:0;font-size:20px;color:var(--ac)}
@@ -32,3 +32,4 @@ body.home header{background:transparent;border:0}body.home h1{display:none}.dots
 .tile span{position:relative}.tile img+span{position:absolute;left:10%;right:10%;bottom:8px;background:#fff;border:1px solid var(--bd);border-radius:8px;padding:4px 0;font-size:18px;text-align:center}
 footer{text-align:center;margin-top:22px}footer img{width:42%;max-width:190px}
 .em{color:#444;padding:16px 4px}
+.inst{display:block;margin:0 auto 14px;background:var(--ac);color:#fff;padding:12px 22px;font-weight:700}

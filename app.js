@@ -14,9 +14,11 @@ const toEn=s=>{let o='';const a=[...s.replace(/[\u0951-\u0954]/g,'')];
 for(let i=0;i<a.length;i++){const c=a[i],n=a[i+1];
 if(C[c]){o+=C[c];if(n==='\u094D')i++;else if(M[n]!==undefined){o+=M[n];i++}else o+='a'}
 else if(V[c]!==undefined)o+=V[c];else if(P[c]!==undefined)o+=P[c];else o+=c}return o};
-const conv=s=>S.script==='kn'?toKn(s):S.script==='en'?toEn(s):s;
-const ttl=e=>S.script==='kn'?e.kn:S.script==='sa'?e.dv:e.title;
-const T={script:'ಲಿಪಿ / ಅನುವಾದ',mean:'ಅರ್ಥ',showM:'ಅರ್ಥ ತೋರಿಸಿ',hideM:'ಅರ್ಥ ಮರೆಮಾಡಿ',speed:'ವೇಗ',size:'ಅಕ್ಷರ ಗಾತ್ರ',lh:'ಸಾಲು ಅಂತರ',bold:'ದಪ್ಪ ಅಕ್ಷರ',wake:'ಪರದೆ ಆನ್ ಇರಲಿ',fav:'ಮೆಚ್ಚಿನದು',add:'ಸೇರಿಸಿ',del:'ತೆಗೆಯಿರಿ',back:'ಹಿಂದೆ',prev:'ಹಿಂದಿನದು',next:'ಮುಂದಿನದು',play:'ಪ್ರಾರಂಭ',pause:'ನಿಲ್ಲಿಸಿ',search:'ಹುಡುಕಿ',favs:'ಮೆಚ್ಚಿನವು',stay:'ಇಲ್ಲ',leave:'ಹೌದು',leaveS:'ಈ ಸ್ತೋತ್ರದಿಂದ ಹೊರಬರಬೇಕೇ?',exit:'ಆಪ್ ಮುಚ್ಚಬೇಕೇ?',none:'ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ',err:'ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.',kn:'ಕನ್ನಡ',sa:'ದೇವನಾಗರಿ',en:'English'};
+Object.assign(V,{'ऎ':'e','ऒ':'o'});Object.assign(M,{'ॆ':'e','ॊ':'o'});
+const toDv=s=>s.replace(/[\u0C81-\u0CE3\u0CE6-\u0CEF]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x380));
+const conv=(s,lg)=>{if(lg==='kn'){if(S.script==='kn')return s;s=toDv(s)}return S.script==='kn'?toKn(s):S.script==='en'?toEn(s):s};
+const ttl=e=>S.script==='kn'?e.kn:S.script==='sa'?(e.dv||toDv(e.kn)):e.title;
+const T={script:'ಲಿಪಿ / ಅನುವಾದ',mean:'ಅರ್ಥ',showM:'ಅರ್ಥ ತೋರಿಸಿ',hideM:'ಅರ್ಥ ಮರೆಮಾಡಿ',speed:'ವೇಗ',size:'ಅಕ್ಷರ ಗಾತ್ರ',lh:'ಸಾಲು ಅಂತರ',bold:'ದಪ್ಪ ಅಕ್ಷರ',wake:'ಪರದೆ ಆನ್ ಇರಲಿ',fav:'ಮೆಚ್ಚಿನದು',add:'ಸೇರಿಸಿ',del:'ತೆಗೆಯಿರಿ',back:'ಹಿಂದೆ',prev:'ಹಿಂದಿನದು',next:'ಮುಂದಿನದು',play:'ಪ್ರಾರಂಭ',pause:'ನಿಲ್ಲಿಸಿ',search:'ಹುಡುಕಿ',favs:'ಮೆಚ್ಚಿನವು',stay:'ಇಲ್ಲ',leave:'ಹೌದು',leaveS:'ಈ ಸ್ತೋತ್ರದಿಂದ ಹೊರಬರಬೇಕೇ?',exit:'ಆಪ್ ಮುಚ್ಚಬೇಕೇ?',none:'ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ',err:'ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.',kn:'ಕನ್ನಡ',sa:'ದೇವನಾಗರಿ',en:'English',shl:'ಶ್ಲೋಕಗಳು',bg:'ಭಕ್ತಿಗೀತೆಗಳು',inst:'ಆಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ',ihelp:'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆದು "Add to Home screen" ಆಯ್ಕೆ ಮಾಡಿ'};
 const L={'l-script':'script','l-mean':'mean','l-speed':'speed','l-size':'size','l-lh':'lh','l-bold':'bold','l-wake':'wake','l-fav':'fav',back:'back',prev:'prev',next:'next',stay:'stay',leave:'leave'};
 Object.entries(L).forEach(([i,k])=>$('#'+i).textContent=T[k]);$$('[data-s]').forEach(b=>b.textContent=T[b.dataset.s]);$('#q').placeholder=T.search;
 let view='home',ld='all',dei=[],idx=[],cur=null,data=null,play=0,last=0,acc=0,inR=0,leaving=0,dMode='';
@@ -51,13 +53,14 @@ function drawList(){const d=dei.find(x=>x.id===ld);$('#title').textContent=ld===
 const q=$('#q').value.trim().toLowerCase(),box=$('#items');box.textContent='';
 const l=idx.filter(e=>(ld==='all'||(ld==='fav'?S.fav.includes(e.id):e.deity===ld))&&(!q||[e.title,e.kn,e.dv].join(' ').toLowerCase().includes(q)));
 if(!l.length){const p=document.createElement('p');p.className='em';p.textContent=T.none;box.append(p)}
-l.forEach(e=>{const b=document.createElement('button');b.className='it';b.textContent=ttl(e);b.onclick=()=>openS(e);box.append(b)})}
+[['s',T.shl],['b',T.bg]].forEach(([k,n])=>{const g=l.filter(e=>e.type===k);if(!g.length)return;const h=document.createElement('h2');h.textContent=n;box.append(h);
+g.forEach(e=>{const b=document.createElement('button');b.className='it';b.textContent=ttl(e);b.onclick=()=>openS(e);box.append(b)})})}
 $('#q').oninput=drawList;
 // reader
 async function openS(e){try{const r=await fetch('stotras/'+e.file);data=await r.json()}catch(x){alert(T.err);return}
 cur=e;S.speed=S.sp[e.id]||S.speed;history.pushState({r:1},'');show('reader')}
 function drawV(){if(!data)return;$('#title').textContent=ttl(cur);const box=$('#verses');box.textContent='';
-data.verses.forEach(v=>{const d=document.createElement('div');d.className='v';const p=document.createElement('p');p.className='t';p.textContent=conv(v.t);
+data.verses.forEach(v=>{const d=document.createElement('div');d.className='v';const p=document.createElement('p');p.className='t';p.textContent=conv(v.t,data.lang);
 if(v.r>1){const s=document.createElement('span');s.className='rp';s.textContent=' (x'+v.r+')';p.append(s)}d.append(p);
 if(S.meaning&&v.m){const m=document.createElement('p');m.className='m';m.textContent=v.m;d.append(m)}
 d.onclick=()=>{$$('.v.cur').forEach(x=>x.classList.remove('cur'));d.classList.add('cur')};box.append(d)})}
@@ -81,6 +84,10 @@ $('#back').onclick=()=>history.back();
 addEventListener('popstate',()=>{if(leaving)return;if(view==='reader')ask(T.leaveS,'r');else if(view==='list')show('home');else ask(T.exit,'h')});
 $('#stay').onclick=()=>{$('#dlg').hidden=true;history.pushState(dMode==='r'?{r:1}:{g:1},'')};
 $('#leave').onclick=()=>{$('#dlg').hidden=true;if(dMode==='r')closeR();else{leaving=1;history.back()}};
+let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+const inst=$('#inst');inst.textContent=T.inst;if(matchMedia('(display-mode: standalone)').matches)inst.hidden=true;
+inst.onclick=async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null}else alert(T.ihelp)};
+addEventListener('appinstalled',()=>inst.hidden=true);
 // start
 history.replaceState({h:1},'');history.pushState({g:1},'');
 fetch('stotras/index.json').then(r=>r.json()).then(j=>{idx=j.stotras;dei=j.deities;render()}).catch(()=>{$('#grid').textContent=T.err});
