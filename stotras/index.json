@@ -36,6 +36,11 @@
 "en": "Srinivasa"
 },
 {
+"id": "vitthala",
+"kn": "ವಿಠಲ",
+"en": "Vitthala"
+},
+{
 "id": "narasimha",
 "kn": "ನರಸಿಂಹ",
 "en": "Narasimha"
@@ -59,6 +64,46 @@
 "id": "eshwara",
 "kn": "ಈಶ್ವರ",
 "en": "Eshwara"
+},
+{
+"id": "ayyappa",
+"kn": "ಅಯ್ಯಪ್ಪ",
+"en": "Ayyappa"
+},
+{
+"id": "subrahmanya",
+"kn": "ಸುಬ್ರಹ್ಮಣ್ಯ",
+"en": "Subrahmanya"
+},
+{
+"id": "bhagavadgite",
+"kn": "ಭಗವದ್ಗೀತೆ",
+"en": "Bhagavad Gita"
+},
+{
+"id": "gurudeva",
+"kn": "ಗುರುದೇವ",
+"en": "Gurudeva"
+},
+{
+"id": "raghavendra",
+"kn": "ಗುರು ರಾಘವೇಂದ್ರ",
+"en": "Guru Raghavendra"
+},
+{
+"id": "devaranama",
+"kn": "ದೇವರನಾಮ",
+"en": "Devaranama"
+},
+{
+"id": "prarthane",
+"kn": "ಪ್ರಾರ್ಥನೆ",
+"en": "Prayer"
+},
+{
+"id": "mangalam",
+"kn": "ಮಂಗಳಂ",
+"en": "Mangalam"
 }
 ],
 "stotras": [
@@ -117,6 +162,951 @@
 "deity": "ganesha",
 "type": "b",
 "file": "ganesha/bhakthigeethegalu/gajamukhane-ganapatiye.json"
+},
+{
+"id": "prarthane-s01",
+"kn": "ಪ್ರಾರ್ಥನಾ ಶ್ಲೋಕ",
+"deity": "prarthane",
+"type": "s",
+"file": "prarthane/shlokagalu/prarthane-s01.json"
+},
+{
+"id": "ganesha-s01",
+"kn": "ಗಣಪತಿ ಸ್ತೋತ್ರಂ",
+"deity": "ganesha",
+"type": "s",
+"file": "ganesha/shlokagalu/ganesha-s01.json"
+},
+{
+"id": "ganesha-b01",
+"kn": "ಗಜವದನಾ ಬೇಡುವೆ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b01.json"
+},
+{
+"id": "ganesha-b02",
+"kn": "ಶರಣು ಸಿದ್ಧಿ ವಿನಾಯಕ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b02.json"
+},
+{
+"id": "ganesha-b03",
+"kn": "ಎಲೆಲೋ ನೀನೆ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b03.json"
+},
+{
+"id": "ganesha-b04",
+"kn": "ಗಜವದನಾ ಹೇ ರಂಭಾ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b04.json"
+},
+{
+"id": "raghavendra-s01",
+"kn": "ಶ್ರೀ ಗುರು ಸ್ತೋತ್ರಂ",
+"deity": "raghavendra",
+"type": "s",
+"file": "raghavendra/shlokagalu/raghavendra-s01.json"
+},
+{
+"id": "raghavendra-b01",
+"kn": "ರಾಘವೇಂದ್ರ ರಾಘವೇಂದ್ರ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b01.json"
+},
+{
+"id": "raghavendra-b02",
+"kn": "ವಾರ ಬಂತಮ್ಮ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b02.json"
+},
+{
+"id": "raghavendra-b03",
+"kn": "ಎಲ್ಲಿ ನಿನ್ನ ಭಕ್ತರೋ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b03.json"
+},
+{
+"id": "raghavendra-b04",
+"kn": "ಮಂತ್ರಾಲಯಕೆ ಹೋಗೋಣ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b04.json"
+},
+{
+"id": "raghavendra-b05",
+"kn": "ರಾಯ ಬಾರೋ ರಾಘವೇಂದ್ರ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b05.json"
+},
+{
+"id": "raghavendra-b06",
+"kn": "ಹಾಲಲ್ಲಾದರು ಹಾಕು",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b06.json"
+},
+{
+"id": "ayyappa-s01",
+"kn": "ಶ್ರೀ ಅಯ್ಯಪ್ಪ ಸ್ತೋತ್ರಂ",
+"deity": "ayyappa",
+"type": "s",
+"file": "ayyappa/shlokagalu/ayyappa-s01.json"
+},
+{
+"id": "ayyappa-b01",
+"kn": "ಅಯ್ಯಪ್ಪ ಅಯ್ಯಪ್ಪ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b01.json"
+},
+{
+"id": "ayyappa-b02",
+"kn": "ಬಾಲಕನಿವನು ಅಲ್ಲಪ್ಪಾ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b02.json"
+},
+{
+"id": "ayyappa-b03",
+"kn": "ಉದಿಸುವುದೆಂದು",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b03.json"
+},
+{
+"id": "ayyappa-b04",
+"kn": "ದೇವರೇ ನೀನು ನಿಜವಪ್ಪ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b04.json"
+},
+{
+"id": "ayyappa-b05",
+"kn": "ಸ್ವಾಮಿ ನಿನ್ನ ಪಾದವೇ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b05.json"
+},
+{
+"id": "ayyappa-b06",
+"kn": "ಓಲು ನಿನ್ನ ಭಕ್ತರೋ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b06.json"
+},
+{
+"id": "ayyappa-b07",
+"kn": "ಗುಡಿ ಗಂಟೆ ಫಳಿರೆಂದು",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b07.json"
+},
+{
+"id": "ayyappa-b08",
+"kn": "ಏನು ಅಂದ ಏನು ಚಂದ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b08.json"
+},
+{
+"id": "ayyappa-b09",
+"kn": "ಶಬರಿ ಮಲೆಯಾತ್ರೆ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b09.json"
+},
+{
+"id": "ayyappa-b10",
+"kn": "ಸ್ವಾಮಿ ಅಯ್ಯಪ್ಪಾ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b10.json"
+},
+{
+"id": "ayyappa-b11",
+"kn": "ಪೂಜಿಸಲೆಂದೇ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b11.json"
+},
+{
+"id": "ayyappa-b12",
+"kn": "ನಿನ್ನ ದಾಸನಾದೆ ಸ್ವಾಮಿ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b12.json"
+},
+{
+"id": "saraswati-s01",
+"kn": "ಶ್ರೀ ಸರಸ್ವತಿ ಸ್ತೋತ್ರಂ",
+"deity": "saraswati",
+"type": "s",
+"file": "saraswati/shlokagalu/saraswati-s01.json"
+},
+{
+"id": "saraswati-b01",
+"kn": "ಎಂಥ ಅಂದ ಎಂಥ ಚಂದ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b01.json"
+},
+{
+"id": "saraswati-b02",
+"kn": "ನಮ್ಮವು ಶಾರದೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b02.json"
+},
+{
+"id": "saraswati-b03",
+"kn": "ಭಾವದೆಲೆಯಲಿ ಶಾರದೆಗಾನ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b03.json"
+},
+{
+"id": "saraswati-b04",
+"kn": "ಅಮ್ಮ ನಿನ್ನ ನಾಮದಿಂದ ಜನುಮ ಪಾವನ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b04.json"
+},
+{
+"id": "saraswati-b05",
+"kn": "ನಮೋ ಶಾರದಾಂಬೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b05.json"
+},
+{
+"id": "saraswati-b06",
+"kn": "ವರವ ಕೊಡು ಎನಗೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b06.json"
+},
+{
+"id": "saraswati-b07",
+"kn": "ಶ್ರೀ... ಶಾರದಾಂಬೆ ಪೂಜಿಷೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b07.json"
+},
+{
+"id": "lakshmi-s01",
+"kn": "ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ ಸ್ತೋತ್ರಂ",
+"deity": "lakshmi",
+"type": "s",
+"file": "lakshmi/shlokagalu/lakshmi-s01.json"
+},
+{
+"id": "lakshmi-b01",
+"kn": "ಕಣ್ಣುಗಳೆರಡು ಸಾಲದಮ್ಮ",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-b01.json"
+},
+{
+"id": "lakshmi-b02",
+"kn": "ಭಾಗ್ಯದಾ ಲಕ್ಷಿ ೯ ಬಾರಮ್ಮ",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-b02.json"
+},
+{
+"id": "lakshmi-b03",
+"kn": "ಏನು ಧನ್ಯಳೋ",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-b03.json"
+},
+{
+"id": "devi-s01",
+"kn": "ಶ್ರೀ ದೇವಿ ಸ್ತೋತ್ರಂ",
+"deity": "devi",
+"type": "s",
+"file": "devi/shlokagalu/devi-s01.json"
+},
+{
+"id": "devi-b01",
+"kn": "ಪಾಹಿಶಿವೆ ಪಾಹಿಶಿವೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b01.json"
+},
+{
+"id": "devi-b02",
+"kn": "ನೋಡು ನೋಡು ಕಣ್ಣಾರೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b02.json"
+},
+{
+"id": "devi-b03",
+"kn": "ದುಂಬಿಯಂತೆ ಹಾರಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b03.json"
+},
+{
+"id": "devi-b04",
+"kn": "ಕೊಲ್ಲೂರ ಸಿರಿದೇವಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b04.json"
+},
+{
+"id": "devi-b05",
+"kn": "ತಾಂಬೂಲ ಕಾಣಿಕೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b05.json"
+},
+{
+"id": "devi-b06",
+"kn": "ಆಂದು ಶುಕ್ರವಾರ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b06.json"
+},
+{
+"id": "devi-b07",
+"kn": "ಭಾಗ್ಯವ ಕೊಡೆ ಗಾರುತಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b07.json"
+},
+{
+"id": "devi-b08",
+"kn": "ದೇವಿ ಎಂಕ್ಷೆ ಮೇಲುಡೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b08.json"
+},
+{
+"id": "devi-b09",
+"kn": "ಶರಣು ಶರಣು ಜಯದುರ್ಗೆೇ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b09.json"
+},
+{
+"id": "devi-b10",
+"kn": "ಪರಮ ಪಾವನ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b10.json"
+},
+{
+"id": "devi-b11",
+"kn": "ನಮೋ ಭ್ರಾಮರೀ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b11.json"
+},
+{
+"id": "devi-b12",
+"kn": "ರುಣಕ್‌ ರುಣಕ್‌ ಗೆಜ್ಜೆದ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b12.json"
+},
+{
+"id": "devi-b13",
+"kn": "ಅಮ್ಮ ಅರೆನ ಜೋಕುಲೆಂಕುಲು",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b13.json"
+},
+{
+"id": "devi-b14",
+"kn": "ಭಜನೆ ಮಲ್ಬುಗ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b14.json"
+},
+{
+"id": "devi-b15",
+"kn": "ಜಯವಾಗಲಿ ನಿತ್ಯ ಶುಭವಾಗಲಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b15.json"
+},
+{
+"id": "devi-b16",
+"kn": "ಯೇತ್‌ ಹೊರ್ಲು ತೋಜುವರಮ್ಮ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b16.json"
+},
+{
+"id": "devi-b17",
+"kn": "ಮರುಳು ಮಾಡಿಕೊಂಡೆಯಲ್ಲೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b17.json"
+},
+{
+"id": "eshwara-s01",
+"kn": "ಶ್ರೀ ಶಿವ ಸ್ತೋತ್ರಂ",
+"deity": "eshwara",
+"type": "s",
+"file": "eshwara/shlokagalu/eshwara-s01.json"
+},
+{
+"id": "eshwara-b01",
+"kn": "ನಂಬಿದೆ ನಿನ್ನಾ ನಾಗಭರಣ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b01.json"
+},
+{
+"id": "eshwara-b02",
+"kn": "ಮನಸ್ಸಿನಲ್ಲಿ ನಿಂತಿರಲು",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b02.json"
+},
+{
+"id": "eshwara-b03",
+"kn": "ನ್ಯಾಯ ನೀತಿ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b03.json"
+},
+{
+"id": "eshwara-b04",
+"kn": "ಧರ್ಮಸ್ಥಳಕೆ ಹೋಗೋಣ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b04.json"
+},
+{
+"id": "eshwara-b05",
+"kn": "ಕಾಶಿಯಿಂದ ಬಂದನಿಲ್ಲಿ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b05.json"
+},
+{
+"id": "eshwara-b06",
+"kn": "ಬ್ರಹ್ಮ ಮುರಾರಿ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b06.json"
+},
+{
+"id": "eshwara-b07",
+"kn": "ನೀಡು ಶಿವ ನೀಡದಿರೂ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b07.json"
+},
+{
+"id": "eshwara-b08",
+"kn": "ಓಂ ನಮಃ ಶಿವಾಯೋ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b08.json"
+},
+{
+"id": "rama-s01",
+"kn": "ಶ್ರೀ ರಾಮ ಸ್ತೋತ್ರಂ",
+"deity": "rama",
+"type": "s",
+"file": "rama/shlokagalu/rama-s01.json"
+},
+{
+"id": "rama-b01",
+"kn": "ಭಜನೆಗೆ ಪ್ರಾರಂಭ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b01.json"
+},
+{
+"id": "rama-b02",
+"kn": "ಓಂ ಶ್ರೀ ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b02.json"
+},
+{
+"id": "rama-b03",
+"kn": "ತೆರೆಯೋ ಬಾಗಿಲನು ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b03.json"
+},
+{
+"id": "rama-b04",
+"kn": "ರಾಮ ರಾಮ ಎಂಬೆರಡಕ್ಟ ರ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b04.json"
+},
+{
+"id": "rama-b05",
+"kn": "ರಾಮಕ್ಷಷ ಹರೇ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b05.json"
+},
+{
+"id": "rama-b06",
+"kn": "ಆದೇ ರಾಮ ನಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b06.json"
+},
+{
+"id": "rama-b07",
+"kn": "ನಾ ನಿನ್ನ ದಾಸನಯ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b07.json"
+},
+{
+"id": "rama-b08",
+"kn": "ಅಲ್ಲಿ ನೋಡಲು ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b08.json"
+},
+{
+"id": "rama-b09",
+"kn": "ಧನ್ಯನಾದೆನು ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b09.json"
+},
+{
+"id": "rama-b10",
+"kn": "ರಾಮ ರಾಮ ರಾಮ್‌ ರಾಮ್‌",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b10.json"
+},
+{
+"id": "krishna-s01",
+"kn": "ಶ್ರೀ ಕೃಷ್ಣ ಸ್ತೋತ್ರಂ",
+"deity": "krishna",
+"type": "s",
+"file": "krishna/shlokagalu/krishna-s01.json"
+},
+{
+"id": "krishna-b01",
+"kn": "ಗೆಜ್ಜೆಯ ಕಟ್ಟಿ ಓಡಿ ಬಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b01.json"
+},
+{
+"id": "krishna-b02",
+"kn": "ನಿನ್ನ ಪುಟ್ಟ ಪಾದ ತೋರಲೆಂದೆ ಬಾರೋ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b02.json"
+},
+{
+"id": "krishna-b03",
+"kn": "ಜಯ ಜಯ ಕ್ಷಷ್ಟಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b03.json"
+},
+{
+"id": "krishna-b04",
+"kn": "ಬೇಗ ಬಾರೋ ನೀಲ ಮೇಘ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b04.json"
+},
+{
+"id": "krishna-b05",
+"kn": "ದಾನವ ಕದಳಿಯ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b05.json"
+},
+{
+"id": "krishna-b06",
+"kn": "ಮೆಲ ಮೆಲ್ಲನೆ ಬಂದನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b06.json"
+},
+{
+"id": "krishna-b07",
+"kn": "ರಂಗ ಕೊಳಲನೂದಲಾಗಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b07.json"
+},
+{
+"id": "krishna-b08",
+"kn": "ಜಯಜನಾರ್ಧನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b08.json"
+},
+{
+"id": "krishna-b09",
+"kn": "ಯಾದವ ನೀ ಬಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b09.json"
+},
+{
+"id": "krishna-b10",
+"kn": "ಪೋಷಪು ಹೋಗೋಣ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b10.json"
+},
+{
+"id": "krishna-b11",
+"kn": "ದಯಾಮಾಡೋ ರಂಗಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b11.json"
+},
+{
+"id": "krishna-b12",
+"kn": "ಈ ಮುದು ಕಷ್ಣನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b12.json"
+},
+{
+"id": "krishna-b13",
+"kn": "ಬಾರಯ್ಯ ಬಾರೋ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b13.json"
+},
+{
+"id": "krishna-b14",
+"kn": "ಮಧುಕರ ವತ್ತಿ ಎನ್ನದು",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b14.json"
+},
+{
+"id": "krishna-b15",
+"kn": "ನೋಡು ನೋಡು ಗೋಪಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b15.json"
+},
+{
+"id": "krishna-b16",
+"kn": "ಹುಟ್ಟಿದೇಳು ದಿವಸದಲಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b16.json"
+},
+{
+"id": "krishna-b17",
+"kn": "ಕಂಡು ಕಂಡು ನೀಯೆನ್ನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b17.json"
+},
+{
+"id": "krishna-b18",
+"kn": "ಗುಮ್ಮನ ಕರೆಯದಿರೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b18.json"
+},
+{
+"id": "krishna-b19",
+"kn": "ಕಂಡೆ ನಾ ಗೋವಿಂದನಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b19.json"
+},
+{
+"id": "krishna-b20",
+"kn": "ದೇವಕಿ ಕಂದ ಮುಕುಂದ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b20.json"
+},
+{
+"id": "krishna-b21",
+"kn": "ನಂದಗೋಪ ನಂದನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b21.json"
+},
+{
+"id": "krishna-b22",
+"kn": "ನಾನೇ ಎಂಬ ಭಾವ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b22.json"
+},
+{
+"id": "krishna-b23",
+"kn": "ಈ ಪರಿಯ ಸೊಬಗಾವ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b23.json"
+},
+{
+"id": "krishna-b24",
+"kn": "ತಲೆಯ ಮೆಟ್ಟಿ ನಾಟ್ಯವಾಡಿದ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b24.json"
+},
+{
+"id": "krishna-b25",
+"kn": "ಲಾಲಿಸಿದಳು ಮಗನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b25.json"
+},
+{
+"id": "krishna-b26",
+"kn": "ಕೃಷ್ಣಾ ನೀ ಬೇಗನೇ ಬಾರೋ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b26.json"
+},
+{
+"id": "krishna-b27",
+"kn": "ಭಕುತ ಜನ ಮುಂದೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b27.json"
+},
+{
+"id": "vishnu-s01",
+"kn": "ಶ್ರೀ ವಿಷ್ಣು ಸ್ತೋತ್ರಂ",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/vishnu-s01.json"
+},
+{
+"id": "vishnu-b01",
+"kn": "ಹರಿ ಕುಣಿದಾ ನಮ್ಮ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b01.json"
+},
+{
+"id": "vishnu-b02",
+"kn": "ಕಾಪಾಡು ಶ್ರೀ ಸತ್ಯನಾರಾಯಣ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b02.json"
+},
+{
+"id": "vishnu-b03",
+"kn": "ನಂಬದಿರು ಈ ದೇಹ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b03.json"
+},
+{
+"id": "vishnu-b04",
+"kn": "ಬಾಗಿಲನು ತೆರೆದು ಸೇವೆಯನು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b04.json"
+},
+{
+"id": "vishnu-b05",
+"kn": "ದೇವ ಬಂದ ನಮ್ಮ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b05.json"
+},
+{
+"id": "vishnu-b06",
+"kn": "ಅಷ್ಟು ದಿನ ಈ ವೈಕುಂಟ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b06.json"
+},
+{
+"id": "vishnu-b07",
+"kn": "ನೀನ್ಯಾಕೋ ನಿನ್ನ ಹಂಗ್ಯಾಕೋ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b07.json"
+},
+{
+"id": "vishnu-b08",
+"kn": "ನೀ ಮಾಯೆಯೊಳಗೋ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b08.json"
+},
+{
+"id": "vishnu-b09",
+"kn": "ಕಣ್ಣಿನೊಳಗೆ ನೋಡು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b09.json"
+},
+{
+"id": "vishnu-b10",
+"kn": "ಯಮನೆಲ್ಲೂ ಕಾಣನೆಂದು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b10.json"
+},
+{
+"id": "vishnu-b11",
+"kn": "ಯಾರಿಗೆ ಯಾರುಂಟು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b11.json"
+},
+{
+"id": "vishnu-b12",
+"kn": "ಅಂಬಿಗಾ ನಾ ನಿನ್ನ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b12.json"
+},
+{
+"id": "vishnu-b13",
+"kn": "ಆಚಾರವಿಲ್ಲದ ನಾಲಿಗೆ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b13.json"
+},
+{
+"id": "vishnu-b14",
+"kn": "ರಘುರಾಮ ಚಂದಿರನೆ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b14.json"
+},
+{
+"id": "vishnu-b15",
+"kn": "ಹಕ್ಕಿಯ ಹೆಗಲೇರಿ ಬಂದವಗೆ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b15.json"
+},
+{
+"id": "vishnu-b16",
+"kn": "ಭೂಷಣಕೆ ಭೂಷಣ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b16.json"
+},
+{
+"id": "vishnu-b17",
+"kn": "ತಿರುಪತಿ ವೆಂಕಟರಮಣ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b17.json"
+},
+{
+"id": "vishnu-b18",
+"kn": "ಎಕ್ಕಲಾರೆ ಕೈ ಎಂಜಲು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b18.json"
+},
+{
+"id": "anjaneya-s01",
+"kn": "ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ಸ್ತೋತ್ರಂ",
+"deity": "anjaneya",
+"type": "s",
+"file": "anjaneya/shlokagalu/anjaneya-s01.json"
+},
+{
+"id": "anjaneya-b01",
+"kn": "ನಂಬಿ ಬಂದೆ ಮುಖ್ಯಪ್ರಾಣ",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b01.json"
+},
+{
+"id": "anjaneya-b02",
+"kn": "ಕೂಸಿನ ಕಂಡೀರಾ",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b02.json"
+},
+{
+"id": "anjaneya-b03",
+"kn": "ಎಲ್ಲಿ ಹನುಮನೋ ಅಲ್ಲೇ",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b03.json"
+},
+{
+"id": "anjaneya-b04",
+"kn": "ಜೈ ಜೈ ಹನುಮಾನ್‌",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b04.json"
+},
+{
+"id": "vitthala-s01",
+"kn": "ಶ್ರೀ ವಿಠಲ ಸ್ತೋತ್ರಂ",
+"deity": "vitthala",
+"type": "s",
+"file": "vitthala/shlokagalu/vitthala-s01.json"
+},
+{
+"id": "vitthala-b01",
+"kn": "ಡಂಗುರವ ಸಾರಿರಯ್ಯ",
+"deity": "vitthala",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b01.json"
+},
+{
+"id": "vitthala-b02",
+"kn": "ಚಿಂತ್ತಾಕೆ ಮಾಡುತಿದಿ",
+"deity": "vitthala",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b02.json"
+},
+{
+"id": "vitthala-b03",
+"kn": "ನಾ ಡೊಂಕಾದರೆ ನಿನ್ನ ನಾಮ",
+"deity": "vitthala",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b03.json"
+},
+{
+"id": "vitthala-b04",
+"kn": "ಜಯತು ಜಯ ವಿಠಲಾ",
+"deity": "vitthala",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b04.json"
+},
+{
+"id": "mangalam-b01",
+"kn": "ಮಂಗಳಂ ಶ್ರೀ ಪಂಚದುರ್ಗೆ",
+"deity": "mangalam",
+"type": "b",
+"file": "mangalam/bhakthigeethegalu/mangalam-b01.json"
+},
+{
+"id": "mangalam-b02",
+"kn": "ಮಂಗಳಂ ಜಯ ಮಂಗಳಂ",
+"deity": "mangalam",
+"type": "b",
+"file": "mangalam/bhakthigeethegalu/mangalam-b02.json"
 }
 ]
 }
