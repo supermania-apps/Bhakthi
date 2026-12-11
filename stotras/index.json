@@ -1094,6 +1094,14 @@
 "type": "b",
 "file": "vitthala/bhakthigeethegalu/vitthala-b04.json"
 },
+ {
+"id": "bhagavad-gita-01",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 1",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-01.json"
+}, 
+  bhagavad-gita-01
 {
 "id": "mangalam-b01",
 "kn": "ಮಂಗಳಂ ಶ್ರೀ ಪಂಚದುರ್ಗೆ",
