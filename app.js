@@ -1,6 +1,7 @@
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-let S={script:'kn',size:26,lh:1.9,bold:0,wake:1,speed:30,meaning:0,fav:[],sp:{},jt:108,jc:{},rec:[],th:'0'};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let S={script:'kn',size:26,lh:1.9,bold:0,wake:1,speed:30,meaning:0,fav:[],sp:{},jt:108,jc:{},rec:[],th:'0',last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem('st')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('st',JSON.stringify(S))}catch(e){}};
 // Devanagari -> Kannada (parallel Unicode blocks) and -> Roman
@@ -29,105 +30,144 @@ else if(TV[c]!==undefined)o+=TV[c];else if(TP[c]!==undefined)o+=TP[c];
 else if(c>='\u0966'&&c<='\u096F')o+=String.fromCharCode(c.charCodeAt(0)+0x280);else o+=c}return o};
 const conv=(s,lg)=>{if(lg==='kn'){if(S.script==='kn')return s;s=toDv(s)}const o=S.script;
 return o==='kn'?toKn(s):o==='en'?toEn(s):o==='ta'?toTa(s):o==='te'?toIn(s,0x300,'ఓం'):o==='ml'?toIn(s,0x400,'ഓം'):s};
-const ttl=e=>S.script==='kn'?e.kn:S.script==='en'?(e.title||toEn(toDv(e.kn))):conv(e.kn,'kn');
-const T={script:'ಲಿಪಿ / ಅನುವಾದ',mean:'ಅರ್ಥ',showM:'ಅರ್ಥ ತೋರಿಸಿ',hideM:'ಅರ್ಥ ಮರೆಮಾಡಿ',speed:'ವೇಗ',size:'ಅಕ್ಷರ ಗಾತ್ರ',lh:'ಸಾಲು ಅಂತರ',bold:'ದಪ್ಪ ಅಕ್ಷರ',wake:'ಪರದೆ ಆನ್ ಇರಲಿ',fav:'ಮೆಚ್ಚಿನದು',add:'ಸೇರಿಸಿ',del:'ತೆಗೆಯಿರಿ',back:'ಹಿಂದೆ',prev:'ಹಿಂದಿನ ಪದ್ಯ',next:'ಮುಂದಿನ ಪದ್ಯ',play:'ಪ್ರಾರಂಭ',pause:'ನಿಲ್ಲಿಸಿ',search:'ಹುಡುಕಿ',favs:'ಮೆಚ್ಚಿನವು',stay:'ಇಲ್ಲ',leave:'ಹೌದು',leaveS:'ಈ ಸ್ತೋತ್ರದಿಂದ ಹೊರಬರಬೇಕೇ?',exit:'ಆಪ್ ಮುಚ್ಚಬೇಕೇ?',none:'ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ',err:'ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.',kn:'ಕನ್ನಡ',sa:'देवनागरी',en:'English',ta:'தமிழ்',te:'తెలుగు',ml:'മലയാളം',share:'ಹಂಚಿಕೊಳ್ಳಿ',shtxt:'ಭಕ್ತಿ — ಸ್ತೋತ್ರ, ಭಜನೆ ಮತ್ತು ಶ್ಲೋಕಗಳ ಆಪ್',copied:'ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ',shl:'ಶ್ಲೋಕಗಳು',bg:'ಭಕ್ತಿಗೀತೆಗಳು',inst:'ಆಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ',ihelp:'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆದು "Add to Home screen" ಆಯ್ಕೆ ಮಾಡಿ',rec:'ಇತ್ತೀಚಿನವು',soon:'ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ',th:'ಓದುವ ಥೀಮ್',th0:'ಸಾಮಾನ್ಯ',ths:'ಸೆಪಿಯಾ',thd:'ರಾತ್ರಿ',jt:'ಜಪ ಗುರಿ',jp:'ಜಪ',jdone:'ಜಪ ಪೂರ್ಣ',jr:'ಮರುಹೊಂದಿಸಿ',spm:'ವೇಗ −',spp:'ವೇಗ +'};
-const L={'l-script':'script','l-mean':'mean','l-speed':'speed','l-size':'size','l-lh':'lh','l-bold':'bold','l-wake':'wake','l-fav':'fav','l-th':'th','l-jt':'jt',jr:'jr',spm:'spm',spp:'spp',back:'back',prev:'prev',next:'next',stay:'stay',leave:'leave'};
-Object.entries(L).forEach(([i,k])=>$('#'+i).textContent=T[k]);$$('[data-s]').forEach(b=>b.textContent=T[b.dataset.s]);$('#q').placeholder=T.search;$$('[data-t]').forEach(b=>b.textContent=T['th'+b.dataset.t]);[1,3,11,21,108].forEach(n=>$('#jt').add(new Option(n,n)));
-let view='home',ld='all',dei=[],idx=[],cur=null,data=null,play=0,last=0,acc=0,inR=0,leaving=0,dMode='';
-// settings
-function apply(){const r=document.documentElement.style;r.setProperty('--fs',S.size+'px');r.setProperty('--lh',S.lh);
-document.body.classList.toggle('b',!!S.bold);
-$$('[data-s]').forEach(b=>b.classList.toggle('on',b.dataset.s===S.script));
-$('#mean').classList.toggle('on',!!S.meaning);$('#mean').textContent=S.meaning?T.hideM:T.showM;
-$('#speed').value=S.speed;$('#size').value=S.size;$('#lh').value=S.lh;$('#bold').checked=!!S.bold;$('#wake').checked=!!S.wake;
-$('#fav').textContent=cur&&S.fav.includes(cur.id)?T.del:T.add;$$('.rd').forEach(e=>e.hidden=!inR);$$('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===S.th));document.body.classList.remove('r-s','r-d');if(inR&&S.th!=='0')document.body.classList.add('r-'+S.th);$('#jt').value=S.jt;if(cur){const n=S.jc[cur.id]||0;$('#jp').textContent=n>=S.jt?T.jdone:T.jp+' '+n+' / '+S.jt}save()}
-$$('[data-s]').forEach(b=>b.onclick=()=>{S.script=b.dataset.s;apply();render()});
-$('#mean').onclick=()=>{S.meaning=+!S.meaning;apply();drawV()};
-$('#speed').oninput=e=>{S.speed=+e.target.value;if(cur)S.sp[cur.id]=S.speed;apply()};
-$('#size').oninput=e=>{S.size=+e.target.value;apply()};$('#lh').oninput=e=>{S.lh=+e.target.value;apply()};
-$('#bold').onchange=e=>{S.bold=+e.target.checked;apply()};
-$('#wake').onchange=e=>{S.wake=+e.target.checked;apply();wl()};
-$('#fav').onclick=()=>{const i=S.fav.indexOf(cur.id);i<0?S.fav.push(cur.id):S.fav.splice(i,1);apply()};
-$('#more').onclick=e=>{e.stopPropagation();$('#menu').hidden=!$('#menu').hidden};
-document.addEventListener('click',e=>{if(!e.target.closest('#menu'))$('#menu').hidden=true});
-// home, list
-const dn=d=>S.script==='en'?d.en:conv(d.kn,'kn');
-function show(v){view=v;inR=v==='reader';$('#home').hidden=v!=='home';$('#cal').hidden=v!=='cal';$('#list').hidden=v!=='list';$('#reader').hidden=!inR;$('#bar').hidden=!inR;$('#back').hidden=v==='home';
-document.body.classList.toggle('home',v==='home');if(v!=='reader'){setPlay(0);cur=null;data=null}scrollTo(0,0);apply();render();wl()}
-function render(){if(view==='home')drawHome();else if(view==='list')drawList();else if(view==='cal')drawCal();else drawV()}
-function tile(label,img,fn){const b=document.createElement('button');b.className='tile';if(img){const i=document.createElement('img');i.src=img;i.alt='';i.onerror=()=>i.remove();b.append(i)}
-const s=document.createElement('span');s.textContent=label;b.append(s);b.onclick=fn;return b}
-function drawHome(){$('#title').textContent='';$('#calb').textContent=conv('ಪಂಚಾಂಗ','kn');const g=$('#grid');g.textContent='';
-$('#favb').hidden=!S.fav.length;$('#recb').hidden=!S.rec.length;
-dei.forEach(d=>g.append(tile(dn(d),'images/'+d.id+'.jpg',()=>openL(d.id))))}
-function openL(d){ld=d;$('#q').value='';history.pushState({l:1},'');show('list');if(d==='all')$('#q').focus()}
-function drawList(){const d=dei.find(x=>x.id===ld);$('#title').textContent=ld==='all'?T.search:ld==='fav'?T.favs:ld==='rec'?T.rec:dn(d);
-const q=$('#q').value.trim().toLowerCase(),box=$('#items');box.textContent='';
-const l=idx.filter(e=>(ld==='all'||(ld==='fav'?S.fav.includes(e.id):ld==='rec'?S.rec.includes(e.id):e.deity===ld))&&(!q||[e.title,e.kn,toEn(toDv(e.kn)),(dei.find(x=>x.id===e.deity)||{}).kn,(dei.find(x=>x.id===e.deity)||{}).en].join(' ').toLowerCase().includes(q)));
-if(!l.length){const p=document.createElement('p');p.className='em';p.textContent=(ld!=='all'&&ld!=='fav'&&ld!=='rec'&&!q)?T.soon:T.none;box.append(p)}
-[['s',T.shl],['b',T.bg]].forEach(([k,n])=>{const g=l.filter(e=>e.type===k);if(!g.length)return;const h=document.createElement('h2');h.textContent=n;box.append(h);
-g.forEach(e=>{const b=document.createElement('button');b.className='it';b.textContent=ttl(e);b.onclick=()=>openS(e);box.append(b)})})}
-$('#q').oninput=drawList;
-// reader
-async function openS(e){try{const r=await fetch('stotras/'+e.file);data=await r.json()}catch(x){alert(T.err);return}
-cur=e;S.speed=S.sp[e.id]||S.speed;S.rec=[e.id,...S.rec.filter(x=>x!==e.id)].slice(0,5);history.pushState({r:1},'');show('reader')}
-function drawV(){if(!data)return;$('#title').textContent=ttl(cur);const box=$('#verses');box.textContent='';
-data.verses.forEach(v=>{const d=document.createElement('div');d.className='v';const p=document.createElement('p');p.className='t';p.textContent=conv(v.t,data.lang);
-if(v.r>1){const s=document.createElement('span');s.className='rp';s.textContent=' (x'+v.r+')';p.append(s)}d.append(p);
-if(S.meaning&&v.m){const m=document.createElement('p');m.className='m';m.textContent=v.m;d.append(m)}
-d.onclick=()=>{$$('.v.cur').forEach(x=>x.classList.remove('cur'));d.classList.add('cur')};box.append(d)})}
-function closeR(){show('list')}
-// auto-scroll and verse stepping
-function mark(){const el=document.elementFromPoint(innerWidth/2,innerHeight*.4),v=el&&el.closest('.v');
-if(v&&!v.classList.contains('cur')){$$('.v.cur').forEach(x=>x.classList.remove('cur'));v.classList.add('cur')}}
-function tick(t){if(!play)return;acc+=S.speed*(t-last)/1000;last=t;const px=Math.floor(acc);if(px){scrollBy(0,px);acc-=px}
-if(innerHeight+scrollY>=document.body.scrollHeight-2)setPlay(0);mark();requestAnimationFrame(tick)}
-function setPlay(on){play=on;$('#play').textContent=on?T.pause:T.play;$('#play').classList.toggle('on',!!on);if(on){last=performance.now();requestAnimationFrame(tick)}}
-$('#play').onclick=()=>setPlay(+!play);
-function step(d){const vs=$$('.v');let i=vs.findIndex(v=>v.classList.contains('cur'));if(i<0)i=0;else i=Math.max(0,Math.min(vs.length-1,i+d));
-vs.forEach(v=>v.classList.remove('cur'));vs[i].classList.add('cur');scrollTo({top:vs[i].offsetTop-innerHeight*.25,behavior:'smooth'})}
-$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);
-// keep screen awake
-let lock=null;async function wl(){try{if(lock){await lock.release();lock=null}if(inR&&S.wake&&navigator.wakeLock)lock=await navigator.wakeLock.request('screen')}catch(e){}}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)wl()});
-// back button popup
-function ask(q,mode){dMode=mode;$('#dq').textContent=q;$('#dlg').hidden=false}
-$('#back').onclick=()=>history.back();
-addEventListener('popstate',()=>{if(leaving)return;if(view==='reader')ask(T.leaveS,'r');else if(view==='list'||view==='cal')show('home');else ask(T.exit,'h')});
-$('#stay').onclick=()=>{$('#dlg').hidden=true;history.pushState(dMode==='r'?{r:1}:{g:1},'')};
-$('#leave').onclick=()=>{$('#dlg').hidden=true;if(dMode==='r')closeR();else{leaving=1;history.back()}};
+const cv=s=>conv(s,'kn');
+const T={script:'ಲಿಪಿ / ಅನುವಾದ',mean:'ಅರ್ಥ',showM:'ಅರ್ಥ ತೋರಿಸಿ',hideM:'ಅರ್ಥ ಮರೆಮಾಡಿ',speed:'ವೇಗ',size:'ಅಕ್ಷರ ಗಾತ್ರ',lh:'ಸಾಲು ಅಂತರ',bold:'ದಪ್ಪ ಅಕ್ಷರ',wake:'ಪರದೆ ಆನ್ ಇರಲಿ',back:'ಹಿಂದೆ',play:'▶︎',pause:'❚❚',search:'ಹುಡುಕಿ',sch:'ಸ್ತೋತ್ರ ಅಥವಾ ಹಾಡು ಹುಡುಕಿ',stay:'ಇಲ್ಲ',leave:'ಹೌದು',leaveS:'ಈ ಸ್ತೋತ್ರದಿಂದ ಹೊರಬರಬೇಕೇ?',exit:'ಆಪ್ ಮುಚ್ಚಬೇಕೇ?',none:'ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ',err:'ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.',soon:'ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ',th:'ಓದುವ ಥೀಮ್',th0:'ಸಾಮಾನ್ಯ',ths:'ಸೆಪಿಯಾ',thd:'ರಾತ್ರಿ',jt:'ಜಪ ಗುರಿ',jp:'ಜಪ',jdone:'ಜಪ ಪೂರ್ಣ',jr:'ಮರುಹೊಂದಿಸಿ',share:'ಹಂಚಿಕೊಳ್ಳಿ',shtxt:'ಭಕ್ತಿ — ಸ್ತೋತ್ರ, ಭಜನೆ ಮತ್ತು ಶ್ಲೋಕಗಳ ಆಪ್',copied:'ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ',inst:'ಆಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ',ihelp:'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆದು "Add to Home screen" ಆಯ್ಕೆ ಮಾಡಿ',kn:'ಕನ್ನಡ',sa:'देवनागरी',en:'English',ta:'தமிழ்',te:'తెలుగు',ml:'മലയാളം',shl:'ಸ್ತೋತ್ರಗಳು',bg:'ಭಕ್ತಿಗೀತೆಗಳು',ctl:'ನಿಯಂತ್ರಣ',home:'ಹೋಮ್',pan:'ಪಂಚಾಂಗ',cal:'ಕ್ಯಾಲೆಂಡರ್',fav:'ಮೆಚ್ಚಿನವು',favT:'ಮೆಚ್ಚಿನವು ಮತ್ತು ಇತ್ತೀಚಿನವು',lastRead:'ಕೊನೆಯದಾಗಿ ಓದಿದ್ದು',resume:'ಮುಂದುವರಿಸಿ',mine:'ನನ್ನ ಮೆಚ್ಚಿನವುಗಳು',recent:'ಇತ್ತೀಚಿನವು',verse:'ಪದ್ಯ',sank:'ಸಂಕ್ರಮಣ',hol:'ರಜಾದಿನಗಳು',hl:'ಮುಖ್ಯಾಂಶಗಳು & ಹಬ್ಬಗಳು',empty:'ಇನ್ನೂ ಯಾವುದೂ ಇಲ್ಲ'};
+const L={'l-script':'script','l-mean':'mean','l-speed':'speed','l-size':'size','l-lh':'lh','l-bold':'bold','l-wake':'wake','l-th':'th','l-jt':'jt',jr:'jr',shr:'share',inst:'inst',srch:'search',stay:'stay',leave:'leave',ctl:'ctl'};
+Object.entries(L).forEach(([i,k])=>$('#'+i).textContent=T[k]);
+$$('[data-s]').forEach(b=>b.textContent=T[b.dataset.s]);$$('[data-t]').forEach(b=>b.textContent=T['th'+b.dataset.t]);$$('[data-tab]').forEach(b=>b.querySelector('span').textContent=T[b.dataset.tab]);
+$('#q').placeholder=T.sch;[1,3,11,21,108].forEach(n=>$('#jt').add(new Option(n,n)));
 const CN={t:'ಪ್ರತಿಪದೆ ದ್ವಿತೀಯ ತೃತೀಯ ಚತುರ್ಥಿ ಪಂಚಮಿ ಷಷ್ಠಿ ಸಪ್ತಮಿ ಅಷ್ಟಮಿ ನವಮಿ ದಶಮಿ ಏಕಾದಶಿ ದ್ವಾದಶಿ ತ್ರಯೋದಶಿ ಚತುರ್ದಶಿ'.split(' '),
 n:'ಅಶ್ವಿನಿ ಭರಣಿ ಕೃತ್ತಿಕಾ ರೋಹಿಣಿ ಮೃಗಶಿರಾ ಆರ್ದ್ರಾ ಪುನರ್ವಸು ಪುಷ್ಯ ಆಶ್ಲೇಷಾ ಮಘಾ ಪೂರ್ವಫಲ್ಗುಣಿ ಉತ್ತರಫಲ್ಗುಣಿ ಹಸ್ತ ಚಿತ್ರಾ ಸ್ವಾತಿ ವಿಶಾಖಾ ಅನುರಾಧಾ ಜ್ಯೇಷ್ಠಾ ಮೂಲಾ ಪೂರ್ವಾಷಾಢಾ ಉತ್ತರಾಷಾಢಾ ಶ್ರವಣ ಧನಿಷ್ಠಾ ಶತಭಿಷಾ ಪೂರ್ವಾಭಾದ್ರ ಉತ್ತರಾಭಾದ್ರ ರೇವತಿ'.split(' '),
 y:'ವಿಷ್ಕಂಭ ಪ್ರೀತಿ ಆಯುಷ್ಮಾನ್ ಸೌಭಾಗ್ಯ ಶೋಭನ ಅತಿಗಂಡ ಸುಕರ್ಮ ಧೃತಿ ಶೂಲ ಗಂಡ ವೃದ್ಧಿ ಧ್ರುವ ವ್ಯಾಘಾತ ಹರ್ಷಣ ವಜ್ರ ಸಿದ್ಧಿ ವ್ಯತೀಪಾತ ವರೀಯಾನ್ ಪರಿಘ ಶಿವ ಸಿದ್ಧ ಸಾಧ್ಯ ಶುಭ ಶುಕ್ಲ ಬ್ರಹ್ಮ ಐಂದ್ರ ವೈಧೃತಿ'.split(' '),
 k:'ಬವ ಬಾಲವ ಕೌಲವ ತೈತಿಲ ಗರಜ ವಣಿಜ ವಿಷ್ಟಿ ಶಕುನಿ ಚತುಷ್ಪಾದ ನಾಗ ಕಿಂಸ್ತುಘ್ನ'.split(' '),
 r:'ಮೇಷ ವೃಷಭ ಮಿಥುನ ಕರ್ಕ ಸಿಂಹ ಕನ್ಯಾ ತುಲಾ ವೃಶ್ಚಿಕ ಧನು ಮಕರ ಕುಂಭ ಮೀನ'.split(' '),
 w:'ರವಿ ಸೋಮ ಮಂಗಳ ಬುಧ ಗುರು ಶುಕ್ರ ಶನಿ'.split(' '),
+ms:'ಚೈತ್ರ ವೈಶಾಖ ಜ್ಯೇಷ್ಠ ಆಷಾಢ ಶ್ರಾವಣ ಭಾದ್ರಪದ ಆಶ್ವಯುಜ ಕಾರ್ತಿಕ ಮಾರ್ಗಶಿರ ಪುಷ್ಯ ಮಾಘ ಫಾಲ್ಗುಣ'.split(' '),
+ru:'ಶಿಶಿರ ವಸಂತ ಗ್ರೀಷ್ಮ ವರ್ಷಾ ಶರದ್ ಹೇಮಂತ'.split(' '),
 m:'ಜನವರಿ ಫೆಬ್ರವರಿ ಮಾರ್ಚ್ ಏಪ್ರಿಲ್ ಮೇ ಜೂನ್ ಜುಲೈ ಆಗಸ್ಟ್ ಸೆಪ್ಟೆಂಬರ್ ಅಕ್ಟೋಬರ್ ನವೆಂಬರ್ ಡಿಸೆಂಬರ್'.split(' ')};
-const cv=s=>conv(s,'kn'),tn=i=>i===15?'ಹುಣ್ಣಿಮೆ':i===30?'ಅಮಾವಾಸ್ಯೆ':(i<15?'ಶು. ':'ಕೃ. ')+CN.t[(i-1)%15];
-let calT='p';
-const getJ=async p=>{try{return await(await fetch('calendar/'+p)).json()}catch(e){return null}};
-async function drawCal(){$('#title').textContent=cv('ಪಂಚಾಂಗ');
-$$('[data-c]').forEach(b=>{b.textContent=cv({p:'ಪಂಚಾಂಗ',s:'ಸಂಕ್ರಮಣ',h:'ರಜಾದಿನಗಳು'}[b.dataset.c]);b.classList.toggle('on',b.dataset.c===calT)});
-const sel=$('#cm'),cur=sel.value||'1';sel.textContent='';CN.m.forEach((n,i)=>sel.add(new Option(cv(n)+' 2027',i+1)));sel.value=cur;sel.hidden=calT==='s';
-const m=+cur,b=$('#cbody');b.textContent='';
-if(calT==='p'){const d=await getJ('panchanga/2027-'+String(m).padStart(2,'0')+'.json');if(!d){b.textContent=T.err;return}
-const c=(a,k)=>cv(CN[k][a[0]])+'<br><small>'+a[1]+'</small>';
-b.innerHTML='<p class="nt">'+cv('ಬೆಂಗಳೂರು · ಸಮಯ ಗಂಟೆ.ನಿಮಿಷ (24 ಕ್ಕಿಂತ ಹೆಚ್ಚು = ಮರುದಿನ ಬೆಳಗ್ಗೆ)')+'</p><div class="tw"><table><tr><th>'+['ದಿನ','ತಿಥಿ','ನಕ್ಷತ್ರ','ಯೋಗ','ಕರಣ','ಚಂದ್ರ ರಾಶಿ'].map(cv).join('</th><th>')+'</th></tr>'+d.days.map(x=>'<tr><td>'+x.d+'<br><small>'+cv(CN.w[x.w])+'</small></td><td>'+cv(tn(x.t[0]))+'<br><small>'+x.t[1]+'</small></td><td>'+c(x.n,'n')+'</td><td>'+c(x.y,'y')+'</td><td>'+c(x.k,'k')+'</td><td>'+cv(CN.r[x.r])+'</td></tr>').join('')+'</table></div>'}
-else{const d=await getJ(calT==='s'?'sankramana/2027.json':'rajadinagalu/2027.json');if(!d){b.textContent=T.err;return}
-const dm=x=>+x.dt.slice(8)+' '+cv(CN.m[+x.dt.slice(5,7)-1]);
-b.innerHTML=(calT==='s'?d.map(x=>'<div class="cs"><b>'+dm(x)+'</b><span>'+cv(CN.r[x.r]+' ಸಂಕ್ರಮಣ'+(x.r===9?' (ಮಕರ ಸಂಕ್ರಾಂತಿ)':''))+'</span><span>'+x.tm+'</span></div>'):d.filter(x=>+x.dt.slice(5,7)===m).map(x=>'<div class="cs"><b>'+dm(x)+'</b><span>'+cv(x.kn)+'</span></div>')).join('')||'<p class="em">'+T.none+'</p>'}}
-$$('[data-c]').forEach(b=>b.onclick=()=>{calT=b.dataset.c;drawCal()});$('#cm').onchange=drawCal;
-$('#calb').onclick=()=>{history.pushState({l:1},'');show('cal')};
-let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
-const inst=$('#inst');inst.textContent=T.inst;if(matchMedia('(display-mode: standalone)').matches)inst.hidden=true;
-inst.onclick=async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null}else alert(T.ihelp)};
-addEventListener('appinstalled',()=>inst.hidden=true);
-$('#srch').textContent=T.search;$('#srch').onclick=()=>openL('all');$('#favb').textContent=T.favs;$('#favb').onclick=()=>openL('fav');$('#recb').textContent=T.rec;$('#recb').onclick=()=>openL('rec');
+const DEIM=['vishnu','saraswati','eshwara','rama','narasimha','gayatri','vitthala','krishna','ganesha','devi','devaranama','bhagavadgite'];
+let view='home',from='home',dei=[],idx=[],cur=null,data=null,ld='all',play=0,last=0,acc=0,leaving=0,dMode='',calM=1,calDay=null,panT='p',panM=1,MC={},HD=null,SK=null;
+const tabOf={home:'home',list:'home',reader:'home',pan:'pan',cal:'cal',fav:'fav'};
+const dn=d=>S.script==='en'?d.en:cv(d.kn);
+const ttl=e=>S.script==='kn'?e.kn:S.script==='en'?(e.title||toEn(toDv(e.kn))):cv(e.kn);
+const heart=()=>cur&&S.fav.includes(cur.id);
+function apply(){const r=document.documentElement.style;r.setProperty('--fs',S.size+'px');r.setProperty('--lh',S.lh);
+document.body.classList.toggle('b',!!S.bold);$$('[data-s]').forEach(b=>b.classList.toggle('on',b.dataset.s===S.script));
+$('#mean').classList.toggle('on',!!S.meaning);$('#mean').textContent=S.meaning?T.hideM:T.showM;
+$('#speed').value=S.speed;$('#size').value=S.size;$('#lh').value=S.lh;$('#bold').checked=!!S.bold;$('#wake').checked=!!S.wake;
+$$('.rd').forEach(e=>e.hidden=view!=='reader');$$('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===S.th));
+document.body.classList.remove('r-s','r-d');if(view==='reader'&&S.th!=='0')document.body.classList.add('r-'+S.th);
+$('#jt').value=S.jt;$('#spv').textContent=(S.speed/30).toFixed(1)+'x';
+if(cur){const n=S.jc[cur.id]||0;$('#jp').textContent=n>=S.jt?T.jdone:T.jp+' '+n+' / '+S.jt;$('#hrt').textContent=heart()?'♥︎':'♡︎'}save()}
+$$('[data-s]').forEach(b=>b.onclick=()=>{S.script=b.dataset.s;apply();render()});
+$('#mean').onclick=()=>{S.meaning=+!S.meaning;apply();drawV()};
+$('#speed').oninput=e=>{S.speed=+e.target.value;if(cur)S.sp[cur.id]=S.speed;apply()};
+$('#size').oninput=e=>{S.size=+e.target.value;apply()};$('#lh').oninput=e=>{S.lh=+e.target.value;apply()};
+$('#bold').onchange=e=>{S.bold=+e.target.checked;apply()};$('#wake').onchange=e=>{S.wake=+e.target.checked;apply();wl()};
 $$('[data-t]').forEach(b=>b.onclick=()=>{S.th=b.dataset.t;apply()});
 $('#jt').onchange=e=>{S.jt=+e.target.value;apply()};$('#jr').onclick=()=>{if(cur){S.jc[cur.id]=0;apply()}};
 $('#jp').onclick=()=>{if(!cur)return;const n=S.jc[cur.id]||0;if(n>=S.jt)S.jc[cur.id]=0;else{S.jc[cur.id]=n+1;if(n+1>=S.jt&&navigator.vibrate)navigator.vibrate([200,100,200])}apply()};
-$('#shr').textContent=T.share;$('#shr').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:'Bhakthi',text:T.shtxt,url:u});else{await navigator.clipboard.writeText(u);alert(T.copied)}}catch(e){}};
+$('#hrt').onclick=()=>{const i=S.fav.indexOf(cur.id);i<0?S.fav.push(cur.id):S.fav.splice(i,1);apply()};
+const openMenu=e=>{e.stopPropagation();$('#menu').hidden=!$('#menu').hidden};$('#more').onclick=openMenu;$('#ctl').onclick=openMenu;
+document.addEventListener('click',e=>{if(!e.target.closest('#menu'))$('#menu').hidden=true});
 const stp=d=>{S.speed=Math.max(5,Math.min(120,S.speed+d));if(cur)S.sp[cur.id]=S.speed;apply()};$('#spm').onclick=()=>stp(-5);$('#spp').onclick=()=>stp(5);
+$('#shr').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:'Bhakthi',text:T.shtxt,url:u});else{await navigator.clipboard.writeText(u);alert(T.copied)}}catch(e){}};
+let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+if(matchMedia('(display-mode: standalone)').matches)$('#inst').hidden=true;
+$('#inst').onclick=async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null}else alert(T.ihelp)};
+// navigation
+function show(v){if(v!=='reader')setPlay(0);view=v;$$('main').forEach(m=>m.hidden=m.id!==v);$('#bar').hidden=v!=='reader';
+$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tabOf[v]));document.body.classList.toggle('home',v==='home');
+if(v!=='reader'){cur=null;data=null}scrollTo(0,0);render();apply();wl()}
+function render(){const t=$('#title');$('#back').hidden=!(view==='list'||view==='reader'||(view==='cal'&&calDay));
+if(view==='home'){t.textContent=cv('ಭಕ್ತಿ');drawHome()}else if(view==='list')drawList();else if(view==='reader')drawV();
+else if(view==='pan'){t.textContent=cv(T.pan);drawPan()}else if(view==='cal'){t.textContent=cv(T.cal);drawCal()}else{t.textContent=cv(T.favT);drawFav()}}
+$$('#tabs button').forEach(b=>b.onclick=()=>{calDay=null;if(view===b.dataset.tab)return;history.pushState({l:1},'');show(b.dataset.tab)});
+$('#back').onclick=()=>history.back();
+// home, list
+function drawHome(){const g=$('#grid');g.textContent='';dei.forEach(d=>{const b=el('button','tile');const i=el('img');i.src='images/'+d.id+'.jpg';i.alt='';i.onerror=()=>i.remove();b.append(i,el('span','',dn(d)));b.onclick=()=>openL(d.id);g.append(b)})}
+$('#srch').onclick=()=>openL('all');
+function openL(d){ld=d;$('#q').value='';history.pushState({l:1},'');show('list');if(d==='all')$('#q').focus()}
+function drawList(){const d=dei.find(x=>x.id===ld);$('#title').textContent=ld==='all'?T.search:dn(d);
+const q=$('#q').value.trim().toLowerCase(),box=$('#items');box.textContent='';
+const l=idx.filter(e=>(ld==='all'||e.deity===ld)&&(!q||[e.title,e.kn,toEn(toDv(e.kn)),(dei.find(x=>x.id===e.deity)||{}).kn,(dei.find(x=>x.id===e.deity)||{}).en].join(' ').toLowerCase().includes(q)));
+if(!l.length)box.append(el('p','em',(ld!=='all'&&!q)?T.soon:T.none));
+[['s',T.shl],['b',T.bg]].forEach(([k,n])=>{const g=l.filter(e=>e.type===k);if(!g.length)return;box.append(el('h2','',n),el('div','orn'));
+g.forEach(e=>{const b=el('button','it');b.append(el('i',k==='s'?'ic om':'ic',k==='s'?'ॐ':'✿'),el('span','',ttl(e)),el('i','ch','›'));b.onclick=()=>openS(e);box.append(b)})})}
+$('#q').oninput=drawList;
+// reader
+async function openS(e,v0){try{data=await(await fetch('stotras/'+e.file)).json()}catch(x){alert(T.err);return}
+from=view==='reader'?'home':view;cur=e;S.speed=S.sp[e.id]||S.speed;S.rec=[e.id,...S.rec.filter(x=>x!==e.id)].slice(0,8);S.last={id:e.id,v:v0||0};
+history.pushState({r:1},'');show('reader');if(v0)setTimeout(()=>{const v=$$('.v')[v0];if(v)scrollTo({top:v.offsetTop-130})},80)}
+function drawV(){if(!data)return;$('#title').textContent=ttl(cur);const box=$('#verses');box.textContent='';
+data.verses.forEach(v=>{const d=el('div','v');const p=el('p','t',conv(v.t,data.lang));
+if(v.r>1)p.append(el('span','rp',' (x'+v.r+')'));d.append(p);if(S.meaning&&v.m)d.append(el('p','m',v.m));
+d.onclick=()=>{$$('.v.cur').forEach(x=>x.classList.remove('cur'));d.classList.add('cur')};box.append(d)})}
+function mark(){const e=document.elementFromPoint(innerWidth/2,innerHeight*.4),v=e&&e.closest('.v');
+if(v&&!v.classList.contains('cur')){$$('.v.cur').forEach(x=>x.classList.remove('cur'));v.classList.add('cur');if(cur){S.last={id:cur.id,v:$$('.v').indexOf?0:[...v.parentNode.children].indexOf(v)};save()}}}
+function tick(t){if(!play)return;acc+=S.speed*(t-last)/1000;last=t;const px=Math.floor(acc);if(px){scrollBy(0,px);acc-=px}
+if(innerHeight+scrollY>=document.body.scrollHeight-2)setPlay(0);mark();requestAnimationFrame(tick)}
+function setPlay(on){play=on;$('#play').textContent=on?T.pause:T.play;$('#play').classList.toggle('on',!!on);if(on){last=performance.now();requestAnimationFrame(tick)}}
+$('#play').onclick=()=>setPlay(+!play);
+function step(d){const vs=$$('.v');let i=vs.findIndex(v=>v.classList.contains('cur'));if(i<0)i=0;else i=Math.max(0,Math.min(vs.length-1,i+d));
+vs.forEach(v=>v.classList.remove('cur'));vs[i].classList.add('cur');if(cur){S.last={id:cur.id,v:i};save()}scrollTo({top:vs[i].offsetTop-130,behavior:'smooth'})}
+$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);
+let lock=null;async function wl(){try{if(lock){await lock.release();lock=null}if(view==='reader'&&S.wake&&navigator.wakeLock)lock=await navigator.wakeLock.request('screen')}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)wl()});
+// favourites
+function row(e,fav){const b=el('button','it');b.append(el('i','ic',fav?'♥︎':(e.type==='s'?'ॐ':'✿')),el('span','',ttl(e)),el('i','ch','›'));b.onclick=()=>openS(e);return b}
+function drawFav(){const b=$('#fav');b.textContent='';const find=id=>idx.find(e=>e.id===id);
+b.append(el('h2','',T.lastRead),el('div','orn'));const L0=S.last&&find(S.last.id);
+if(L0){const c=el('div','card');const dd=dei.find(x=>x.id===L0.deity);c.append(el('b','',ttl(L0)),el('small','',(L0.type==='s'?T.shl:T.bg)+' • '+(dd?dn(dd):'')),el('small','',T.verse+' '+((S.last.v||0)+1)));
+const r=el('button','pill',T.resume);r.onclick=()=>openS(L0,S.last.v);c.append(r);b.append(c)}else b.append(el('p','em',T.empty));
+S.rec.filter(id=>!L0||id!==L0.id).map(find).filter(Boolean).slice(0,5).forEach(e=>b.append(row(e)));
+b.append(el('h2','',T.mine),el('div','orn'));const f=S.fav.map(find).filter(Boolean);if(!f.length)b.append(el('p','em',T.empty));f.forEach(e=>b.append(row(e,1)))}
+// back button popup
+function ask(q,mode){dMode=mode;$('#dq').textContent=q;$('#dlg').hidden=false}
+addEventListener('popstate',()=>{if(leaving)return;if(view==='reader')ask(T.leaveS,'r');else if(view==='cal'&&calDay){calDay=null;render()}else if(view!=='home')show('home');else ask(T.exit,'h')});
+$('#stay').onclick=()=>{$('#dlg').hidden=true;history.pushState(dMode==='r'?{r:1}:{g:1},'')};
+$('#leave').onclick=()=>{$('#dlg').hidden=true;if(dMode==='r')show(from==='reader'?'home':from);else{leaving=1;history.back()}};
+// calendar helpers
+const getJ=async p=>{try{return await(await fetch('calendar/'+p)).json()}catch(e){return null}};
+const getM=async m=>MC[m]||(MC[m]=await getJ('panchanga/2027-'+String(m).padStart(2,'0')+'.json'));
+const wd=(m,d)=>new Date(2027,m-1,d).getDay(),f2=t=>String(t).replace(':','.');
+const tn=i=>i===15?'ಹುಣ್ಣಿಮೆ':i===30?'ಅಮಾವಾಸ್ಯೆ':(i<15?'ಶು. ':'ಕೃ. ')+CN.t[(i-1)%15];
+const tp=tm=>{const h=+tm.slice(0,2);return h<4||h>=19?'ರಾತ್ರಿ':h<12?'ಬೆಳಿಗ್ಗೆ':h<16?'ಮಧ್ಯಾಹ್ನ':'ಸಾಯಂಕಾಲ'};
+const SKN={9:'ಮಕರ ಸಂಕ್ರಾಂತಿ ಪುಣ್ಯಕಾಲ',0:'ಸೌರ ಯುಗಾದಿ',3:'ದಕ್ಷಿಣಾಯನ ಆರಂಭ'};
+async function loadAll(){if(!HD)HD=await getJ('rajadinagalu/2027.json')||[];if(!SK)SK=await getJ('sankramana/2027.json')||[]}
+const evs=(m,days)=>{const o={};const add=(d,t)=>(o[d]=o[d]||[]).push(t);
+(HD||[]).filter(x=>+x.dt.slice(5,7)===m).forEach(x=>add(+x.dt.slice(8),x.kn));
+(SK||[]).filter(x=>+x.dt.slice(5,7)===m).forEach(x=>add(+x.dt.slice(8),CN.r[x.r]+' ಸಂಕ್ರಮಣ'));
+days.forEach(x=>{const t=x.t[0];if(t===11||t===26)add(x.d,'ಏಕಾದಶಿ');else if(t===30)add(x.d,'ಅಮಾವಾಸ್ಯೆ');else if(t===15)add(x.d,'ಹುಣ್ಣಿಮೆ')});return o};
+// calendar tab
+async function drawCal(){const b=$('#cal');await loadAll();const D=await getM(calM);if(!D){b.textContent=T.err;return}if(calDay)return drawDay(D);
+b.textContent='';const st=el('div','strip');CN.m.forEach((n,i)=>{const x=el('button',i+1===calM?'on':'',cv(n)+' 2027');x.onclick=()=>{calM=i+1;drawCal()};st.append(x)});b.append(st);
+const di=dei.find(x=>x.id===DEIM[calM-1]);const bn=el('div','banner');const im=el('img');im.src='images/'+DEIM[calM-1]+'.jpg';im.alt='';im.onerror=()=>im.remove();
+const first=D.days[0],lastD=D.days[D.days.length-1];const ml=CN.ms[first.ms]===CN.ms[lastD.ms]?CN.ms[first.ms]:CN.ms[first.ms]+' - '+CN.ms[lastD.ms];
+bn.append(im,el('div','cap',cv(CN.m[calM-1])+' 2027 | '+cv(ml)+' | ಶಕ '+(first.sh?1949:1948)));b.append(bn);
+const g=el('div','grid7');CN.w.forEach(w=>g.append(el('div','wh',cv(w))));for(let i=0;i<first.w;i++)g.append(el('div','cell e'));
+const E=evs(calM,D.days);D.days.forEach(x=>{const c=el('button','cell'+(E[x.d]?' fe':''));c.append(el('b','',x.d),el('small','',cv(x.t[0]===15||x.t[0]===30?tn(x.t[0]):(x.t[0]===11||x.t[0]===26?'ಏಕಾದಶಿ':tn(x.t[0])))));if(E[x.d])c.append(el('i','dot'));
+c.onclick=()=>{calDay=x;history.pushState({l:1},'');render()};g.append(c)});b.append(g);
+b.append(el('h2','',cv(T.hl)),el('div','orn'));const bx=el('div','card');Object.keys(E).sort((p,q)=>p-q).forEach(d=>E[d].forEach(t=>bx.append(el('p','hl','● '+d+' '+cv(CN.m[calM-1])+' • '+cv(CN.w[wd(calM,d)]+'ವಾರ')+' • '+cv(t)))));b.append(bx)}
+function drawDay(D){const b=$('#cal'),x=calDay;b.textContent='';const m=calM,di=dei.find(q=>q.id===DEIM[m-1]);
+const E=evs(m,D.days)[x.d];const c=el('div','card dcard');const l=el('div','dl');l.append(el('span','',cv(CN.w[x.w]+'ವಾರ')),el('b','big',x.d),el('span','',cv(CN.m[m-1])));
+const r=el('div','dr');r.append(el('b','',cv((x.ad?'ಅಧಿಕ ':'')+CN.ms[x.ms])),el('span','',cv(tn(x.t[0]))),el('span','',cv('ಕಲಿಯುಗ ವರ್ಷ '+(x.sh?5129:5128))));c.append(l,r);b.append(c);
+if(E)b.append(el('div','ban2',cv(E.join(', '))));
+const R=[['ಸೂರ್ಯೋದಯ','ಬೆಳಗ್ಗೆ '+f2(x.sr)],['ಸೂರ್ಯಾಸ್ತ','ಸಾಯಂಕಾಲ '+f2(x.ss)],['ಶಕ ಸಂವತ್','ಶ್ರೀ ಶಾಲಿವಾಹನ ಶಕೆ '+(x.sh?1949:1948)+', '+(x.sh?'ಪ್ಲವಂಗ':'ಪರಾಭವ')+' ನಾಮ ಸಂವತ್ಸರ'],['ಅಯನ',x.ay?'ದಕ್ಷಿಣಾಯನ':'ಉತ್ತರಾಯಣ'],['ಋತು','ಸೌರ '+CN.ru[x.ru]+' ಋತು'],['ಮಾಸ',(x.ad?'ಅಧಿಕ ':'')+CN.ms[x.ms]],['ಪಕ್ಷ',x.t[0]<=15?'ಶುಕ್ಲ':'ಕೃಷ್ಣ'],['ತಿಥಿ',(x.t[0]===15?'ಹುಣ್ಣಿಮೆ':x.t[0]===30?'ಅಮಾವಾಸ್ಯೆ':CN.t[(x.t[0]-1)%15])+' '+x.t[1]+' ವರೆಗೆ'],['ದಿನ',CN.w[x.w]+'ವಾರ'],['ನಕ್ಷತ್ರ',CN.n[x.n[0]]+' '+x.n[1]+' ವರೆಗೆ'],['ಯೋಗ',CN.y[x.y[0]]+' '+x.y[1]+' ವರೆಗೆ'],['ಪ್ರಥಮ ಕರಣ',CN.k[x.k[0]]+' '+x.k[1]+' ವರೆಗೆ'],['ದ್ವಿತೀಯ ಕರಣ',CN.k[x.k2[0]]+' '+x.k2[1]+' ವರೆಗೆ'],['ಚಂದ್ರ ರಾಶಿ',CN.r[x.r]+(x.rc?' → '+CN.r[x.rc[0]]+' '+x.rc[1]:'')]];
+R.forEach(([k,v])=>{const q=el('div','kv');q.append(el('b','',cv(k)),el('span','',cv(v)));b.append(q)});
+const nv=el('div','nav2');const pv=el('button','pill','‹ '+cv('ಹಿಂದಿನ ದಿನ')),nx=el('button','pill',cv('ಮುಂದಿನ ದಿನ')+' ›');
+const go=async d=>{let i=D.days.indexOf(x)+d;if(i<0&&m>1){calM--;const P=await getM(calM);calDay=P.days[P.days.length-1]}else if(i>=D.days.length&&m<12){calM++;calDay=(await getM(calM)).days[0]}else if(i>=0&&i<D.days.length)calDay=D.days[i];drawCal()};
+pv.onclick=()=>go(-1);nx.onclick=()=>go(1);nv.append(pv,nx);b.append(nv)}
+// panchanga tab
+async function drawPan(){const b=$('#pan');await loadAll();b.textContent='';const pl=el('div','pills');[['p',T.pan],['s',T.sank],['h',T.hol]].forEach(([k,n])=>{const x=el('button',k===panT?'on':'',cv(n));x.onclick=()=>{panT=k;drawPan()};pl.append(x)});b.append(pl);
+if(panT==='p'){const sel=el('select');sel.id='pm';CN.m.forEach((n,i)=>sel.add(new Option(cv(n)+' 2027',i+1)));sel.value=panM;sel.onchange=()=>{panM=+sel.value;drawPan()};b.append(sel);
+const D=await getM(panM);if(!D){b.append(el('p','em',T.err));return}
+D.days.forEach(x=>{const c=el('div','dc');c.append((()=>{const q=el('div','bd');q.append(el('b','',x.d),el('small','',cv(CN.w[x.w])));return q})());const g=el('div','dg');
+[['ತಿಥಿ',tn(x.t[0])+' '+x.t[1]],['ನಕ್ಷತ್ರ',CN.n[x.n[0]]+' '+x.n[1]],['ಯೋಗ',CN.y[x.y[0]]+' '+x.y[1]],['ಕರಣ',CN.k[x.k[0]]+' '+x.k[1]],['ಚಂದ್ರ ರಾಶಿ',CN.r[x.r]]].forEach(([k,v])=>{const q=el('div');q.append(el('small','',cv(k)),el('span','',cv(v)));g.append(q)});c.append(g);
+c.onclick=()=>{calM=panM;calDay=x;history.pushState({l:1},'');show('cal')};b.append(c)})}
+else if(panT==='s'){SK.forEach(x=>{const c=el('div','rc');const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);c.append(el('div','gb',cv(d+' '+CN.m[mo-1].slice(0,3))),(()=>{const q=el('div','tx');q.append(el('b','',cv(CN.r[x.r]+' ಸಂಕ್ರಮಣ')));if(SKN[x.r]!==undefined)q.append(el('small','',cv(SKN[x.r])));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(tp(x.tm)+' '+x.tm)),el('small','',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}
+else{let pm=0;HD.forEach(x=>{const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);if(mo!==pm){pm=mo;b.append(el('h3','',cv(CN.m[mo-1])))}
+const c=el('div','rc');c.append(el('div','gb',cv(d+' '+CN.m[mo-1].slice(0,3))),(()=>{const q=el('div','tx');q.append(el('b','',cv(x.kn)));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}}
 // start
 history.replaceState({h:1},'');history.pushState({g:1},'');
 fetch('stotras/index.json').then(r=>r.json()).then(j=>{idx=j.stotras;dei=j.deities;render()}).catch(()=>{$('#grid').textContent=T.err});

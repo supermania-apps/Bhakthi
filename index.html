@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="kn"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bhakthi</title>
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
-<meta name="theme-color" content="#ffffff"></head><body class="home">
-<header><img class="hlogo" onerror="this.onerror=null;this.src='logo.png'" src="assets/logo.png" alt=""><button id="back" hidden></button><h1 id="title"></h1>
-<button id="more" class="dots" aria-label="More options"><i></i><i></i><i></i></button></header>
+<meta name="theme-color" content="#f8f1e3"></head><body class="home">
+<header><button id="back" hidden>‹</button><img class="hlogo" onerror="this.onerror=null;this.src='logo.png'" src="assets/logo.png" alt=""><h1 id="title"></h1>
+<button id="more" class="dots" aria-label="menu"><i></i><i></i><i></i></button></header>
 <div id="menu" hidden>
 <div class="row"><b id="l-script"></b><span><button data-s="kn"></button><button data-s="sa"></button><button data-s="en"></button><button data-s="ta"></button><button data-s="te"></button><button data-s="ml"></button></span></div>
 <div class="row rd"><b id="l-mean"></b><button id="mean"></button></div>
@@ -14,15 +14,22 @@
 <div class="row"><b id="l-lh"></b><input id="lh" type="range" min="1.4" max="2.6" step="0.1"></div>
 <div class="row"><b id="l-bold"></b><input id="bold" type="checkbox"></div>
 <div class="row"><b id="l-wake"></b><input id="wake" type="checkbox"></div>
-<div class="row rd"><b id="l-fav"></b><button id="fav"></button></div>
 <div class="row rd"><b id="l-th"></b><span><button data-t="0"></button><button data-t="s"></button><button data-t="d"></button></span></div>
 <div class="row rd"><b id="l-jt"></b><span><select id="jt"></select><button id="jr"></button></span></div>
+<div class="row rd"><button id="jp" class="wide"></button></div>
+<div class="row"><button id="shr"></button><button id="inst"></button></div>
 </div>
-<main id="home"><div id="tools"><button id="srch" class="sbar"></button><button id="favb" hidden></button><button id="recb" hidden></button><button id="calb"></button><button id="shr"></button><button id="inst" class="inst"></button></div><div id="grid"></div>
-<footer><img onerror="this.onerror=null;this.src='supermania.png'" src="assets/supermania.png" alt="Supermania Apps"></footer></main>
-<main id="cal" hidden><div id="ctabs"><button data-c="p"></button><button data-c="s"></button><button data-c="h"></button></div><select id="cm"></select><div id="cbody"></div></main>
+<main id="home"><button id="srch" class="sbar"></button><div id="grid"></div></main>
 <main id="list" hidden><input id="q" type="search"><div id="items"></div></main>
-<main id="reader" hidden><div id="verses"></div></main>
-<nav id="bar" hidden><div id="r1"><button id="spm"></button><button id="jp"></button><button id="spp"></button></div><div id="r2"><button id="prev"></button><button id="play"></button><button id="next"></button></div></nav>
+<main id="reader" hidden><button id="hrt" class="hrt"></button><div id="verses"></div></main>
+<main id="pan" hidden></main><main id="cal" hidden></main><main id="fav" hidden></main>
+<nav id="bar" hidden><div class="sp"><small id="l-sp"></small><span><button id="spm">−</button><b id="spv"></b><button id="spp">+</button></span></div><button id="prev">«</button><button id="play" class="rnd"></button><button id="next">»</button><button id="ctl"></button></nav>
+<nav id="tabs">
+<button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span></span></button>
+<button data-tab="pan"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span></span></button>
+<button data-tab="cal"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span></span></button>
+<button data-tab="fav"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11z"/></svg><span></span></button>
+</nav>
+<footer><img onerror="this.onerror=null;this.src='supermania.png'" src="assets/supermania.png" alt="Supermania Apps"></footer>
 <div id="dlg" hidden><div><p id="dq"></p><button id="stay"></button><button id="leave"></button></div></div>
 <script src="app.js"></script></body></html>
