@@ -31,8 +31,8 @@ else if(c>='\u0966'&&c<='\u096F')o+=String.fromCharCode(c.charCodeAt(0)+0x280);e
 const conv=(s,lg)=>{if(lg==='kn'){if(S.script==='kn')return s;s=toDv(s)}const o=S.script;
 return o==='kn'?toKn(s):o==='en'?toEn(s):o==='ta'?toTa(s):o==='te'?toIn(s,0x300,'ఓం'):o==='ml'?toIn(s,0x400,'ഓം'):s};
 const cv=s=>conv(s,'kn');
-const T={script:'ಲಿಪಿ / ಅನುವಾದ',mean:'ಅರ್ಥ',showM:'ಅರ್ಥ ತೋರಿಸಿ',hideM:'ಅರ್ಥ ಮರೆಮಾಡಿ',speed:'ವೇಗ',size:'ಅಕ್ಷರ ಗಾತ್ರ',lh:'ಸಾಲು ಅಂತರ',bold:'ದಪ್ಪ ಅಕ್ಷರ',wake:'ಪರದೆ ಆನ್ ಇರಲಿ',back:'ಹಿಂದೆ',play:'▶︎',pause:'❚❚',search:'ಹುಡುಕಿ',sch:'ಸ್ತೋತ್ರ ಅಥವಾ ಹಾಡು ಹುಡುಕಿ',stay:'ಇಲ್ಲ',leave:'ಹೌದು',leaveS:'ಈ ಸ್ತೋತ್ರದಿಂದ ಹೊರಬರಬೇಕೇ?',exit:'ಆಪ್ ಮುಚ್ಚಬೇಕೇ?',none:'ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ',err:'ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.',soon:'ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ',th:'ಓದುವ ಥೀಮ್',th0:'ಸಾಮಾನ್ಯ',ths:'ಸೆಪಿಯಾ',thd:'ರಾತ್ರಿ',jt:'ಜಪ ಗುರಿ',jp:'ಜಪ',jdone:'ಜಪ ಪೂರ್ಣ',jr:'ಮರುಹೊಂದಿಸಿ',share:'ಹಂಚಿಕೊಳ್ಳಿ',shtxt:'ಭಕ್ತಿ — ಸ್ತೋತ್ರ, ಭಜನೆ ಮತ್ತು ಶ್ಲೋಕಗಳ ಆಪ್',copied:'ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ',inst:'ಆಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ',ihelp:'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆದು "Add to Home screen" ಆಯ್ಕೆ ಮಾಡಿ',kn:'ಕನ್ನಡ',sa:'देवनागरी',en:'English',ta:'தமிழ்',te:'తెలుగు',ml:'മലയാളം',shl:'ಸ್ತೋತ್ರಗಳು',bg:'ಭಕ್ತಿಗೀತೆಗಳು',ctl:'ನಿಯಂತ್ರಣ',home:'ಹೋಮ್',pan:'ಪಂಚಾಂಗ',cal:'ಕ್ಯಾಲೆಂಡರ್',fav:'ಮೆಚ್ಚಿನವು',favT:'ಮೆಚ್ಚಿನವು ಮತ್ತು ಇತ್ತೀಚಿನವು',lastRead:'ಕೊನೆಯದಾಗಿ ಓದಿದ್ದು',resume:'ಮುಂದುವರಿಸಿ',mine:'ನನ್ನ ಮೆಚ್ಚಿನವುಗಳು',recent:'ಇತ್ತೀಚಿನವು',verse:'ಪದ್ಯ',sank:'ಸಂಕ್ರಮಣ',hol:'ರಜಾದಿನಗಳು',hl:'ಮುಖ್ಯಾಂಶಗಳು & ಹಬ್ಬಗಳು',empty:'ಇನ್ನೂ ಯಾವುದೂ ಇಲ್ಲ'};
-const L={'l-script':'script','l-mean':'mean','l-speed':'speed','l-size':'size','l-lh':'lh','l-bold':'bold','l-wake':'wake','l-th':'th','l-jt':'jt',jr:'jr',shr:'share',inst:'inst',srch:'search',stay:'stay',leave:'leave',ctl:'ctl'};
+const T={script:'ಲಿಪಿ / ಅನುವಾದ',mean:'ಅರ್ಥ',showM:'ಅರ್ಥ ತೋರಿಸಿ',hideM:'ಅರ್ಥ ಮರೆಮಾಡಿ',speed:'ವೇಗ',size:'ಅಕ್ಷರ ಗಾತ್ರ',lh:'ಸಾಲು ಅಂತರ',bold:'ದಪ್ಪ ಅಕ್ಷರ',wake:'ಪರದೆ ಆನ್ ಇರಲಿ',back:'ಹಿಂದೆ',play:'▶︎',pause:'❚❚',search:'ಹುಡುಕಿ',sch:'ಸ್ತೋತ್ರ ಅಥವಾ ಹಾಡು ಹುಡುಕಿ',stay:'ಇಲ್ಲ',leave:'ಹೌದು',leaveS:'ಈ ಸ್ತೋತ್ರದಿಂದ ಹೊರಬರಬೇಕೇ?',exit:'ಆಪ್ ಮುಚ್ಚಬೇಕೇ?',none:'ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ',err:'ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.',soon:'ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ',th:'ಓದುವ ಥೀಮ್',th0:'ಸಾಮಾನ್ಯ',ths:'ಸೆಪಿಯಾ',thd:'ರಾತ್ರಿ',jt:'ಜಪ ಗುರಿ',jp:'ಜಪ',jdone:'ಜಪ ಪೂರ್ಣ',jr:'ಮರುಹೊಂದಿಸಿ',share:'ಹಂಚಿಕೊಳ್ಳಿ',shtxt:'ಭಕ್ತಿ — ಸ್ತೋತ್ರ, ಭಜನೆ ಮತ್ತು ಶ್ಲೋಕಗಳ ಆಪ್',copied:'ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ',inst:'ಆಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ',ihelp:'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆದು "Add to Home screen" ಆಯ್ಕೆ ಮಾಡಿ',kn:'ಕನ್ನಡ',sa:'देवनागरी',en:'English',ta:'தமிழ்',te:'తెలుగు',ml:'മലയാളം',shl:'ಸ್ತೋತ್ರಗಳು',bg:'ಭಕ್ತಿಗೀತೆಗಳು',ctl:'ನಿಯಂತ್ರಣ',home:'ಹೋಮ್',pan:'ಪಂಚಾಂಗ',cal:'ಕ್ಯಾಲೆಂಡರ್',fav:'ಮೆಚ್ಚಿನವು',favT:'ಮೆಚ್ಚಿನವು ಮತ್ತು ಇತ್ತೀಚಿನವು',lastRead:'ಕೊನೆಯದಾಗಿ ಓದಿದ್ದು',resume:'ಮುಂದುವರಿಸಿ',mine:'ನನ್ನ ಮೆಚ್ಚಿನವುಗಳು',recent:'ಇತ್ತೀಚಿನವು',verse:'ಪದ್ಯ',sank:'ಸಂಕ್ರಮಣ',hol:'ರಜಾದಿನಗಳು',hl:'ಮುಖ್ಯಾಂಶಗಳು & ಹಬ್ಬಗಳು',empty:'ಇನ್ನೂ ಯಾವುದೂ ಇಲ್ಲ',about:'ಬಗ್ಗೆ ಮತ್ತು ಸಂಪರ್ಕ',srcL:'ಮೂಲ:',close:'ಮುಚ್ಚಿ'};
+const L={'l-script':'script','l-mean':'mean','l-speed':'speed','l-size':'size','l-lh':'lh','l-bold':'bold','l-wake':'wake','l-th':'th','l-jt':'jt',jr:'jr',shr:'share',inst:'inst',abt:'about',abc:'close',srch:'search',stay:'stay',leave:'leave',ctl:'ctl'};
 Object.entries(L).forEach(([i,k])=>$('#'+i).textContent=T[k]);
 $$('[data-s]').forEach(b=>b.textContent=T[b.dataset.s]);$$('[data-t]').forEach(b=>b.textContent=T['th'+b.dataset.t]);$$('[data-tab]').forEach(b=>b.querySelector('span').textContent=T[b.dataset.tab]);
 $('#q').placeholder=T.sch;[1,3,11,21,108].forEach(n=>$('#jt').add(new Option(n,n)));
@@ -102,7 +102,7 @@ history.pushState({r:1},'');show('reader');if(v0)setTimeout(()=>{const v=$$('.v'
 function drawV(){if(!data)return;$('#title').textContent=ttl(cur);const box=$('#verses');box.textContent='';
 data.verses.forEach(v=>{const d=el('div','v');const p=el('p','t',conv(v.t,data.lang));
 if(v.r>1)p.append(el('span','rp',' (x'+v.r+')'));d.append(p);if(S.meaning&&v.m)d.append(el('p','m',v.m));
-d.onclick=()=>{$$('.v.cur').forEach(x=>x.classList.remove('cur'));d.classList.add('cur')};box.append(d)})}
+d.onclick=()=>{$$('.v.cur').forEach(x=>x.classList.remove('cur'));d.classList.add('cur')};box.append(d)});$$('.src').forEach(x=>x.remove());if(data.src){const p=el('p','src');p.append(T.srcL+' '+data.src+' ');if(data.srcurl){const a=el('a','','kn.wikisource.org');a.href=data.srcurl;a.target='_blank';a.rel='noopener';p.append(a)}$('#reader').append(p)}}
 function mark(){const e=document.elementFromPoint(innerWidth/2,innerHeight*.4),v=e&&e.closest('.v');
 if(v&&!v.classList.contains('cur')){$$('.v.cur').forEach(x=>x.classList.remove('cur'));v.classList.add('cur');if(cur){S.last={id:cur.id,v:$$('.v').indexOf?0:[...v.parentNode.children].indexOf(v)};save()}}}
 function tick(t){if(!play)return;acc+=S.speed*(t-last)/1000;last=t;const px=Math.floor(acc);if(px){scrollBy(0,px);acc-=px}
@@ -124,7 +124,7 @@ S.rec.filter(id=>!L0||id!==L0.id).map(find).filter(Boolean).slice(0,5).forEach(e
 b.append(el('h2','',T.mine),el('div','orn'));const f=S.fav.map(find).filter(Boolean);if(!f.length)b.append(el('p','em',T.empty));f.forEach(e=>b.append(row(e,1)))}
 // back button popup
 function ask(q,mode){dMode=mode;$('#dq').textContent=q;$('#dlg').hidden=false}
-addEventListener('popstate',()=>{if(leaving)return;if(view==='reader')ask(T.leaveS,'r');else if(view==='cal'&&calDay){calDay=null;render()}else if(view!=='home')show('home');else ask(T.exit,'h')});
+addEventListener('popstate',()=>{if(leaving)return;if(!$('#about').hidden){$('#about').hidden=true;return}if(view==='reader')ask(T.leaveS,'r');else if(view==='cal'&&calDay){calDay=null;render()}else if(view!=='home')show('home');else ask(T.exit,'h')});
 $('#stay').onclick=()=>{$('#dlg').hidden=true;history.pushState(dMode==='r'?{r:1}:{g:1},'')};
 $('#leave').onclick=()=>{$('#dlg').hidden=true;if(dMode==='r')show(from==='reader'?'home':from);else{leaving=1;history.back()}};
 // calendar helpers
@@ -168,6 +168,15 @@ c.onclick=()=>{calM=panM;calDay=x;history.pushState({l:1},'');show('cal')};b.app
 else if(panT==='s'){SK.forEach(x=>{const c=el('div','rc');const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);c.append(el('div','gb',cv(d+' '+CN.m[mo-1].slice(0,3))),(()=>{const q=el('div','tx');q.append(el('b','',cv(CN.r[x.r]+' ಸಂಕ್ರಮಣ')));if(SKN[x.r]!==undefined)q.append(el('small','',cv(SKN[x.r])));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(tp(x.tm)+' '+x.tm)),el('small','',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}
 else{let pm=0;HD.forEach(x=>{const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);if(mo!==pm){pm=mo;b.append(el('h3','',cv(CN.m[mo-1])))}
 const c=el('div','rc');c.append(el('div','gb',cv(d+' '+CN.m[mo-1].slice(0,3))),(()=>{const q=el('div','tx');q.append(el('b','',cv(x.kn)));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}}
+
+const AB=[['ಭಕ್ತಿ','ಸ್ತೋತ್ರ, ಭಜನೆ, ಶ್ಲೋಕ ಮತ್ತು ಪಂಚಾಂಗದ ಆಪ್. ಸೂಪರ್‌ಮೇನಿಯಾ ಆಪ್ಸ್ (Supermania Apps) ನಿಂದ ಭಕ್ತಿಯಿಂದ ರಚಿಸಲಾಗಿದೆ.'],
+['ಕೃತಜ್ಞತೆ',['ಭಜನೆಗಳು: ಶ್ರೀ ಗಾಯತ್ರೀ ದೇವಸ್ಥಾನ, ಪಿಲಿಂಗಾಲು, ಕಡಬೆಟ್ಟು ಇವರ ಭಜನಾ ಪುಸ್ತಕ (2018).','ಸ್ತೋತ್ರ ಮತ್ತು ಶ್ಲೋಕಗಳು: ಪರಂಪರೆಯಿಂದ ಬಂದ ಸಾರ್ವಜನಿಕ ಕೃತಿಗಳು. ವಿಕಿಸೋರ್ಸ್ (CC BY-SA 4.0) ನಿಂದ ತಂದ ಪಠ್ಯಗಳ ಕೆಳಗೆ ಮೂಲವನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.','ಪಂಚಾಂಗ: ಬೆಂಗಳೂರಿಗೆ ಖಗೋಳ ಲೆಕ್ಕಾಚಾರದಿಂದ ತಯಾರಿಸಲಾಗಿದೆ (ಲಾಹಿರಿ ಅಯನಾಂಶ).','ರಜಾದಿನಗಳು: ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಸಾರ್ವತ್ರಿಕ ರಜೆಗಳ ಪಟ್ಟಿ.']],
+['ಗಮನಿಸಿ','ಹಬ್ಬ ಮತ್ತು ವ್ರತಗಳ ದಿನಾಂಕಗಳಿಗೆ ನಿಮ್ಮ ಮನೆಯ ಪಂಚಾಂಗವನ್ನೂ ನೋಡಿ. ಪಠ್ಯದಲ್ಲಿ ತಪ್ಪು ಕಂಡರೆ ದಯವಿಟ್ಟು ತಿಳಿಸಿ.'],['ಸಂಪರ್ಕ','mail']];
+function openAbout(){const b=$('#abody');b.textContent='';AB.forEach(([h,c],i)=>{b.append(el(i?'h2':'h2','',h));
+if(Array.isArray(c)){const u=el('ul');c.forEach(x=>u.append(el('li','',x)));b.append(u)}
+else if(c==='mail'){const p=el('p');const a=el('a','','supermania.gamez@gmail.com');a.href='mailto:supermania.gamez@gmail.com?subject=Bhakthi';p.append(a);b.append(p)}
+else b.append(el('p','',c))});$('#menu').hidden=true;history.pushState({a:1},'');$('#about').hidden=false}
+$('#abt').onclick=openAbout;$('#abc').onclick=()=>history.back();
 // start
 history.replaceState({h:1},'');history.pushState({g:1},'');
 fetch('stotras/index.json').then(r=>r.json()).then(j=>{idx=j.stotras;dei=j.deities;render()}).catch(()=>{$('#grid').textContent=T.err});
