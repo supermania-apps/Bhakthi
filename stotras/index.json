@@ -1271,6 +1271,76 @@
 "deity": "bhagavadgite",
 "type": "s",
 "file": "bhagavadgite/shlokagalu/bhagavad-gita-18.json"
+},
+{
+"id": "sahasranama-krishna",
+"kn": "ಶ್ರೀಕೃಷ್ಣಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/krishna-sahasranama.json"
+},
+{
+"id": "sahasranama-durga",
+"kn": "ದಕಾರಾದಿ ಶ್ರೀ ದುರ್ಗಾ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/durga-sahasranama.json"
+},
+{
+"id": "sahasranama-subrahmanya",
+"kn": "ಶ್ರೀ ಸುಬ್ರಹ್ಮಣ್ಯ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/subrahmanya-sahasranama.json"
+},
+{
+"id": "sahasranama-vishnu",
+"kn": "ಶ್ರೀವಿಷ್ಣುಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/vishnu-sahasranama.json"
+},
+{
+"id": "sahasranama-rama",
+"kn": "ಶ್ರೀರಾಮಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/rama-sahasranama.json"
+},
+{
+"id": "sahasranama-lalita",
+"kn": "ಶ್ರೀಲಲಿತಾಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/lalita-sahasranama.json"
+},
+{
+"id": "sahasranama-ganapati",
+"kn": "ಗಕಾರಾದಿ ಶ್ರೀಗಣಪತಿ ಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/ganapati-sahasranama.json"
+},
+{
+"id": "sahasranama-shiva",
+"kn": "ಶ್ರೀ ಶಿವ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/shiva-sahasranama.json"
+},
+{
+"id": "sahasranama-mahalakshmi",
+"kn": "ಶ್ರೀಮಹಾಲಕ್ಷ್ಮೀಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/mahalakshmi-sahasranama.json"
+},
+{
+"id": "sahasranama-hanuman",
+"kn": "ಶ್ರೀಹನುಮತ್ಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/hanuman-sahasranama.json"
 }
 ]
 }
