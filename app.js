@@ -45,6 +45,7 @@ w:'ರವಿ ಸೋಮ ಮಂಗಳ ಬುಧ ಗುರು ಶುಕ್ರ ಶ�
 ms:'ಚೈತ್ರ ವೈಶಾಖ ಜ್ಯೇಷ್ಠ ಆಷಾಢ ಶ್ರಾವಣ ಭಾದ್ರಪದ ಆಶ್ವಯುಜ ಕಾರ್ತಿಕ ಮಾರ್ಗಶಿರ ಪುಷ್ಯ ಮಾಘ ಫಾಲ್ಗುಣ'.split(' '),
 ru:'ಶಿಶಿರ ವಸಂತ ಗ್ರೀಷ್ಮ ವರ್ಷಾ ಶರದ್ ಹೇಮಂತ'.split(' '),
 m:'ಜನವರಿ ಫೆಬ್ರವರಿ ಮಾರ್ಚ್ ಏಪ್ರಿಲ್ ಮೇ ಜೂನ್ ಜುಲೈ ಆಗಸ್ಟ್ ಸೆಪ್ಟೆಂಬರ್ ಅಕ್ಟೋಬರ್ ನವೆಂಬರ್ ಡಿಸೆಂಬರ್'.split(' ')};
+const MSH=['ಜ','ಫೆ','ಮಾ','ಏ','ಮೇ','ಜೂ','ಜು','ಆ','ಸೆ','ಅ','ನ','ಡಿ'];
 const DEIM=['vishnu','saraswati','eshwara','rama','narasimha','gayatri','vitthala','krishna','ganesha','devi','devaranama','bhagavadgite'];
 let view='home',from='home',dei=[],idx=[],cur=null,data=null,ld='all',play=0,last=0,acc=0,leaving=0,dMode='',calM=1,calDay=null,panT='p',panM=1,MC={},HD=null,SK=null;
 const tabOf={home:'home',list:'home',reader:'home',pan:'pan',cal:'cal',fav:'fav'};
@@ -76,7 +77,7 @@ let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e})
 if(matchMedia('(display-mode: standalone)').matches)$('#inst').hidden=true;
 $('#inst').onclick=async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null}else alert(T.ihelp)};
 // navigation
-function show(v){if(v!=='reader')setPlay(0);view=v;$$('main').forEach(m=>m.hidden=m.id!==v);$('#bar').hidden=v!=='reader';
+function show(v){if(v!=='reader')setPlay(0);view=v;document.documentElement.style.overscrollBehaviorY=document.body.style.overscrollBehaviorY=v==='home'?'auto':'contain';$$('main').forEach(m=>m.hidden=m.id!==v);$('#bar').hidden=v!=='reader';
 $$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tabOf[v]));document.body.classList.toggle('home',v==='home');
 if(v!=='reader'){cur=null;data=null}scrollTo(0,0);render();apply();wl()}
 function render(){const t=$('#title');$('#back').hidden=!(view==='list'||view==='reader'||(view==='cal'&&calDay));
@@ -141,14 +142,14 @@ const evs=(m,days)=>{const o={};const add=(d,t)=>(o[d]=o[d]||[]).push(t);
 days.forEach(x=>{const t=x.t[0];if(t===11||t===26)add(x.d,'ಏಕಾದಶಿ');else if(t===30)add(x.d,'ಅಮಾವಾಸ್ಯೆ');else if(t===15)add(x.d,'ಹುಣ್ಣಿಮೆ')});return o};
 // calendar tab
 async function drawCal(){const b=$('#cal');await loadAll();const D=await getM(calM);if(!D){b.textContent=T.err;return}if(calDay)return drawDay(D);
-b.textContent='';const st=el('div','strip');CN.m.forEach((n,i)=>{const x=el('button',i+1===calM?'on':'',cv(n)+' 2027');x.onclick=()=>{calM=i+1;drawCal()};st.append(x)});b.append(st);
-const di=dei.find(x=>x.id===DEIM[calM-1]);const bn=el('div','banner');const im=el('img');im.src='images/'+DEIM[calM-1]+'.jpg';im.alt='';im.onerror=()=>im.remove();
+b.textContent='';const st=el('div','strip');CN.m.forEach((n,i)=>{const x=el('button',i+1===calM?'on':'',cv(n)+' 2027');x.onclick=()=>{calM=i+1;drawCal()};st.append(x)});b.append(st);{const on=st.querySelector('.on');if(on)st.scrollLeft=on.offsetLeft-st.clientWidth/2+on.clientWidth/2}
+const di=dei.find(x=>x.id===DEIM[calM-1]);const bn=el('div','arch');const im=el('img','dei');im.src='images/'+DEIM[calM-1]+'.jpg';im.alt='';im.onerror=()=>im.remove();const fr=el('img','frame');fr.src='assets/arch.png';fr.alt='';
 const first=D.days[0],lastD=D.days[D.days.length-1];const ml=CN.ms[first.ms]===CN.ms[lastD.ms]?CN.ms[first.ms]:CN.ms[first.ms]+' - '+CN.ms[lastD.ms];
-bn.append(im,el('div','cap',cv(CN.m[calM-1])+' 2027 | '+cv(ml)+' | ಶಕ '+(first.sh?1949:1948)));b.append(bn);
+bn.append(im,fr);b.append(bn,el('div','cap',cv(CN.m[calM-1])+' 2027 | '+cv(ml)+' | ಶಕ '+(first.sh?1949:1948)));
 const g=el('div','grid7');CN.w.forEach(w=>g.append(el('div','wh',cv(w))));for(let i=0;i<first.w;i++)g.append(el('div','cell e'));
 const E=evs(calM,D.days);D.days.forEach(x=>{const c=el('button','cell'+(E[x.d]?' fe':''));c.append(el('b','',x.d),el('small','',cv(x.t[0]===15||x.t[0]===30?tn(x.t[0]):(x.t[0]===11||x.t[0]===26?'ಏಕಾದಶಿ':tn(x.t[0])))));if(E[x.d])c.append(el('i','dot'));
 c.onclick=()=>{calDay=x;history.pushState({l:1},'');render()};g.append(c)});b.append(g);
-b.append(el('h2','',cv(T.hl)),el('div','orn'));const bx=el('div','card');Object.keys(E).sort((p,q)=>p-q).forEach(d=>E[d].forEach(t=>bx.append(el('p','hl','● '+d+' '+cv(CN.m[calM-1])+' • '+cv(CN.w[wd(calM,d)]+'ವಾರ')+' • '+cv(t)))));b.append(bx)}
+b.append(el('h2','',cv(T.hl)),el('div','orn'));const bx=el('div','hlr');const gl=t=>/ಏಕಾದಶಿ/.test(t)?'ॐ':/ಅಮಾವಾಸ್ಯೆ/.test(t)?'☾':/ಹುಣ್ಣಿಮೆ/.test(t)?'○':'✿';Object.keys(E).sort((p,q)=>p-q).forEach(d=>E[d].forEach(t=>{const c=el('div','hc');c.append(el('i','',gl(t)),el('b','',cv(t)),el('small','',d+' '+cv(MSH[calM-1])+' • '+cv(CN.w[wd(calM,d)])));bx.append(c)}));b.append(bx)}
 function drawDay(D){const b=$('#cal'),x=calDay;b.textContent='';const m=calM,di=dei.find(q=>q.id===DEIM[m-1]);
 const E=evs(m,D.days)[x.d];const c=el('div','card dcard');const l=el('div','dl');l.append(el('span','',cv(CN.w[x.w]+'ವಾರ')),el('b','big',x.d),el('span','',cv(CN.m[m-1])));
 const r=el('div','dr');r.append(el('b','',cv((x.ad?'ಅಧಿಕ ':'')+CN.ms[x.ms])),el('span','',cv(tn(x.t[0]))),el('span','',cv('ಕಲಿಯುಗ ವರ್ಷ '+(x.sh?5129:5128))));c.append(l,r);b.append(c);
@@ -165,9 +166,9 @@ const D=await getM(panM);if(!D){b.append(el('p','em',T.err));return}
 D.days.forEach(x=>{const c=el('div','dc');c.append((()=>{const q=el('div','bd');q.append(el('b','',x.d),el('small','',cv(CN.w[x.w])));return q})());const g=el('div','dg');
 [['ತಿಥಿ',tn(x.t[0])+' '+x.t[1]],['ನಕ್ಷತ್ರ',CN.n[x.n[0]]+' '+x.n[1]],['ಯೋಗ',CN.y[x.y[0]]+' '+x.y[1]],['ಕರಣ',CN.k[x.k[0]]+' '+x.k[1]],['ಚಂದ್ರ ರಾಶಿ',CN.r[x.r]]].forEach(([k,v])=>{const q=el('div');q.append(el('small','',cv(k)),el('span','',cv(v)));g.append(q)});c.append(g);
 c.onclick=()=>{calM=panM;calDay=x;history.pushState({l:1},'');show('cal')};b.append(c)})}
-else if(panT==='s'){SK.forEach(x=>{const c=el('div','rc');const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);c.append(el('div','gb',cv(d+' '+CN.m[mo-1].slice(0,3))),(()=>{const q=el('div','tx');q.append(el('b','',cv(CN.r[x.r]+' ಸಂಕ್ರಮಣ')));if(SKN[x.r]!==undefined)q.append(el('small','',cv(SKN[x.r])));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(tp(x.tm)+' '+x.tm)),el('small','',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}
+else if(panT==='s'){SK.forEach(x=>{const c=el('div','rc');const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);c.append(el('div','gb',cv(d+' '+MSH[mo-1])),(()=>{const q=el('div','tx');q.append(el('b','',cv(CN.r[x.r]+' ಸಂಕ್ರಮಣ')));if(SKN[x.r]!==undefined)q.append(el('small','',cv(SKN[x.r])));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(tp(x.tm)+' '+x.tm)),el('small','',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}
 else{let pm=0;HD.forEach(x=>{const mo=+x.dt.slice(5,7),d=+x.dt.slice(8);if(mo!==pm){pm=mo;b.append(el('h3','',cv(CN.m[mo-1])))}
-const c=el('div','rc');c.append(el('div','gb',cv(d+' '+CN.m[mo-1].slice(0,3))),(()=>{const q=el('div','tx');q.append(el('b','',cv(x.kn)));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}}
+const c=el('div','rc');c.append(el('div','gb',cv(d+' '+MSH[mo-1])),(()=>{const q=el('div','tx');q.append(el('b','',cv(x.kn)));return q})(),(()=>{const q=el('div','rt');q.append(el('span','pl',cv(CN.w[wd(mo,d)]+'ವಾರ')));return q})());b.append(c)})}}
 
 const AB=[['ಭಕ್ತಿ','ಸ್ತೋತ್ರ, ಭಜನೆ, ಶ್ಲೋಕ ಮತ್ತು ಪಂಚಾಂಗದ ಆಪ್. ಸೂಪರ್‌ಮೇನಿಯಾ ಆಪ್ಸ್ (Supermania Apps) ನಿಂದ ಭಕ್ತಿಯಿಂದ ರಚಿಸಲಾಗಿದೆ.'],
 ['ಕೃತಜ್ಞತೆ',['ಭಜನೆಗಳು: ಶ್ರೀ ಗಾಯತ್ರೀ ದೇವಸ್ಥಾನ, ಪಿಲಿಂಗಾಲು, ಕಡಬೆಟ್ಟು ಇವರ ಭಜನಾ ಪುಸ್ತಕ (2018).','ಸ್ತೋತ್ರ ಮತ್ತು ಶ್ಲೋಕಗಳು: ಪರಂಪರೆಯಿಂದ ಬಂದ ಸಾರ್ವಜನಿಕ ಕೃತಿಗಳು. ವಿಕಿಸೋರ್ಸ್ (CC BY-SA 4.0) ನಿಂದ ತಂದ ಪಠ್ಯಗಳ ಕೆಳಗೆ ಮೂಲವನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.','ಪಂಚಾಂಗ: ಬೆಂಗಳೂರಿಗೆ ಖಗೋಳ ಲೆಕ್ಕಾಚಾರದಿಂದ ತಯಾರಿಸಲಾಗಿದೆ (ಲಾಹಿರಿ ಅಯನಾಂಶ).','ರಜಾದಿನಗಳು: ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಸಾರ್ವತ್ರಿಕ ರಜೆಗಳ ಪಟ್ಟಿ.']],
@@ -177,6 +178,10 @@ if(Array.isArray(c)){const u=el('ul');c.forEach(x=>u.append(el('li','',x)));b.ap
 else if(c==='mail'){const p=el('p');const a=el('a','','supermania.gamez@gmail.com');a.href='mailto:supermania.gamez@gmail.com?subject=Bhakthi';p.append(a);b.append(p)}
 else b.append(el('p','',c))});$('#menu').hidden=true;history.pushState({a:1},'');$('#about').hidden=false}
 $('#abt').onclick=openAbout;$('#abc').onclick=()=>history.back();
+let sw=null;const swipe=(id,fn)=>{const n=$(id);n.addEventListener('touchstart',e=>{const t=e.changedTouches[0];sw={x:t.clientX,y:t.clientY,s:!!e.target.closest('.strip,.tw')}},{passive:true});
+n.addEventListener('touchend',e=>{if(!sw||sw.s)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;sw=null;if(Math.abs(dx)>60&&Math.abs(dy)<50)fn(dx<0?1:-1)},{passive:true})};
+swipe('#cal',d=>{if(calDay){const b=$$('#cal .nav2 button')[d>0?1:0];if(b)b.click()}else{calM=Math.max(1,Math.min(12,calM+d));drawCal()}});
+swipe('#pan',d=>{if(panT==='p'){panM=Math.max(1,Math.min(12,panM+d));drawPan()}});
 // start
 history.replaceState({h:1},'');history.pushState({g:1},'');
 fetch('stotras/index.json').then(r=>r.json()).then(j=>{idx=j.stotras;dei=j.deities;render()}).catch(()=>{$('#grid').textContent=T.err});
