@@ -31,21 +31,6 @@
 "en": "Vishnu"
 },
 {
-"id": "srinivasa",
-"kn": "ಶ್ರೀನಿವಾಸ",
-"en": "Srinivasa"
-},
-{
-"id": "vitthala",
-"kn": "ವಿಠಲ",
-"en": "Vitthala"
-},
-{
-"id": "narasimha",
-"kn": "ನರಸಿಂಹ",
-"en": "Narasimha"
-},
-{
 "id": "rama",
 "kn": "ಶ್ರೀರಾಮ",
 "en": "Rama"
@@ -114,6 +99,11 @@
 "id": "sahasranama",
 "kn": "ಸಹಸ್ರನಾಮ",
 "en": "Sahasranama"
+},
+{
+"id": "navagraha",
+"kn": "ನವಗ್ರಹ",
+"en": "Navagraha"
 }
 ],
 "stotras": [
@@ -1072,35 +1062,35 @@
 {
 "id": "vitthala-s01",
 "kn": "ಶ್ರೀ ವಿಠಲ ಸ್ತೋತ್ರಂ",
-"deity": "vitthala",
+"deity": "vishnu",
 "type": "s",
 "file": "vitthala/shlokagalu/vitthala-s01.json"
 },
 {
 "id": "vitthala-b01",
 "kn": "ಡಂಗುರವ ಸಾರಿರಯ್ಯ",
-"deity": "vitthala",
+"deity": "vishnu",
 "type": "b",
 "file": "vitthala/bhakthigeethegalu/vitthala-b01.json"
 },
 {
 "id": "vitthala-b02",
 "kn": "ಚಿಂತ್ತಾಕೆ ಮಾಡುತಿದಿ",
-"deity": "vitthala",
+"deity": "vishnu",
 "type": "b",
 "file": "vitthala/bhakthigeethegalu/vitthala-b02.json"
 },
 {
 "id": "vitthala-b03",
 "kn": "ನಾ ಡೊಂಕಾದರೆ ನಿನ್ನ ನಾಮ",
-"deity": "vitthala",
+"deity": "vishnu",
 "type": "b",
 "file": "vitthala/bhakthigeethegalu/vitthala-b03.json"
 },
 {
 "id": "vitthala-b04",
 "kn": "ಜಯತು ಜಯ ವಿಠಲಾ",
-"deity": "vitthala",
+"deity": "vishnu",
 "type": "b",
 "file": "vitthala/bhakthigeethegalu/vitthala-b04.json"
 },
@@ -1128,7 +1118,7 @@
 {
 "id": "venkateshwara-suprabhatam",
 "kn": "ವೇಂಕಟೇಶ್ವರ ಸುಪ್ರಭಾತಂ",
-"deity": "srinivasa",
+"deity": "vishnu",
 "type": "s",
 "file": "srinivasa/shlokagalu/venkateshwara-suprabhatam.json"
 },
@@ -1341,6 +1331,160 @@
 "deity": "sahasranama",
 "type": "s",
 "file": "sahasranama/shlokagalu/hanuman-sahasranama.json"
+},
+{
+"id": "np-vishnu-stuti",
+"kn": "ಶ್ರೀವಿಷ್ಣುಸ್ತುತಿಃ",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/vishnu-stuti.json"
+},
+{
+"id": "np-venkatesha-stotra",
+"kn": "ಶ್ರೀವೇಂಕಟೇಶಸ್ತೋತ್ರಮ್‌",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/venkatesha-stotra.json"
+},
+{
+"id": "np-krishna-ashtottara",
+"kn": "ಶ್ರೀ ಕೃಷ್ಣಾಷ್ಟೋತ್ತರ ಸ್ತೋತ್ರಂ",
+"deity": "krishna",
+"type": "s",
+"file": "krishna/shlokagalu/krishna-ashtottara.json"
+},
+{
+"id": "np-tulasi-sankeertane",
+"kn": "ತುಳಸಿ ಸಂಕೀರ್ತನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/tulasi-sankeertane.json"
+},
+{
+"id": "np-shiva-stuti",
+"kn": "ಶಿವಸ್ತುತಿಃ",
+"deity": "eshwara",
+"type": "s",
+"file": "eshwara/shlokagalu/shiva-stuti.json"
+},
+{
+"id": "np-rama-raksha",
+"kn": "ಧ್ಯಾನಮ್‌",
+"deity": "rama",
+"type": "s",
+"file": "rama/shlokagalu/rama-raksha.json"
+},
+{
+"id": "np-raghavendra-stotra",
+"kn": "ಶ್ರೀಗುರುರಾಘವೇಂದ್ರಸ್ತೋತ್ರಮ್‌",
+"deity": "raghavendra",
+"type": "s",
+"file": "raghavendra/shlokagalu/raghavendra-stotra.json"
+},
+{
+"id": "np-narasimha-stuti",
+"kn": "ನರಸಿಂಹ ಸ್ತುತಿ",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/narasimha-stuti.json"
+},
+{
+"id": "np-mangalashtaka-udupi",
+"kn": "ಮಂಗಲಾಷ್ಟಕಮ್‌",
+"deity": "mangalam",
+"type": "s",
+"file": "mangalam/shlokagalu/mangalashtaka-udupi.json"
+},
+{
+"id": "np-lakshmi-shobane",
+"kn": "ಲಕ್ಷ್ಮೀ ಶೋಭಾನೆ ಹಾಡು",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-shobane.json"
+},
+{
+"id": "np-lakshmi-ashtottara",
+"kn": "ಶ್ರೀ ಲಕ್ಷ್ಮೀ ಅಷ್ಟೋತ್ತರಶತನಾಮ ಸ್ತೋತ್ರಂ",
+"deity": "lakshmi",
+"type": "s",
+"file": "lakshmi/shlokagalu/lakshmi-ashtottara.json"
+},
+{
+"id": "np-aditya-hridaya",
+"kn": "ಆದಿತ್ಯ ಹೃದಯಂ",
+"deity": "navagraha",
+"type": "s",
+"file": "navagraha/shlokagalu/aditya-hridaya.json"
+},
+{
+"id": "np-navagraha-stotra",
+"kn": "ನವಗ್ರಹ ಸ್ತೋತ್ರಂ",
+"deity": "navagraha",
+"type": "s",
+"file": "navagraha/shlokagalu/navagraha-stotra.json"
+},
+{
+"id": "np-navagraha-kavacha",
+"kn": "ನವಗ್ರಹ ಕವಚಗಳು",
+"deity": "navagraha",
+"type": "s",
+"file": "navagraha/shlokagalu/navagraha-kavacha.json"
+},
+{
+"id": "np-mahadeva-baro",
+"kn": "ದೇವಾ ಮಾದೇವ ಬಾರೋ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/mahadeva-baro.json"
+},
+{
+"id": "np-kirtane-01",
+"kn": "ಬುದ್ಧಿ ಪೇಳಬಾರದೇನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-01.json"
+},
+{
+"id": "np-kirtane-02",
+"kn": "ಬಾರೋ ಕೃಷ್ಣಯ್ಯಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-02.json"
+},
+{
+"id": "np-kirtane-03",
+"kn": "ನನ್ನಿಂದ ನಾನೇ ಜನಿಸಿ ಬಂದೆನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-03.json"
+},
+{
+"id": "np-kirtane-04",
+"kn": "ಅಕ್ಕಾ ನಂದಗೋಪನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-04.json"
+},
+{
+"id": "np-kirtane-05",
+"kn": "ಅಮ್ಮ ನಿಮ್ಮ ಮನೆಗಳಲ್ಲಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-05.json"
+},
+{
+"id": "np-kirtane-06",
+"kn": "ಬಾರೇ ಗೋಪಮ್ಮ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-06.json"
+},
+{
+"id": "np-kirtane-07",
+"kn": "ಎಂಥಾ ಪುಣ್ಯವೇ ಗೋಪೀ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-07.json"
 }
 ]
 }
