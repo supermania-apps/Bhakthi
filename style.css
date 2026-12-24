@@ -91,3 +91,5 @@ body.zen #reader::before{top:0}body.zen #reader::after{bottom:0}
 #bar{flex-wrap:wrap;height:auto}.r2{display:flex;width:100%;gap:8px;align-items:center;justify-content:center}.r2 .seg{margin:0}.r2 input{flex:1;accent-color:var(--ac)}.nx{background:none;border:0;color:var(--ac);font-size:20px}
 #reader{padding-bottom:110px}#reader::after{bottom:190px}body.zen #reader::after{bottom:0}
 .wa{display:inline-block;float:right;margin-right:6px}#verses .bm:not(.wa){float:right}#verses .v::after{content:"";display:block;clear:both}
+
+#hx>.seg{position:fixed;left:8px;bottom:calc(72px + env(safe-area-inset-bottom,0px));margin:0;z-index:6;background:var(--bg);border-radius:8px;padding:2px}#hx>.seg button{padding:3px 6px;font-size:11px}#home{padding-bottom:60px}
