@@ -1,7 +1,7 @@
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-let S={script:'kn',size:26,lh:1.9,bold:0,wake:1,speed:30,rpt:0,focus:0,bm:{},pl:[{n:'ಬೆಳಗಿನ ಪ್ರಾರ್ಥನೆ',ids:[]}],meaning:0,fav:[],sp:{},jt:108,jc:{},rec:[],th:'0',last:null};
+let S={script:'kn',size:26,lh:1.9,bold:0,wake:1,speed:30,rpt:0,focus:0,bm:{},chime:1,pl:[{n:'ಬೆಳಗಿನ ಪ್ರಾರ್ಥನೆ',ids:[]}],meaning:0,fav:[],sp:{},jt:108,jc:{},rec:[],th:'0',last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem('st')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('st',JSON.stringify(S))}catch(e){}};
 // Devanagari -> Kannada (parallel Unicode blocks) and -> Roman
@@ -101,24 +101,27 @@ async function openS(e,v0){try{data=await(await fetch('stotras/'+e.file)).json()
 from=view==='reader'?'home':view;cur=e;S.speed=S.sp[e.id]||S.speed;S.rec=[e.id,...S.rec.filter(x=>x!==e.id)].slice(0,8);S.last={id:e.id,v:v0||0};
 history.pushState({r:1},'');show('reader');const b=S.bm[e.id];if(v0||b!=null)setTimeout(()=>{const v=b!=null?$('.v[data-i="'+b+'"]'):$$('.v')[v0];if(v){$$('.v.cur').forEach(x=>x.classList.remove('cur'));v.classList.add('cur');jump(v)}},80)}
 function jump(v){acc=0;scrollTo({top:v.offsetTop-innerHeight*.33,behavior:play?'auto':'smooth'})}
-// tanpura drone, synthesised in the browser (no audio file)
-let ac,dt,out;function droneSet(on){const c=$('#drone');if(c)c.checked=!!on;clearInterval(dt);if(out){const o=out;o.gain.setTargetAtTime(0,ac.currentTime,.3);setTimeout(()=>o.disconnect(),1500);out=null}if(!on)return;
-ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();out=ac.createGain();out.gain.value=.5;const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=1400;out.connect(f);f.connect(ac.destination);
-let n=0;const pluck=()=>{const t=ac.currentTime,fq=[103.8,138.6,138.6,69.3][n++%4],g=ac.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.15);g.gain.exponentialRampToValueAtTime(.001,t+4);g.connect(out);
-[0,.7].forEach(dv=>{const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=fq+dv;o.connect(g);o.start(t);o.stop(t+4.1)})};pluck();dt=setInterval(pluck,1100)}
+// looping Om (shlokas) / tanpura (bhajans) and the completion bell
+let ac,src,dn_=0,bufs={};function actx(){ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();return ac}
+async function snd(n,loop){actx();bufs[n]=bufs[n]||await ac.decodeAudioData(await(await fetch('audio/'+n+'.mp3')).arrayBuffer());const s=ac.createBufferSource();s.buffer=bufs[n];s.loop=loop;s.connect(ac.destination);return s}
+function droneSet(on){const c=$('#drone'),k=++dn_;if(c)c.checked=!!on;if(src){src.stop();src=null}if(on)snd(cur.type==='b'?'tanpura':'om',true).then(s=>{if(k===dn_){src=s;s.start()}}).catch(()=>{if(c)c.checked=false})}
+function done(){if(!S.chime)return;snd('bell',false).then(s=>s.start()).catch(()=>{});navigator.vibrate&&navigator.vibrate(200)}
+
 function drawV(){if(!data)return;$('#title').textContent=ttl(cur);const box=$('#verses');box.textContent='';
 body(box);$$('.src').forEach(x=>x.remove());if(data.src){const p=el('p','src');p.append(T.srcL+' '+data.src+' ');if(data.srcurl){const a=el('a','','kn.wikisource.org');a.href=data.srcurl;a.target='_blank';a.rel='noopener';p.append(a)}$('#reader').append(p)}}
 const PM=/(॥|\|\||।|\|)\s*(ಪ|प)\s*(॥|\|\||।|\||$)/m,NM=/(?:॥|\|\|)\s*([೦-೯०-९0-9]+)\s*(?:॥|\|\|)\s*$/;
 const isH=(x,one)=>{x=x.trim();return x.length<60&&!/[।|]$/.test(x.replace(/(॥|\|\|)$/,''))&&(/^[॥|\s]*(ಅಥ|ಇತಿ|अथ|इति)\s/.test(x)||/^(॥|\|\|)[^।॥|0-9೦-೯०-९]+(॥|\|\|)$/.test(x)||(one&&x.length<36&&!/[॥|।]/.test(x)))};
 function body(box){const bh=cur.type==='b',pv=bh&&data.verses.find(v=>PM.test(v.t));
-const add=(v,lab,cls)=>{const d=el('div','v'+(cls||'')),p=el('p','t'),lg=v.l!==undefined?v.l:data.lang;if(lab)d.append(el('span','lab',cv(lab)));
+const add=(v,lab,cls)=>{const d=el('div','v'+(cls||'')),p=el('p','t'),lg=v.l!==undefined?v.l:data.lang;if(lab)d.append(el('span','lab',cv(lab==='ಪ'?'ಪ ಪಲ್ಲವಿ':'ಚರಣ '+lab)));
 const L=v.t.split('\n');L.forEach((x,k)=>{p.append(el(v.h||(!bh&&isH(x,L.length===1))?'b':'span','',conv(x,lg)));if(k<L.length-1)p.append('\n')});
 if(v.r>1)p.append(el('span','rp',' (x'+v.r+')'));d.append(p);if(S.meaning&&v.m)d.append(el('p','m',v.m));
 d.onclick=()=>{const all=$$('.v'),i=all.indexOf(d);if(play&&!document.body.classList.contains('zen')){document.body.classList.add('zen')}else if(play){document.body.classList.remove('zen');return}
 if(S.focus&&d.classList.contains('cur')){step(1);return}all.forEach(x=>x.classList.remove('cur'));d.classList.add('cur');jump(d)};
 const vi=data.verses.indexOf(v);if(cls!==' rep'&&!v.h){d.dataset.i=vi;const m=el('button','bm'+(S.bm[cur.id]===vi?' sv':''));m.setAttribute('aria-label','bookmark');m.innerHTML='<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
-m.onclick=e=>{e.stopPropagation();const on=S.bm[cur.id]!==vi;$$('.bm').forEach(x=>x.classList.remove('sv'));if(on){S.bm[cur.id]=vi;m.classList.add('sv')}else delete S.bm[cur.id];save()};d.append(m)}box.append(d)};
+m.onclick=e=>{e.stopPropagation();const on=S.bm[cur.id]!==vi;$$('.bm').forEach(x=>x.classList.remove('sv'));if(on){S.bm[cur.id]=vi;m.classList.add('sv')}else delete S.bm[cur.id];save()};d.append(m);const w=el('button','bm wa');w.setAttribute('aria-label','share on WhatsApp');w.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7zM9 8c0 4 3 7 7 7"/></svg>';
+w.onclick=e=>{e.stopPropagation();window.open('https://wa.me/?text='+encodeURIComponent('🙏 *'+cv(cur.kn)+'*\n\n'+conv(v.t,lg)+'\n\n— ಭಕ್ತಿ'),'_blank')};d.append(w)}box.append(d)};
 if(pv){const pin=el('div','pin');pin.style.top=$('header').offsetHeight+'px';pin.append(el('span','lab',cv('ಪ')),el('p','',conv(pv.t,data.lang)));box.append(pin)}
+const dd=dei.find(x=>x.id===cur.deity);if(dd){const h=el('div','info'),im=el('img'),s=el('span');im.src='images/'+dd.id+'.jpg';im.alt='';im.onerror=()=>im.remove();s.append(el('b','',cv(cur.kn)),el('small','',dn(dd)));h.append(im,s);box.prepend(h)}
 data.verses.forEach(v=>{const n=bh&&v.t.match(NM);add(v,v===pv?'ಪ':n?n[1]:'');if(pv&&S.rpt&&v!==pv)add(pv,'ಪ',' rep')});
 if(S.focus){const f=$('.v');if(f)f.classList.add('cur')}
 const act=el('div','acts');if(String(cur.id).startsWith('pl:'))return box.append(act);
@@ -128,13 +131,16 @@ const ad=el('button','pill',cv('＋ ಪೂಜೆಗೆ ಸೇರಿಸಿ'));ad.
 act.append(ad,rep);box.append(act)}
 // A- / A+ on the reading bar
 [['A−',-2],['A+',2]].forEach(([n,k])=>{const b=el('button','fz',n);b.onclick=()=>{S.size=Math.max(18,Math.min(44,S.size+k));apply()};$('#ctl').before(b)});
+{[['⏮',-1],['⏭',1]].forEach(([n,k])=>{const b=el('button','nx',n);b.setAttribute('aria-label',k<0?'previous verse':'next verse');b.onclick=()=>step(k);k<0?$('#play').before(b):$('#play').after(b)});
+const two=el('div','r2');two.append(...$$('#bar .fz'),seg());const three=el('div','r2');three.innerHTML='<input id="pg" type="range" max="1000" aria-label="position"><small id="tm"></small>';$('#bar').append(two,three);
+$('#pg').oninput=e=>scrollTo(0,e.target.value/1000*(document.body.scrollHeight-innerHeight));addEventListener('scroll',()=>{if(view==='reader')prog()},{passive:true})}
 // settings rows, focus, pause on touch
 let held=0,ht;const rd=$('#reader');rd.addEventListener('touchstart',()=>{clearTimeout(ht);held=1},{passive:true});
 ['touchend','touchcancel'].forEach(n=>rd.addEventListener(n,e=>{if(!e.touches.length)ht=setTimeout(()=>held=0,2000)}));
 const sw2=(k,label)=>{const d=el('div','row rd'),i=el('input');i.type='checkbox';i.id=k;i.onchange=()=>{S[k]=+i.checked;apply();drawV()};d.append(el('b','',label),i);$('#jp').parentNode.before(d)};
-{const d=el('div','row rd'),i=el('input');i.type='checkbox';i.id='drone';i.onchange=()=>droneSet(i.checked);d.append(el('b','','ತಂಬೂರಿ ಶ್ರುತಿ'),i);$('#jp').parentNode.before(d)}
-sw2('focus','ಒಂದೊಂದೇ ಶ್ಲೋಕ');sw2('rpt','ಪಲ್ಲವಿ ಪುನರಾವರ್ತನೆ');
-function fx(){$('#focus').checked=!!S.focus;$('#rpt').checked=!!S.rpt;document.body.classList.toggle('focus',view==='reader'&&!!S.focus);if(String(cur&&cur.id).startsWith('pl:'))$('#hrt').hidden=true;else $('#hrt').hidden=false}
+{const d=el('div','row rd'),i=el('input');i.type='checkbox';i.id='drone';i.onchange=()=>droneSet(i.checked);d.append(el('b','','ಓಂ / ತಂಬೂರಿ'),i);$('#jp').parentNode.before(d)}
+sw2('focus','ಒಂದೊಂದೇ ಶ್ಲೋಕ');sw2('rpt','ಪಲ್ಲವಿ ಪುನರಾವರ್ತನೆ');sw2('chime','ಮುಗಿದಾಗ ಗಂಟೆ');
+function fx(){$('#chime').checked=!!S.chime;$('#focus').checked=!!S.focus;$('#rpt').checked=!!S.rpt;document.body.classList.toggle('focus',view==='reader'&&!!S.focus);if(String(cur&&cur.id).startsWith('pl:'))$('#hrt').hidden=true;else $('#hrt').hidden=false}
 // pooja playlists
 async function openP(p){const es=p.ids.map(id=>idx.find(e=>e.id===id)).filter(Boolean);if(!es.length)return;const vs=[];
 try{for(const e of es){const d=await(await fetch('stotras/'+e.file)).json();vs.push({t:e.kn,l:'kn',h:1},...d.verses.map(v=>({...v,l:d.lang||null})))}}catch(x){alert(T.err);return}
@@ -146,22 +152,25 @@ if(!p.ids.length)c.append(el('p','em',cv('ಪಠ್ಯದ ಕೆಳಗಿನ ＋
 const n=el('button','pill',cv('＋ ಹೊಸ ಪಟ್ಟಿ'));n.onclick=()=>{const v=(prompt(cv('ಪಟ್ಟಿಯ ಹೆಸರು'))||'').trim();if(v){S.pl.push({n:v,ids:[]});re()}};b.append(n)}
 // deity of the day (Sunday first) and upcoming festivals
 const WD=['navagraha','eshwara','ganesha','vishnu','raghavendra','lakshmi','anjaneya'];
-function today(){$('#today')&&$('#today').remove();const d=dei.find(x=>x.id===WD[new Date().getDay()]);if(!d)return;const b=el('button','card dod');b.id='today';const im=el('img');im.src='images/'+d.id+'.jpg';im.alt='';im.onerror=()=>im.remove();
-const t=el('span');t.append(el('small','',cv('ಇಂದಿನ ದೇವರು')),el('b','',dn(d)));b.append(im,t,el('i','ch','›'));b.onclick=()=>openL(d.id);$('#grid').before(b);upcoming()}
-async function upcoming(){await loadAll();const now=new Date();now.setHours(0,0,0,0);const l=[];
-for(let m=1;m<=12&&l.length<3;m++){if(new Date(2027,m,0)<now)continue;const D=await getM(m);if(!D)break;const E=evs(m,D.days);Object.keys(E).map(Number).sort((x,y)=>x-y).forEach(d=>{const dt=new Date(2027,m-1,d);if(dt>=now&&l.length<3)l.push({m,d,dt,t:E[d].join(', ')})})}
-$('#fest')&&$('#fest').remove();if(!l.length)return;const c=el('div','card');c.id='fest';c.append(el('b','',cv('ಮುಂಬರುವ ಹಬ್ಬ / ಏಕಾದಶಿ')));
-l.forEach(x=>{const n=Math.round((x.dt-now)/864e5),r=el('button','fr');r.append(el('span','',cv(x.d+' '+CN.m[x.m-1])),el('span','',cv(x.t)),el('small','',cv(n===0?'ಇಂದು':n===1?'ನಾಳೆ':n+' ದಿನ')));r.onclick=()=>{calM=x.m;calDay=null;history.pushState({l:1},'');show('cal')};c.append(r)});$('#grid').before(c)}
+function today(){$('#hx')&&$('#hx').remove();const x=el('div');x.id='hx';$('#grid').before(x);x.append(seg());const d=dei.find(q=>q.id===WD[new Date().getDay()]);
+if(d){const b=el('button','dod'),im=el('img'),t=el('span');im.src='images/'+d.id+'.jpg';im.alt='';im.onerror=()=>im.remove();t.append(el('small','',cv('ಇಂದಿನ ದರ್ಶನ')),el('b','',dn(d)),el('small','',cv('ಭವ್ಯ ದರ್ಶನ ಮತ್ತು ಪ್ರಾರ್ಥನೆ')),el('em','',cv('ದರ್ಶನ ಪಡೆಯಿರಿ')+' ›'));b.append(im,t);b.onclick=()=>openL(d.id);x.append(el('h2','',cv('ಇಂದಿನ ದೇವರು')),b)}
+const f=el('div');x.append(f,el('h2','',cv('ದೇವರು ಮತ್ತು ಸೇವೆಗಳು')));upcoming(f)}
+async function upcoming(box){await loadAll();const now=new Date();now.setHours(0,0,0,0);const l=[];
+for(let m=1;m<=12&&l.length<5;m++){if(new Date(2027,m,0)<now)continue;const D=await getM(m);if(!D)break;const E=evs(m,D.days);Object.keys(E).map(Number).sort((p,q)=>p-q).forEach(d=>{const dt=new Date(2027,m-1,d);if(dt>=now&&l.length<5)l.push({m,d,dt,t:E[d].join(', ')})})}
+if(!l.length)return;const c=el('div','fest');l.forEach(x=>{const n=Math.round((x.dt-now)/864e5),r=el('button','fc');r.append(el('em','',cv(x.d+' '+CN.m[x.m-1])),el('b','',cv(x.t)),el('small','',cv(n===0?'ಇಂದು':n===1?'ನಾಳೆ':n+' ದಿನಗಳ ನಂತರ')));r.onclick=()=>{calM=x.m;calDay=null;history.pushState({l:1},'');show('cal')};c.append(r)});box.append(el('h2','',cv('ಮುಂಬರುವ ಹಬ್ಬಗಳು / ಏಕಾದಶಿ')),c)}
 // save everything for offline use
 const ob=el('button','wide','Download all for offline'),or=el('div','row');or.append(ob);$('#abt').parentNode.before(or);
 ob.onclick=async()=>{if(!window.caches)return;const c=await caches.open('bhakthi-data'),m=[...Array(12)].map((_,i)=>'calendar/panchanga/2027-'+String(i+1).padStart(2,'0')+'.json');
-const must=['stotras/index.json',...idx.map(e=>'stotras/'+e.file),...m,'calendar/sankramana/2027.json','calendar/rajadinagalu/2027.json'],opt=[...dei.map(d=>'images/'+d.id+'.jpg'),...DEIM.map(d=>'images/'+d+'.jpg'),'assets/arch.png'];
+const must=['stotras/index.json',...idx.map(e=>'stotras/'+e.file),...m,'calendar/sankramana/2027.json','calendar/rajadinagalu/2027.json'],opt=[...dei.map(d=>'images/'+d.id+'.jpg'),...DEIM.map(d=>'images/'+d+'.jpg'),'assets/arch.png','audio/om.mp3','audio/tanpura.mp3','audio/bell.mp3'];
 let n=0,bad=0;const all=[...must,...opt];for(const u of all){try{await c.add(u)}catch(x){if(must.includes(u))bad++}ob.textContent=++n+' / '+all.length}ob.textContent=bad?bad+' failed, tap to retry':'Saved for offline ✓'};
+function prog(){const m=document.body.scrollHeight-innerHeight,y=Math.max(0,Math.min(scrollY,m)),f=s=>{s=Math.round(s/(S.speed*.4));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};$('#pg').value=m>0?y/m*1000:0;$('#tm').textContent=f(y)+' / '+f(Math.max(0,m));
+const p=$('.pin'),v=$('#verses .v');if(p&&v){const q=$$('.v').find(x=>x.querySelector('.lab'));p.classList.toggle('on',!!q&&q.getBoundingClientRect().bottom<60)}}
+function seg(){const d=el('div','seg');[['kn','ಕನ್ನಡ'],['sa','देवनागरी'],['en','EN']].forEach(([k,n])=>{const b=el('button',S.script===k?'sel':'',n);b.onclick=()=>{$('[data-s="'+k+'"]').click();$$('.seg button').forEach(x=>x.classList.toggle('sel',x.textContent===n));if(view==='home')drawHome()};d.append(b)});return d}
 function mark(){const e=document.elementFromPoint(innerWidth/2,innerHeight*.4),v=e&&e.closest('.v');
 if(v&&!v.classList.contains('cur')){$$('.v.cur').forEach(x=>x.classList.remove('cur'));v.classList.add('cur');if(cur){S.last={id:cur.id,v:$$('.v').indexOf(v)};save()}}}
-function tick(t){if(!play)return;if(held){last=t;requestAnimationFrame(tick);return}acc+=S.speed*.4*(t-last)/1000;last=t;const px=Math.floor(acc);if(px){scrollBy(0,px);acc-=px}
-if(innerHeight+scrollY>=document.body.scrollHeight-2)setPlay(0);mark();requestAnimationFrame(tick)}
-function setPlay(on){play=on;document.body.classList.toggle('zen',!!on&&view==='reader');wl();$('#play').textContent=on?T.pause:T.play;$('#play').classList.toggle('on',!!on);if(on){last=performance.now();requestAnimationFrame(tick)}}
+function tick(t){if(!play)return;if(held){last=t;requestAnimationFrame(tick);return}acc+=S.speed*.4*(t-last)/1000;last=t;const px=Math.floor(acc);if(px){scrollBy(0,px);acc-=px}$('#verses').style.transform='translate3d(0,'+-acc+'px,0)';
+if(innerHeight+scrollY>=document.body.scrollHeight-2){setPlay(0);done();return}if(t-mt>200){mt=t;mark()}requestAnimationFrame(tick)}
+let mt=0;function setPlay(on){play=on;if(on)actx();else $('#verses').style.transform='';document.body.classList.toggle('zen',!!on&&view==='reader');wl();$('#play').textContent=on?T.pause:T.play;$('#play').classList.toggle('on',!!on);if(on){last=performance.now();requestAnimationFrame(tick)}}
 $('#play').onclick=()=>setPlay(+!play);
 function step(d){const vs=$$('.v');let i=vs.findIndex(v=>v.classList.contains('cur'));if(i<0)i=0;else i=Math.max(0,Math.min(vs.length-1,i+d));
 vs.forEach(v=>v.classList.remove('cur'));vs[i].classList.add('cur');if(cur){S.last={id:cur.id,v:i};save()}scrollTo({top:vs[i].offsetTop-130,behavior:'smooth'})}
