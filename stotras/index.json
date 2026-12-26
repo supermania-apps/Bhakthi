@@ -1,1 +1,1490 @@
-{"deities":[{"id":"ganesha","kn":"ಗಣೇಶ","en":"Ganesha"},{"id":"gayatri","kn":"ಗಾಯತ್ರಿ","en":"Gayatri"},{"id":"devi","kn":"ದೇವಿ","en":"Devi"},{"id":"lakshmi","kn":"ಲಕ್ಷ್ಮೀ","en":"Lakshmi"},{"id":"saraswati","kn":"ಸರಸ್ವತಿ","en":"Saraswati"},{"id":"vishnu","kn":"ವಿಷ್ಣು","en":"Vishnu"},{"id":"rama","kn":"ಶ್ರೀರಾಮ","en":"Rama"},{"id":"krishna","kn":"ಶ್ರೀಕೃಷ್ಣ","en":"Krishna"},{"id":"anjaneya","kn":"ಆಂಜನೇಯ","en":"Anjaneya"},{"id":"eshwara","kn":"ಈಶ್ವರ","en":"Eshwara"},{"id":"ayyappa","kn":"ಅಯ್ಯಪ್ಪ","en":"Ayyappa"},{"id":"subrahmanya","kn":"ಸುಬ್ರಹ್ಮಣ್ಯ","en":"Subrahmanya"},{"id":"bhagavadgite","kn":"ಭಗವದ್ಗೀತೆ","en":"Bhagavad Gita"},{"id":"gurudeva","kn":"ಗುರುದೇವ","en":"Gurudeva"},{"id":"raghavendra","kn":"ಗುರು ರಾಘವೇಂದ್ರ","en":"Guru Raghavendra"},{"id":"devaranama","kn":"ದೇವರನಾಮ","en":"Devaranama"},{"id":"prarthane","kn":"ಪ್ರಾರ್ಥನೆ","en":"Prayer"},{"id":"mangalam","kn":"ಮಂಗಳಂ","en":"Mangalam"},{"id":"nitya","kn":"ನಿತ್ಯ ಪೂಜೆ","en":"Nitya Pooja"},{"id":"sahasranama","kn":"ಸಹಸ್ರನಾಮ","en":"Sahasranama"},{"id":"navagraha","kn":"ನವಗ್ರಹ","en":"Navagraha"}],"stotras":[{"id":"gayatri","title":"Gayatri Mantra","kn":"ಗಾಯತ್ರೀ ಮಂತ್ರ","deity":"gayatri","type":"s","file":"gayatri/shlokagalu/gayatri.json"},{"id":"ganesha-ashtakam","title":"Ganesha Ashtakam","kn":"ಶ್ರೀ ಗಣೇಶಾಷ್ಟಕಂ","deity":"ganesha","type":"s","file":"ganesha/shlokagalu/ganesha-ashtakam.json"},{"id":"ganesha-sankashta","title":"Sankashta Nashana Ganesha Stotram","kn":"ಸಂಕಟ ನಾಶನ ಗಣೇಶ ಸ್ತೋತ್ರಂ","deity":"ganesha","type":"s","file":"ganesha/shlokagalu/ganesha-sankashta.json"},{"id":"ganesha-vandipe","title":"Vandipe Ninage Gananatha","kn":"ವಂದಿಪೆ ನಿನಗೆ ಗಣನಾಥ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/vandipe-ninage.json"},{"id":"ganesha-sharavu","title":"Sharavu Maha Ganapati","kn":"ಶರವು ಮಹಾ ಗಣಪತಿ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/sharavu-maha-ganapati.json"},{"id":"ganesha-sharanu","title":"Sharanu Sharanayya Sharanu Benaka","kn":"ಶರಣು ಶರಣಯ್ಯ ಶರಣು ಬೆನಕಾ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/sharanu-sharanayya.json"},{"id":"ganesha-gajamukhane","title":"Gajamukhane Ganapatiye","kn":"ಗಜಮುಖನೆ ಗಣಪತಿಯೇ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/gajamukhane-ganapatiye.json"},{"id":"prarthane-s01","kn":"ಪ್ರಾರ್ಥನಾ ಶ್ಲೋಕ","deity":"prarthane","type":"s","file":"prarthane/shlokagalu/prarthane-s01.json"},{"id":"ganesha-s01","kn":"ಗಣಪತಿ ಸ್ತೋತ್ರಂ","deity":"ganesha","type":"s","file":"ganesha/shlokagalu/ganesha-s01.json"},{"id":"ganesha-b01","kn":"ಗಜವದನಾ ಬೇಡುವೆ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/ganesha-b01.json"},{"id":"ganesha-b02","kn":"ಶರಣು ಸಿದ್ಧಿ ವಿನಾಯಕ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/ganesha-b02.json"},{"id":"ganesha-b03","kn":"ಎಲೆಲೋ ನೀನೆ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/ganesha-b03.json"},{"id":"ganesha-b04","kn":"ಗಜವದನಾ ಹೇ ರಂಭಾ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/ganesha-b04.json"},{"id":"raghavendra-s01","kn":"ಶ್ರೀ ಗುರು ಸ್ತೋತ್ರಂ","deity":"raghavendra","type":"s","file":"raghavendra/shlokagalu/raghavendra-s01.json"},{"id":"raghavendra-b01","kn":"ರಾಘವೇಂದ್ರ ರಾಘವೇಂದ್ರ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/raghavendra-b01.json"},{"id":"raghavendra-b02","kn":"ವಾರ ಬಂತಮ್ಮ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/raghavendra-b02.json"},{"id":"raghavendra-b03","kn":"ಎಲ್ಲಿ ನಿನ್ನ ಭಕ್ತರೋ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/raghavendra-b03.json"},{"id":"raghavendra-b04","kn":"ಮಂತ್ರಾಲಯಕೆ ಹೋಗೋಣ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/raghavendra-b04.json"},{"id":"raghavendra-b05","kn":"ರಾಯ ಬಾರೋ ರಾಘವೇಂದ್ರ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/raghavendra-b05.json"},{"id":"raghavendra-b06","kn":"ಹಾಲಲ್ಲಾದರು ಹಾಕು","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/raghavendra-b06.json"},{"id":"ayyappa-s01","kn":"ಶ್ರೀ ಅಯ್ಯಪ್ಪ ಸ್ತೋತ್ರಂ","deity":"ayyappa","type":"s","file":"ayyappa/shlokagalu/ayyappa-s01.json"},{"id":"ayyappa-b01","kn":"ಅಯ್ಯಪ್ಪ ಅಯ್ಯಪ್ಪ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b01.json"},{"id":"ayyappa-b02","kn":"ಬಾಲಕನಿವನು ಅಲ್ಲಪ್ಪಾ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b02.json"},{"id":"ayyappa-b03","kn":"ಉದಿಸುವುದೆಂದು","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b03.json"},{"id":"ayyappa-b04","kn":"ದೇವರೇ ನೀನು ನಿಜವಪ್ಪ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b04.json"},{"id":"ayyappa-b05","kn":"ಸ್ವಾಮಿ ನಿನ್ನ ಪಾದವೇ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b05.json"},{"id":"ayyappa-b06","kn":"ಓಲು ನಿನ್ನ ಭಕ್ತರೋ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b06.json"},{"id":"ayyappa-b07","kn":"ಗುಡಿ ಗಂಟೆ ಫಳಿರೆಂದು","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b07.json"},{"id":"ayyappa-b08","kn":"ಏನು ಅಂದ ಏನು ಚಂದ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b08.json"},{"id":"ayyappa-b09","kn":"ಶಬರಿ ಮಲೆಯಾತ್ರೆ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b09.json"},{"id":"ayyappa-b10","kn":"ಸ್ವಾಮಿ ಅಯ್ಯಪ್ಪಾ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b10.json"},{"id":"ayyappa-b11","kn":"ಪೂಜಿಸಲೆಂದೇ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b11.json"},{"id":"ayyappa-b12","kn":"ನಿನ್ನ ದಾಸನಾದೆ ಸ್ವಾಮಿ","deity":"ayyappa","type":"b","file":"ayyappa/bhakthigeethegalu/ayyappa-b12.json"},{"id":"saraswati-s01","kn":"ಶ್ರೀ ಸರಸ್ವತಿ ಸ್ತೋತ್ರಂ","deity":"saraswati","type":"s","file":"saraswati/shlokagalu/saraswati-s01.json"},{"id":"saraswati-b01","kn":"ಎಂಥ ಅಂದ ಎಂಥ ಚಂದ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b01.json"},{"id":"saraswati-b02","kn":"ನಮ್ಮವು ಶಾರದೆ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b02.json"},{"id":"saraswati-b03","kn":"ಭಾವದೆಲೆಯಲಿ ಶಾರದೆಗಾನ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b03.json"},{"id":"saraswati-b04","kn":"ಅಮ್ಮ ನಿನ್ನ ನಾಮದಿಂದ ಜನುಮ ಪಾವನ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b04.json"},{"id":"saraswati-b05","kn":"ನಮೋ ಶಾರದಾಂಬೆ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b05.json"},{"id":"saraswati-b06","kn":"ವರವ ಕೊಡು ಎನಗೆ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b06.json"},{"id":"saraswati-b07","kn":"ಶ್ರೀ... ಶಾರದಾಂಬೆ ಪೂಜಿಷೆ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/saraswati-b07.json"},{"id":"lakshmi-s01","kn":"ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ ಸ್ತೋತ್ರಂ","deity":"lakshmi","type":"s","file":"lakshmi/shlokagalu/lakshmi-s01.json"},{"id":"lakshmi-b01","kn":"ಕಣ್ಣುಗಳೆರಡು ಸಾಲದಮ್ಮ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/lakshmi-b01.json"},{"id":"lakshmi-b02","kn":"ಭಾಗ್ಯದಾ ಲಕ್ಷಿ ೯ ಬಾರಮ್ಮ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/lakshmi-b02.json"},{"id":"lakshmi-b03","kn":"ಏನು ಧನ್ಯಳೋ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/lakshmi-b03.json"},{"id":"devi-s01","kn":"ಶ್ರೀ ದೇವಿ ಸ್ತೋತ್ರಂ","deity":"devi","type":"s","file":"devi/shlokagalu/devi-s01.json"},{"id":"devi-b01","kn":"ಪಾಹಿಶಿವೆ ಪಾಹಿಶಿವೆ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b01.json"},{"id":"devi-b02","kn":"ನೋಡು ನೋಡು ಕಣ್ಣಾರೆ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b02.json"},{"id":"devi-b03","kn":"ದುಂಬಿಯಂತೆ ಹಾರಿ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b03.json"},{"id":"devi-b04","kn":"ಕೊಲ್ಲೂರ ಸಿರಿದೇವಿ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b04.json"},{"id":"devi-b05","kn":"ತಾಂಬೂಲ ಕಾಣಿಕೆ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b05.json"},{"id":"devi-b06","kn":"ಆಂದು ಶುಕ್ರವಾರ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b06.json"},{"id":"devi-b07","kn":"ಭಾಗ್ಯವ ಕೊಡೆ ಗಾರುತಿ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b07.json"},{"id":"devi-b08","kn":"ದೇವಿ ಎಂಕ್ಷೆ ಮೇಲುಡೆ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b08.json"},{"id":"devi-b09","kn":"ಶರಣು ಶರಣು ಜಯದುರ್ಗೆೇ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b09.json"},{"id":"devi-b10","kn":"ಪರಮ ಪಾವನ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b10.json"},{"id":"devi-b11","kn":"ನಮೋ ಭ್ರಾಮರೀ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b11.json"},{"id":"devi-b12","kn":"ರುಣಕ್‌ ರುಣಕ್‌ ಗೆಜ್ಜೆದ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b12.json"},{"id":"devi-b13","kn":"ಅಮ್ಮ ಅರೆನ ಜೋಕುಲೆಂಕುಲು","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b13.json"},{"id":"devi-b14","kn":"ಭಜನೆ ಮಲ್ಬುಗ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b14.json"},{"id":"devi-b15","kn":"ಜಯವಾಗಲಿ ನಿತ್ಯ ಶುಭವಾಗಲಿ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b15.json"},{"id":"devi-b16","kn":"ಯೇತ್‌ ಹೊರ್ಲು ತೋಜುವರಮ್ಮ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b16.json"},{"id":"devi-b17","kn":"ಮರುಳು ಮಾಡಿಕೊಂಡೆಯಲ್ಲೆ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/devi-b17.json"},{"id":"eshwara-s01","kn":"ಶ್ರೀ ಶಿವ ಸ್ತೋತ್ರಂ","deity":"eshwara","type":"s","file":"eshwara/shlokagalu/eshwara-s01.json"},{"id":"eshwara-b01","kn":"ನಂಬಿದೆ ನಿನ್ನಾ ನಾಗಭರಣ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b01.json"},{"id":"eshwara-b02","kn":"ಮನಸ್ಸಿನಲ್ಲಿ ನಿಂತಿರಲು","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b02.json"},{"id":"eshwara-b03","kn":"ನ್ಯಾಯ ನೀತಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b03.json"},{"id":"eshwara-b04","kn":"ಧರ್ಮಸ್ಥಳಕೆ ಹೋಗೋಣ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b04.json"},{"id":"eshwara-b05","kn":"ಕಾಶಿಯಿಂದ ಬಂದನಿಲ್ಲಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b05.json"},{"id":"eshwara-b06","kn":"ಬ್ರಹ್ಮ ಮುರಾರಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b06.json"},{"id":"eshwara-b07","kn":"ನೀಡು ಶಿವ ನೀಡದಿರೂ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b07.json"},{"id":"eshwara-b08","kn":"ಓಂ ನಮಃ ಶಿವಾಯೋ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/eshwara-b08.json"},{"id":"rama-s01","kn":"ಶ್ರೀ ರಾಮ ಸ್ತೋತ್ರಂ","deity":"rama","type":"s","file":"rama/shlokagalu/rama-s01.json"},{"id":"rama-b01","kn":"ಭಜನೆಗೆ ಪ್ರಾರಂಭ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b01.json"},{"id":"rama-b02","kn":"ಓಂ ಶ್ರೀ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b02.json"},{"id":"rama-b03","kn":"ತೆರೆಯೋ ಬಾಗಿಲನು ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b03.json"},{"id":"rama-b04","kn":"ರಾಮ ರಾಮ ಎಂಬೆರಡಕ್ಟ ರ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b04.json"},{"id":"rama-b05","kn":"ರಾಮಕ್ಷಷ ಹರೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b05.json"},{"id":"rama-b06","kn":"ಆದೇ ರಾಮ ನಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b06.json"},{"id":"rama-b07","kn":"ನಾ ನಿನ್ನ ದಾಸನಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b07.json"},{"id":"rama-b08","kn":"ಅಲ್ಲಿ ನೋಡಲು ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b08.json"},{"id":"rama-b09","kn":"ಧನ್ಯನಾದೆನು ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b09.json"},{"id":"rama-b10","kn":"ರಾಮ ರಾಮ ರಾಮ್‌ ರಾಮ್‌","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/rama-b10.json"},{"id":"krishna-s01","kn":"ಶ್ರೀ ಕೃಷ್ಣ ಸ್ತೋತ್ರಂ","deity":"krishna","type":"s","file":"krishna/shlokagalu/krishna-s01.json"},{"id":"krishna-b01","kn":"ಗೆಜ್ಜೆಯ ಕಟ್ಟಿ ಓಡಿ ಬಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b01.json"},{"id":"krishna-b02","kn":"ನಿನ್ನ ಪುಟ್ಟ ಪಾದ ತೋರಲೆಂದೆ ಬಾರೋ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b02.json"},{"id":"krishna-b03","kn":"ಜಯ ಜಯ ಕ್ಷಷ್ಟಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b03.json"},{"id":"krishna-b04","kn":"ಬೇಗ ಬಾರೋ ನೀಲ ಮೇಘ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b04.json"},{"id":"krishna-b05","kn":"ದಾನವ ಕದಳಿಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b05.json"},{"id":"krishna-b06","kn":"ಮೆಲ ಮೆಲ್ಲನೆ ಬಂದನೆ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b06.json"},{"id":"krishna-b07","kn":"ರಂಗ ಕೊಳಲನೂದಲಾಗಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b07.json"},{"id":"krishna-b08","kn":"ಜಯಜನಾರ್ಧನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b08.json"},{"id":"krishna-b09","kn":"ಯಾದವ ನೀ ಬಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b09.json"},{"id":"krishna-b10","kn":"ಪೋಷಪು ಹೋಗೋಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b10.json"},{"id":"krishna-b11","kn":"ದಯಾಮಾಡೋ ರಂಗಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b11.json"},{"id":"krishna-b12","kn":"ಈ ಮುದು ಕಷ್ಣನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b12.json"},{"id":"krishna-b13","kn":"ಬಾರಯ್ಯ ಬಾರೋ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b13.json"},{"id":"krishna-b14","kn":"ಮಧುಕರ ವತ್ತಿ ಎನ್ನದು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b14.json"},{"id":"krishna-b15","kn":"ನೋಡು ನೋಡು ಗೋಪಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b15.json"},{"id":"krishna-b16","kn":"ಹುಟ್ಟಿದೇಳು ದಿವಸದಲಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b16.json"},{"id":"krishna-b17","kn":"ಕಂಡು ಕಂಡು ನೀಯೆನ್ನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b17.json"},{"id":"krishna-b18","kn":"ಗುಮ್ಮನ ಕರೆಯದಿರೆ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b18.json"},{"id":"krishna-b19","kn":"ಕಂಡೆ ನಾ ಗೋವಿಂದನಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b19.json"},{"id":"krishna-b20","kn":"ದೇವಕಿ ಕಂದ ಮುಕುಂದ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b20.json"},{"id":"krishna-b21","kn":"ನಂದಗೋಪ ನಂದನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b21.json"},{"id":"krishna-b22","kn":"ನಾನೇ ಎಂಬ ಭಾವ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b22.json"},{"id":"krishna-b23","kn":"ಈ ಪರಿಯ ಸೊಬಗಾವ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b23.json"},{"id":"krishna-b24","kn":"ತಲೆಯ ಮೆಟ್ಟಿ ನಾಟ್ಯವಾಡಿದ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b24.json"},{"id":"krishna-b25","kn":"ಲಾಲಿಸಿದಳು ಮಗನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b25.json"},{"id":"krishna-b26","kn":"ಕೃಷ್ಣಾ ನೀ ಬೇಗನೇ ಬಾರೋ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b26.json"},{"id":"krishna-b27","kn":"ಭಕುತ ಜನ ಮುಂದೆ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/krishna-b27.json"},{"id":"vishnu-s01","kn":"ಶ್ರೀ ವಿಷ್ಣು ಸ್ತೋತ್ರಂ","deity":"vishnu","type":"s","file":"vishnu/shlokagalu/vishnu-s01.json"},{"id":"vishnu-b01","kn":"ಹರಿ ಕುಣಿದಾ ನಮ್ಮ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b01.json"},{"id":"vishnu-b02","kn":"ಕಾಪಾಡು ಶ್ರೀ ಸತ್ಯನಾರಾಯಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b02.json"},{"id":"vishnu-b03","kn":"ನಂಬದಿರು ಈ ದೇಹ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b03.json"},{"id":"vishnu-b04","kn":"ಬಾಗಿಲನು ತೆರೆದು ಸೇವೆಯನು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b04.json"},{"id":"vishnu-b05","kn":"ದೇವ ಬಂದ ನಮ್ಮ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b05.json"},{"id":"vishnu-b06","kn":"ಅಷ್ಟು ದಿನ ಈ ವೈಕುಂಟ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b06.json"},{"id":"vishnu-b07","kn":"ನೀನ್ಯಾಕೋ ನಿನ್ನ ಹಂಗ್ಯಾಕೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b07.json"},{"id":"vishnu-b08","kn":"ನೀ ಮಾಯೆಯೊಳಗೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b08.json"},{"id":"vishnu-b09","kn":"ಕಣ್ಣಿನೊಳಗೆ ನೋಡು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b09.json"},{"id":"vishnu-b10","kn":"ಯಮನೆಲ್ಲೂ ಕಾಣನೆಂದು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b10.json"},{"id":"vishnu-b11","kn":"ಯಾರಿಗೆ ಯಾರುಂಟು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b11.json"},{"id":"vishnu-b12","kn":"ಅಂಬಿಗಾ ನಾ ನಿನ್ನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b12.json"},{"id":"vishnu-b13","kn":"ಆಚಾರವಿಲ್ಲದ ನಾಲಿಗೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b13.json"},{"id":"vishnu-b14","kn":"ರಘುರಾಮ ಚಂದಿರನೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b14.json"},{"id":"vishnu-b15","kn":"ಹಕ್ಕಿಯ ಹೆಗಲೇರಿ ಬಂದವಗೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b15.json"},{"id":"vishnu-b16","kn":"ಭೂಷಣಕೆ ಭೂಷಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b16.json"},{"id":"vishnu-b17","kn":"ತಿರುಪತಿ ವೆಂಕಟರಮಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b17.json"},{"id":"vishnu-b18","kn":"ಎಕ್ಕಲಾರೆ ಕೈ ಎಂಜಲು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/vishnu-b18.json"},{"id":"anjaneya-s01","kn":"ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ಸ್ತೋತ್ರಂ","deity":"anjaneya","type":"s","file":"anjaneya/shlokagalu/anjaneya-s01.json"},{"id":"anjaneya-b01","kn":"ನಂಬಿ ಬಂದೆ ಮುಖ್ಯಪ್ರಾಣ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/anjaneya-b01.json"},{"id":"anjaneya-b02","kn":"ಕೂಸಿನ ಕಂಡೀರಾ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/anjaneya-b02.json"},{"id":"anjaneya-b03","kn":"ಎಲ್ಲಿ ಹನುಮನೋ ಅಲ್ಲೇ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/anjaneya-b03.json"},{"id":"anjaneya-b04","kn":"ಜೈ ಜೈ ಹನುಮಾನ್‌","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/anjaneya-b04.json"},{"id":"vitthala-s01","kn":"ಶ್ರೀ ವಿಠಲ ಸ್ತೋತ್ರಂ","deity":"vishnu","type":"s","file":"vitthala/shlokagalu/vitthala-s01.json"},{"id":"vitthala-b01","kn":"ಡಂಗುರವ ಸಾರಿರಯ್ಯ","deity":"vishnu","type":"b","file":"vitthala/bhakthigeethegalu/vitthala-b01.json"},{"id":"vitthala-b02","kn":"ಚಿಂತ್ತಾಕೆ ಮಾಡುತಿದಿ","deity":"vishnu","type":"b","file":"vitthala/bhakthigeethegalu/vitthala-b02.json"},{"id":"vitthala-b03","kn":"ನಾ ಡೊಂಕಾದರೆ ನಿನ್ನ ನಾಮ","deity":"vishnu","type":"b","file":"vitthala/bhakthigeethegalu/vitthala-b03.json"},{"id":"vitthala-b04","kn":"ಜಯತು ಜಯ ವಿಠಲಾ","deity":"vishnu","type":"b","file":"vitthala/bhakthigeethegalu/vitthala-b04.json"},{"id":"mangalam-b01","kn":"ಮಂಗಳಂ ಶ್ರೀ ಪಂಚದುರ್ಗೆ","deity":"mangalam","type":"b","file":"mangalam/bhakthigeethegalu/mangalam-b01.json"},{"id":"mangalam-b02","kn":"ಮಂಗಳಂ ಜಯ ಮಂಗಳಂ","deity":"mangalam","type":"b","file":"mangalam/bhakthigeethegalu/mangalam-b02.json"},{"id":"hanuman-chalisa","kn":"ಹನುಮಾನ್ ಚಾಲೀಸಾ","deity":"anjaneya","type":"s","file":"anjaneya/shlokagalu/hanuman-chalisa.json"},{"id":"venkateshwara-suprabhatam","kn":"ವೇಂಕಟೇಶ್ವರ ಸುಪ್ರಭಾತಂ","deity":"vishnu","type":"s","file":"srinivasa/shlokagalu/venkateshwara-suprabhatam.json"},{"id":"daily-shlokas","kn":"ನಿತ್ಯ ಶ್ಲೋಕಗಳು","deity":"nitya","type":"s","file":"nitya/shlokagalu/daily-shlokas.json"},{"id":"sandhyavandane-s01","kn":"ಸಂಧ್ಯಾವಂದನೆ (ಯಜುರ್ವೇದ ಸ್ಮಾರ್ತ, ಪ್ರಾತಃ)","deity":"nitya","type":"s","file":"nitya/shlokagalu/sandhyavandane.json"},{"id":"bhagavad-gita-01","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 1","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-01.json"},{"id":"bhagavad-gita-02","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 2","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-02.json"},{"id":"bhagavad-gita-03","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 3","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-03.json"},{"id":"bhagavad-gita-04","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 4","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-04.json"},{"id":"bhagavad-gita-05","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 5","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-05.json"},{"id":"bhagavad-gita-06","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 6","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-06.json"},{"id":"bhagavad-gita-07","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 7","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-07.json"},{"id":"bhagavad-gita-08","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 8","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-08.json"},{"id":"bhagavad-gita-09","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 9","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-09.json"},{"id":"bhagavad-gita-10","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 10","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-10.json"},{"id":"bhagavad-gita-11","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 11","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-11.json"},{"id":"bhagavad-gita-12","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 12","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-12.json"},{"id":"bhagavad-gita-13","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 13","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-13.json"},{"id":"bhagavad-gita-14","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 14","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-14.json"},{"id":"bhagavad-gita-15","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 15","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-15.json"},{"id":"bhagavad-gita-16","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 16","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-16.json"},{"id":"bhagavad-gita-17","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 17","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-17.json"},{"id":"bhagavad-gita-18","kn":"ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 18","deity":"bhagavadgite","type":"s","file":"bhagavadgite/shlokagalu/bhagavad-gita-18.json"},{"id":"sahasranama-krishna","kn":"ಶ್ರೀಕೃಷ್ಣಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/krishna-sahasranama.json"},{"id":"sahasranama-durga","kn":"ದಕಾರಾದಿ ಶ್ರೀ ದುರ್ಗಾ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/durga-sahasranama.json"},{"id":"sahasranama-subrahmanya","kn":"ಶ್ರೀ ಸುಬ್ರಹ್ಮಣ್ಯ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/subrahmanya-sahasranama.json"},{"id":"sahasranama-vishnu","kn":"ಶ್ರೀವಿಷ್ಣುಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/vishnu-sahasranama.json"},{"id":"sahasranama-rama","kn":"ಶ್ರೀರಾಮಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/rama-sahasranama.json"},{"id":"sahasranama-lalita","kn":"ಶ್ರೀಲಲಿತಾಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/lalita-sahasranama.json"},{"id":"sahasranama-ganapati","kn":"ಗಕಾರಾದಿ ಶ್ರೀಗಣಪತಿ ಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/ganapati-sahasranama.json"},{"id":"sahasranama-shiva","kn":"ಶ್ರೀ ಶಿವ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/shiva-sahasranama.json"},{"id":"sahasranama-mahalakshmi","kn":"ಶ್ರೀಮಹಾಲಕ್ಷ್ಮೀಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/mahalakshmi-sahasranama.json"},{"id":"sahasranama-hanuman","kn":"ಶ್ರೀಹನುಮತ್ಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ","deity":"sahasranama","type":"s","file":"sahasranama/shlokagalu/hanuman-sahasranama.json"},{"id":"np-vishnu-stuti","kn":"ಶ್ರೀವಿಷ್ಣುಸ್ತುತಿಃ","deity":"vishnu","type":"s","file":"vishnu/shlokagalu/vishnu-stuti.json"},{"id":"np-venkatesha-stotra","kn":"ಶ್ರೀವೇಂಕಟೇಶಸ್ತೋತ್ರಮ್‌","deity":"vishnu","type":"s","file":"vishnu/shlokagalu/venkatesha-stotra.json"},{"id":"np-krishna-ashtottara","kn":"ಶ್ರೀ ಕೃಷ್ಣಾಷ್ಟೋತ್ತರ ಸ್ತೋತ್ರಂ","deity":"krishna","type":"s","file":"krishna/shlokagalu/krishna-ashtottara.json"},{"id":"np-tulasi-sankeertane","kn":"ತುಳಸಿ ಸಂಕೀರ್ತನೆ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/tulasi-sankeertane.json"},{"id":"np-shiva-stuti","kn":"ಶಿವಸ್ತುತಿಃ","deity":"eshwara","type":"s","file":"eshwara/shlokagalu/shiva-stuti.json"},{"id":"np-rama-raksha","kn":"ಧ್ಯಾನಮ್‌","deity":"rama","type":"s","file":"rama/shlokagalu/rama-raksha.json"},{"id":"np-raghavendra-stotra","kn":"ಶ್ರೀಗುರುರಾಘವೇಂದ್ರಸ್ತೋತ್ರಮ್‌","deity":"raghavendra","type":"s","file":"raghavendra/shlokagalu/raghavendra-stotra.json"},{"id":"np-narasimha-stuti","kn":"ನರಸಿಂಹ ಸ್ತುತಿ","deity":"vishnu","type":"s","file":"vishnu/shlokagalu/narasimha-stuti.json"},{"id":"np-mangalashtaka-udupi","kn":"ಮಂಗಲಾಷ್ಟಕಮ್‌","deity":"mangalam","type":"s","file":"mangalam/shlokagalu/mangalashtaka-udupi.json"},{"id":"np-lakshmi-shobane","kn":"ಲಕ್ಷ್ಮೀ ಶೋಭಾನೆ ಹಾಡು","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/lakshmi-shobane.json"},{"id":"np-lakshmi-ashtottara","kn":"ಶ್ರೀ ಲಕ್ಷ್ಮೀ ಅಷ್ಟೋತ್ತರಶತನಾಮ ಸ್ತೋತ್ರಂ","deity":"lakshmi","type":"s","file":"lakshmi/shlokagalu/lakshmi-ashtottara.json"},{"id":"np-aditya-hridaya","kn":"ಆದಿತ್ಯ ಹೃದಯಂ","deity":"navagraha","type":"s","file":"navagraha/shlokagalu/aditya-hridaya.json"},{"id":"np-navagraha-stotra","kn":"ನವಗ್ರಹ ಸ್ತೋತ್ರಂ","deity":"navagraha","type":"s","file":"navagraha/shlokagalu/navagraha-stotra.json"},{"id":"np-navagraha-kavacha","kn":"ನವಗ್ರಹ ಕವಚಗಳು","deity":"navagraha","type":"s","file":"navagraha/shlokagalu/navagraha-kavacha.json"},{"id":"np-mahadeva-baro","kn":"ದೇವಾ ಮಾದೇವ ಬಾರೋ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/mahadeva-baro.json"},{"id":"np-kirtane-01","kn":"ಬುದ್ಧಿ ಪೇಳಬಾರದೇನೆ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-01.json"},{"id":"np-kirtane-02","kn":"ಬಾರೋ ಕೃಷ್ಣಯ್ಯಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-02.json"},{"id":"np-kirtane-03","kn":"ನನ್ನಿಂದ ನಾನೇ ಜನಿಸಿ ಬಂದೆನೆ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-03.json"},{"id":"np-kirtane-04","kn":"ಅಕ್ಕಾ ನಂದಗೋಪನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-04.json"},{"id":"np-kirtane-05","kn":"ಅಮ್ಮ ನಿಮ್ಮ ಮನೆಗಳಲ್ಲಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-05.json"},{"id":"np-kirtane-06","kn":"ಬಾರೇ ಗೋಪಮ್ಮ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-06.json"},{"id":"np-kirtane-07","kn":"ಎಂಥಾ ಪುಣ್ಯವೇ ಗೋಪೀ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/kirtane-07.json"},{"id":"bm-001","kn":"ಮೂಷಕ ವಾಹನ ಮೋದಕ ಹಸ್ತ, ಚಾಮರ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-001.json"},{"id":"bm-002","kn":"ಶರಣು ಶರಣು ಸುರೇಂದ್ರ ಸನ್ನುತ ಶರಣು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-002.json"},{"id":"bm-003","kn":"ಮುರಹರ ನಗಧರ ಮುಕುಂದ ಮಾಧವ ಗರುಡಗಮನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-003.json"},{"id":"bm-004","kn":"ದೇವೇಶ ಗಣಾರಾಧಿತ ದಿವ್ಯಾಂಬುಜಪಾದ, ಶ್ರೀ ವೇಂಕಟಗಿರಿನಾಯಕ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-004.json"},{"id":"bm-005","kn":"ಮಾಧವ ಭವತು ತೇ ಮಂಗಳಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-005.json"},{"id":"bm-006","kn":"ಶ್ರೀ ದಕ್ಷಿಣಾಮೂರ್ತಿಂ ಭಜರೇ ಮಾನಸ","deity":"subrahmanya","type":"b","file":"subrahmanya/bhakthigeethegalu/bm-006.json"},{"id":"bm-007","kn":"ದಕ್ಷಿಣ ಶಾಸ್ಯಂ ಗುರುಂ ವಂದೇ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-007.json"},{"id":"bm-008","kn":"ಶ್ರೀ ದಕ್ಷಿಣಮೂರ್ತಿಂ ಸಂತತಂ ಭಜೇ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-008.json"},{"id":"bm-009","kn":"ಪಾಲಯ ಮಾಂ ಶ್ರೀ ದಕ್ಷಿಣಾಮೂರ್ತೇ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-009.json"},{"id":"bm-010","kn":"ತಿರುಕ್ಕುಮರನಾಯ್ ಅವತರಿತ್ತಾರ್ ತಿರುಕ್ಕುಯಿಲೈಅಕನ್ರು ಶಿವಗುರು","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-010.json"},{"id":"bm-011","kn":"ಬೋಧೇಂದ್ರಂ ಜಗತಾಂ ಗುರುಮಾಶ್ರಯೇ ಭೋಗ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-011.json"},{"id":"bm-012","kn":"ಬೋಧೇಂದ್ರಗುರುಂ ಭಜೇಹಂ ಯೋಗೀಂದ್ರವರಂ ಶ್ರೀಧರ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-012.json"},{"id":"bm-013","kn":"ಭಜರೇ ಮಾನಸ ಬೋಧೇಂದ್ರ ಯೋಗೀಂದ್ರಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-013.json"},{"id":"bm-014","kn":"ಭಜರೇ ಮಾನಸ ಬೋಧೇಂದ್ರ ಯೊಗೀಂದ್ರಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-014.json"},{"id":"bm-015","kn":"ಸತಮನಿ ಪ್ರಣುತಿಂಪುಚುನು ಓ ಸಖಿಯರೋ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-015.json"},{"id":"bm-016","kn":"ಭಕ್ತೇ ಶ್ರೀಧರ ವೇಂಕಟ ಗುರುವರ್ಯರೂಪಮುಗ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-016.json"},{"id":"bm-017","kn":"ಸ್ವಾಮೀ ಮೀರೇ ಗತಿಯನಿ ಪ್ರೇಮ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-017.json"},{"id":"bm-018","kn":"ಗುರುಮೂರ್ತಿ ಪಾದಮುಲೇ ಗುರುತುಗಾ ಧ್ಯಾನಿಂಚಿ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-018.json"},{"id":"bm-019","kn":"ಶ್ರೀಧರ ವೇಂಕಟೇಶಂ ಸ್ಮರಾಮ್ಯಹಂ ಶ್ರೀಧರ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-019.json"},{"id":"bm-020","kn":"ಮೀ ಚರಣ ಭಕ್ತಿ ಮಿಂಚಿ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-020.json"},{"id":"bm-021","kn":"ಮನಸಾ ಶ್ರೀಧರ ವೇಂಕಟೇಶ್ವರಗುರುನಿ ಮಹಿಮಲು","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-021.json"},{"id":"bm-022","kn":"ವಿಂಟಿರಾ ಜನುಲಾರಾ ಶ್ರೀಧರ ವೇಂಕಟೇಶ್ವರ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-022.json"},{"id":"bm-023","kn":"ಮನಸು ಪೋಯಿನ ತ್ರೋವ ಪೋನೀಯನಿ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-023.json"},{"id":"bm-024","kn":"ಶ್ರೀ ಗುರು ಶ್ರೀಧರ ವೇಂಕಟಶ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-024.json"},{"id":"bm-025","kn":"ಚಿಂತಯ ರೇ ಸದ್ಗುರುಂ ಸಂತತಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-025.json"},{"id":"bm-026","kn":"ಭಜರೇ ಗುರುಚರಣಂ ದುಸ್ತರ ಭವಸಾಗರ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-026.json"},{"id":"bm-027","kn":"ಅತಡೇ ಪರಬ್ರಹ್ಮಂಬನಿ ಮದಿಲೋ ಅನುದಿನಮುನು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-027.json"},{"id":"bm-028","kn":"ಸದ್ಗುರುಮೇವ ಸದಾ„ಹಂ ಸಂಸ್ಮಾರಮಿ ಸಂತತಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-028.json"},{"id":"bm-029","kn":"ಗುರುಮೌಳಿಮಣೇ ಭಜೇ ಭವಂತಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-029.json"},{"id":"bm-030","kn":"ತೀನ ಶಿರೇ ಸಹಾ ಹಾತ, ತಯಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-030.json"},{"id":"bm-031","kn":"ಹಾ! ಪರಮಸನಾತನ ವಿಶ್ವ ಭರುನಿ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-031.json"},{"id":"bm-032","kn":"ಭವತಾರಕ ಹ್ಯಾ ತುಝ್ಯಾ ಪಾದುಕಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-032.json"},{"id":"bm-033","kn":"ಶ್ರೀದತ್ತರಾಜ ಕೃಪಾಳು ಭಜ ಮನ ಜನನ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-033.json"},{"id":"bm-034","kn":"ಗುರು ಪುರಂದರ ದಾಸರೇ ನಿಮ್ಮ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-034.json"},{"id":"bm-035","kn":"ರೋಗಹರಣೇ ಕೃಪಾಸಾಗರ ಶ್ರೀಗುರು ರಾಘವೇಂದ್ರ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-035.json"},{"id":"bm-036","kn":"ಕರದರೇ ಬರ ಬಾರದೇ ಗುರು","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-036.json"},{"id":"bm-037","kn":"ತುಂಗಾ ತೀರವಿರಾಜಂ ಭಜಮನ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/bm-037.json"},{"id":"bm-038","kn":"ಭಜ ಭಜ ಮಾನಸ ರಾಘವೇಂದ್ರಂ","deity":"raghavendra","type":"b","file":"raghavendra/bhakthigeethegalu/bm-038.json"},{"id":"bm-039","kn":"ನೀ ಪಾದ ದರ್ಶನಮು ನಿಖಲ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-039.json"},{"id":"bm-040","kn":"ಹಂಸೋಹಂ ಸೋಹಂ ಪರಮ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-040.json"},{"id":"bm-041","kn":"ನಾದ ಬ್ರಹ್ಮಮೇ ಶ್ರೀ ತ್ಯಾಗರಾಜ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-041.json"},{"id":"bm-042","kn":"ನಾದಬ್ರಹ್ಮ ಅನುರಾಗಮೇ ನರವಾರುಲೌ ಸಾಯುಜ್ಯಮೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-042.json"},{"id":"bm-043","kn":"ಬ್ರಹ್ಮೈವಾಹಂ ಖಿಲ ಸದ್ಗುರು ಕೃಪಯ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-043.json"},{"id":"bm-044","kn":"ಮಾನಸ ಗುರು ಗುಹ ರೂಪಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-044.json"},{"id":"bm-045","kn":"ಕೌನ ಬತಾವೇ ಬಾಟ ಗುರುಬಿನ ಬಡಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-045.json"},{"id":"bm-046","kn":"ಮೋರಿ ಲಾಗಿ ಲಟಕ ಗುರು","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-046.json"},{"id":"bm-047","kn":"ಆಜ ಸಖಿ ಮೇರೇ ಸದ್ಗುರು","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-047.json"},{"id":"bm-048","kn":"ತ್ರಿವಿಧ ತಾಪಾಸಿ ಹಾರಕ ಹೇ ಗುರುಪಾಯ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-048.json"},{"id":"bm-049","kn":"ಸದ್ಗುರು ನೇ ಮಾಝೇ ಆಶಿರ್ವಾದ ದೀಲಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-049.json"},{"id":"bm-050","kn":"ಶ್ರೀಗುರುಸಾರೀಖಾ ಅಸತಾಂ ಪಾಠಿರಾಖಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-050.json"},{"id":"bm-051","kn":"ಪ್ರಳಯ ಪಯೋಧಿಜಲೇ ಧೃತವಾನಸಿ ವೇದಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-051.json"},{"id":"bm-052","kn":"ಶ್ರಿತ ಕಮಲಾಕುಚ ಮಂಡಲ ಧೃತಕುಂಡಲ ಕಲಿತ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-052.json"},{"id":"bm-053","kn":"ಲಲಿತ ಲವಂಗ ಲತಾಪರಿಶೀಲನ ಕೋಮಲ ಮಲಯಸಮೀರೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-053.json"},{"id":"bm-054","kn":"ಚಂದನ ಚರ್ಚಿತ ನೀಲಕಳೇಬರ ಪೀತವಸನ ವನಮಾಲೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-054.json"},{"id":"bm-055","kn":"ಸಂಚರದಧರ ಸುದಾ ಮಧುರಧ್ವನಿ ಮುಖರಿತಮೋಹನ ವಂಶಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-055.json"},{"id":"bm-056","kn":"ನಿಭೃತ ನಿಕುಂಜ ಗೃಹಂ ಗತಯ ನಿಶಿರಹಸಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-056.json"},{"id":"bm-057","kn":"ಮಾಮಿಯಂ ಚಲಿತಾ ವಿಲೋಕ್ಯ ವೃತಂ ವಧೂನಿಚಯೇನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-057.json"},{"id":"bm-058","kn":"ನಿಂದತಿ ಚಂದನಮಿಂದುಕಿರಣಮನು ವಿಂದತಿ ಖೇದಮಧೀರಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-058.json"},{"id":"bm-059","kn":"ಸ್ತನವಿನಿಹಿತಮಪಿ ಹಾರಮುದಾರಂ ಸಾ ಮನುತೇ ಕೃಶ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-059.json"},{"id":"bm-060","kn":"ವಹತಿ ಮಲಯಸಮೀರೇ ಮದನಮುಪನಿಧಾಯ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-060.json"},{"id":"bm-061","kn":"ರತಿಸುಖಸಾರೇ ಗತಮಭಿಸಾರೇ ಮದನಮನೋಹರ ವೇಷಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-061.json"},{"id":"bm-062","kn":"ಪಶ್ಯತಿ ದಿಶಿ ದಿಶಿ ರಹಸಿ ಭವಂತಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-062.json"},{"id":"bm-063","kn":"ಸ್ಮರ ಸಮರೋಚಿತ ವಿರಚಿತ ವೇಷಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-063.json"},{"id":"bm-064","kn":"ಸಮುದಿತ ವದನೇ ರಮಣೀವದನೇ ಚುಂಬನ ಚಲಿತಾಧರೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-064.json"},{"id":"bm-065","kn":"ಅನಿಲತರಳ ಕುವಲಯ ನಯನೇನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-065.json"},{"id":"bm-066","kn":"ರಜನಿ ಜನಿತಗುರು ಜಾಗರ ರಾಗ ಕಷಾಯಿತಮಲಸನಿಮೇಷಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-066.json"},{"id":"bm-067","kn":"ಹರಿರಭಿಸರತಿ ವಹತಿ ಮಧುಪವನೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-067.json"},{"id":"bm-068","kn":"ವದಸಿ ಯದಿ ಕಿಂಚಿದಪಿ ದಂತರುಚಿಕೌಮುದೀ ಹರತು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-068.json"},{"id":"bm-069","kn":"ಮಂಜುತರ ಕುಂಜತಲ ಕೇಳಿಸದನೇ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-069.json"},{"id":"bm-070","kn":"ರಾಧಾವದನ ವಿಲೋಕನ ವಿಕಸಿತ ವಿವಿಧ ವಿಕಾರ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-070.json"},{"id":"bm-071","kn":"ಕಿಸಲಯ ಶಯನತಲೇ ಕುರು ಕಾಮಿನಿ ಚರಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-071.json"},{"id":"bm-072","kn":"ಕುರುಯದು ನಂದನ ಚಂದನ ಶಿಶಿರತರೇಣ ಕರೇಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-072.json"},{"id":"bm-073","kn":"ಭಜತ ಪ್ರೇಮ ಕೃಪಾನಿಧಿ ಮಾಧವಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-073.json"},{"id":"bm-074","kn":"ಚ. ಶರಣಂ ಭವ ಕರುಣಾ ಮಯಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-074.json"},{"id":"bm-075","kn":"ನಾರಾಯಣಾಯ ನಮೋ ಮಾಧವಾಯ, ನಾರಾಯಣಾಯ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-075.json"},{"id":"bm-076","kn":"ಮಂಗಳಾಲಯ ಮಾಮವ ದೇವ ಪಂಕಜಾಸನಭಾವಿತಭಾವ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-076.json"},{"id":"bm-077","kn":"ಮಂಗಳಾನಿ ತನೋತು ಮಧುಸೂದನಸ್ಸದಾ ಗಂಗಾಧರೋ„ಪಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-077.json"},{"id":"bm-078","kn":"ಗೋವಿಂದ ಘಟಯ ಪರಮಾನಂದಮೃತ ಮಿಹ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-078.json"},{"id":"bm-079","kn":"ಪರಮ ಕರುಣಯಾ ಮಾಂ ಪಾಲಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-079.json"},{"id":"bm-080","kn":"ಜಯ ಜಯ ಗೋಕುಲ ಬಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-080.json"},{"id":"bm-081","kn":"ಬಾಲಗೋಪಾಲಕೃಷ್ಣ ಪಾಹಿ ಪಾಹಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-081.json"},{"id":"bm-082","kn":"ಭೂಯೋ ಭೂಯೋ ಯಾಚೇ„ಂಜಲಿನಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-082.json"},{"id":"bm-083","kn":"ಗೋವಿಂದಮಿಹ ಗೋಪಿಕಾನಂದಕಂದಂ ಸಾನಂದಮವಲೋಕಯಾಮೋ ಮುಕುಂದಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-083.json"},{"id":"bm-084","kn":"ಭಾವಯೇ ಹೃದಯಾರವಿಂದೇ ತಾವಕ ಪದಾರವಿಂದೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-084.json"},{"id":"bm-085","kn":"ಜಯ ಜಯ ಬಾಲಗೋಪಾಲ ಜಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-085.json"},{"id":"bm-086","kn":"ಕಲಯ ಕಲ್ಯಾಣಾನಿ ನಾರಾಯಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-086.json"},{"id":"bm-087","kn":"ಮಾಧವ ಮಾಧವ ಕೃಷ್ಣ ಮಂಗಳಾಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-087.json"},{"id":"bm-088","kn":"ಕಲಯತ ಗೋಪೀಕಾರುಣ್ಯರಸಪೂರ ಕಾಲಮೇಘಾಭಿರಾಮಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-088.json"},{"id":"bm-089","kn":"ಜಯ ಜಯ ದುರ್ಗೇ ಜಿತವೈರಿವರ್ಗೇ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-089.json"},{"id":"bm-090","kn":"ಶ್ರೀ ರಾಮುಲ ದಿವ್ಯ ನಾಮಸ್ಮರಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-090.json"},{"id":"bm-091","kn":"ರಾಮಜೋಗಿ ಮಂದು ಗೊನರೇ ಪಾಮರುಲಾರಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-091.json"},{"id":"bm-092","kn":"ತಗುನಯ್ಯ ದಶರಥ ರಾಮಚಂದ್ರ ದಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-092.json"},{"id":"bm-093","kn":"ಪಲುಕೇ ಬಂಗಾರ ಮಾಯೆನಾ, ಕೋದಂಡಪಾಣಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-093.json"},{"id":"bm-094","kn":"ದಿನಮೇ ಸುದಿನಮು ರಾಮುನಿ ನಮ್ಮು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-094.json"},{"id":"bm-095","kn":"ಹರಿ ಹರಿ ರಾಮ ರಾಮ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-095.json"},{"id":"bm-096","kn":"ಕಮಲ ನಯನ ವಾಸುದೇವ ಕರಿವರದ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-096.json"},{"id":"bm-097","kn":"ಏಮಯ್ಯ ರಾಮ ಬ್ರಹ್ಮೇಂದ್ರಾದುಲಕುನೈನ ನೀಮಾಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-097.json"},{"id":"bm-098","kn":"ನರಹರಿನಿ ನಮ್ಮಕ ನರುಲನು ನಮ್ಮಿತೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-098.json"},{"id":"bm-099","kn":"ವಚ್ಚೇವೋ ರಾವೋ ಮಾ ಇಂಟಿಕಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-099.json"},{"id":"bm-100","kn":"ರಾಮ ಸುಧಾಂಬುಧಿ ಧಾಮ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-100.json"},{"id":"bm-101","kn":"ಓ ರಾಮ ನೀ ನಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-101.json"},{"id":"bm-102","kn":"ಅಂತಾ ರಾಮಮಯಂ ಈ ಜಗಮಂತಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-102.json"},{"id":"bm-103","kn":"ಇನಕುಲ ತಿಲಕ ಏಮಯ್ಯ ರಾಮಯ್ಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-103.json"},{"id":"bm-104","kn":"ರಾಮ ಪರಾಕು ರಘುರಾಮ ಪರಾಕು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-104.json"},{"id":"bm-105","kn":"ಆದದ್ದೆಲ್ಲ ಒಳಿತೇ ಆಯಿತು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-105.json"},{"id":"bm-106","kn":"ವ್ಯಾಪಾರ ಎನಗಾಯಿತು ಶ್ರೀಪತಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-106.json"},{"id":"bm-107","kn":"ಹರಿ ನಾರಾಯಣ ಹರಿ ನಾರಾಯಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-107.json"},{"id":"bm-108","kn":"ರಾಮ ರಾಮ ರಾಮ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-108.json"},{"id":"bm-109","kn":"ನೀನ್ಯಾಕೋ ನಿನ್ನ ಹಂಗ್ಯಾಕೋ ನಿನ್ನ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-109.json"},{"id":"bm-110","kn":"ರಾಗಿ ತಂದೀರ್ಯಾ ಭಿಕ್ಷಕೆ ರಾಗಿ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-110.json"},{"id":"bm-111","kn":"ಗುರುವಿನ ಗುಲಾಮನಾಗುವ ತನಕ ದೊರೆಯದಣ್ಣ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-111.json"},{"id":"bm-112","kn":"ಯಮನೆಲ್ಲೋ ಕಾಣೇನೆಂದು ಹೇಳಬೇಡ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-112.json"},{"id":"bm-113","kn":"ಹನುಮನ ಮತವೇ ಹರಿಯ ಮತವೋಲ್","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-113.json"},{"id":"bm-114","kn":"ಹನುಮ ನಮ್ಮ ತಾಯಿ ತಂದೆ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-114.json"},{"id":"bm-115","kn":"ಮನುಜ ಶರೀರವಿದೇನು ಸುಖ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-115.json"},{"id":"bm-116","kn":"ನಾ ಮಾಡಿದಕರ್ಮ ಬಲವಂತವಾದರೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-116.json"},{"id":"bm-117","kn":"ನಂಬಿ ಕೆಟ್ಟವರಿಲ್ಲವೋ ರಂಗಯ್ಯನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-117.json"},{"id":"bm-118","kn":"ದಯಮಾಡೋ ದಯಮಾಡೋ ದಯಮಾಡೋ ರಂಗ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-118.json"},{"id":"bm-119","kn":"ನಿನ್ನನೋಡಿ ಧನ್ಯನಾದೆನೋ ಹೇ ಪಾಂಡುರಂಗ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-119.json"},{"id":"bm-120","kn":"ಅಂಬಿಗ ನಾ ನಿನ್ನ ನಂಬಿದೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-120.json"},{"id":"bm-121","kn":"ಎನಗು ಆಣೆ ರಂಗ ನಿನಗು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-121.json"},{"id":"bm-122","kn":"ಮಾನಸ ಸಂಚರ ರೇ ಬ್ರಹ್ಮಣಿ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-122.json"},{"id":"bm-123","kn":"ಚಿಂತಾ ನಾಸ್ತಿ ಕಿಲ ತೇಷಾಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-123.json"},{"id":"bm-124","kn":"ಸರ್ವಂ ಬ್ರಹ್ಮಮಯಂ ರೇರೇ, ಸರ್ವಂ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-124.json"},{"id":"bm-125","kn":"ಖೇಲತಿ ಬ್ರಹ್ಮಾಂಡೇ ಭಗವನ್","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-125.json"},{"id":"bm-126","kn":"ಚೇತಃ ಶ್ರೀರಾಮಂ ಚಿಂತಯೇ ಜೀಮುತ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-126.json"},{"id":"bm-127","kn":"ಖೇಲತಿ ಮಮ ಹೃದಯೇ ಶ್ರೀರಾಮಃ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-127.json"},{"id":"bm-128","kn":"ಪಿಬರೇ ರಾಮ ರಸಂ ರಸನೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-128.json"},{"id":"bm-129","kn":"ಸ್ಮರ ವಾರಂ ವಾರಂ ಚೇತಃ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-129.json"},{"id":"bm-130","kn":"ಗಾಯತಿ ವನಮಾಲೀ ಮಧುರಂ, ಗಾಯತಿ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-130.json"},{"id":"bm-131","kn":"ಕ್ರೀಡತಿ ವನಮಾಲೀ ಗೋಷ್ಠೀ ಕ್ರೀಡತಿವನಮಾಲೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-131.json"},{"id":"bm-132","kn":"ಬ್ರೂಹಿ ಮುಕುಂದೇತಿ ರಸನೇ, ಬ್ರುಹಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-132.json"},{"id":"bm-133","kn":"ತದ್ವಜ್ಜೀವತ್ವಂ ಬ್ರಹ್ಮಣಿ ತದ್ವಜ್ಜೀವತ್ವಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-133.json"},{"id":"bm-134","kn":"ಭಜ ರೇ ರಘುವೀರಂ ಭಜ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-134.json"},{"id":"bm-135","kn":"ಜಯ ತುಂಗತರಂಗೇ ಗಂಗೇ ಜಯ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-135.json"},{"id":"bm-136","kn":"ಎಪ್ಪೋ ವರುವಾರೋ ಎಂದನ್ ಕಲಿತೀರ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-136.json"},{"id":"bm-137","kn":"ಗುರುಲೇಕ ಎಟುವಂಟಿ ಗುಣಿಕಿ ತೆಲಿಯಗಪೋದು","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-137.json"},{"id":"bm-138","kn":"ಮೀ ವಲ್ಲಗುಣ ದೋಷ ಮೇಮಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-138.json"},{"id":"bm-139","kn":"ಭುವಿನಿ ದಾಸುಡನೇ ಪೇರಾಸಚೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-139.json"},{"id":"bm-140","kn":"ಸಂದೇಹಮುಯಾಲರಾ ಸಾಮಿ ನಾಪೈನೀಕು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-140.json"},{"id":"bm-141","kn":"ವಿನ ನಾಸಗೊನಿ ಯುನ್ನಾನುರಾ ವಿಶ್ವರೂಪುಡನೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-141.json"},{"id":"bm-142","kn":"ವೆಡಲೆನು ಕೋದಂಡಪಾಣಿ ಅನುಜ ಸೌಮಿತ್ರಿನಿ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-142.json"},{"id":"bm-143","kn":"ಅಲಕಲಲ್ಲಲ್ಲಾಡಗಗನಿ ಆರಣ್ಮುನಿ ಎಟು ಪೊಂಗೆನೋ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-143.json"},{"id":"bm-144","kn":"ನನ್ನು ಪಾಲಿಂಪ ನಡಚಿ ವಚ್ಚಿತಿವೋ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-144.json"},{"id":"bm-145","kn":"ಎನ್ನಗ ಮನಸುಕುರಾನಿ ಪನ್ನಗಶಾಯಿ ಸೊಗಸು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-145.json"},{"id":"bm-146","kn":"ರಾಗ ಸುದಾರಸ ಪಾನಮು ಜೇಸಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-146.json"},{"id":"bm-147","kn":"ತೆಲಿಸಿ ರಾಮ ಚಿಂತನತೋ ನಾಮಮು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-147.json"},{"id":"bm-148","kn":"ರಾಮಭಕ್ತಿ ಸಾಮ್ರಾಜ್ಯ ಮೇಮಾನವುಲ ಕಬ್ಬೆನೋ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-148.json"},{"id":"bm-149","kn":"ಹಮ್ಕೋ ಪಂಢರಪೂರ ಜಾನ ಘನ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-149.json"},{"id":"bm-150","kn":"ಹರಿಬೋಲೋ ಹರಿಬೋಲೋ ಹರಿಬೋಲೋ ಭಾಈ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-150.json"},{"id":"bm-151","kn":"ಠಾಡೇ ಇಟಪರ ನಿಕಟ ಕಟೀರ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-151.json"},{"id":"bm-152","kn":"ಗುರುಕೃಪಾ ಅಂಜನ ಪಾಯೋ ಮೇರೇ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-152.json"},{"id":"bm-153","kn":"ಭಜೋರೇ ಭೈಯಾ ರಾಮ ಗೋವಿಂದ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-153.json"},{"id":"bm-154","kn":"ಮೈ ಗುಲಾಮ ಮೈ ಗುಲಾಮ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-154.json"},{"id":"bm-155","kn":"ಇಸ ತನ ಧನಕೀ ಕೌನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-155.json"},{"id":"bm-156","kn":"ರಾಮನಾಮರಸ ಪೀಜೈ ಮನುವಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-156.json"},{"id":"bm-157","kn":"ತುಮ ಬಿನ ಮೋರಿ ಕೋನ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-157.json"},{"id":"bm-158","kn":"ನವೋಂಕಿ ಬಲಿಹಾರಿ ಗಜ ಗಣಿಕಾ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-158.json"},{"id":"bm-159","kn":"ಮೋಹನ ಗಿರಿಧಾರೀ ಮನಮೋಹನ ಗಿರಿಧಾರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-159.json"},{"id":"bm-160","kn":"ಬಸೋ ಮೇರೇ ನೈಯನನ ಮೇಂ ನಂದಲಾಲಾ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-160.json"},{"id":"bm-161","kn":"ಯಾ ಮೋಹನಕೇ ಮೈಂ ರೂಪಲುಭಾನಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-161.json"},{"id":"bm-162","kn":"ಚರಣ ರಜ ಮಹಿಮಾ ಮೈ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-162.json"},{"id":"bm-163","kn":"ಗಿರೀಧರ ಗೋಪಾಲ ಬಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-163.json"},{"id":"bm-164","kn":"ಮರಕತ ಮಣಿಮಯ ಚೇಲಾ ಗೋಪಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-164.json"},{"id":"bm-165","kn":"ವಂದತುವುಂ ಪೂನತುವುಂ ಇಮೈ ಪೂಜ್ಹುತು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-165.json"},{"id":"bm-166","kn":"ಆಯಾಹಿ ಮಾಧವ ಮಾಧವ ಹರೇಕೃಷ್ಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-166.json"},{"id":"bm-167","kn":"ಏಹಿ ತಾತ ಶ್ರೀವಾಸುದೇವ ಏಹಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-167.json"},{"id":"bm-168","kn":"ಬಾರೋ ಮುರಾರೇ ಬಾಲಕ ಶೌರೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-168.json"},{"id":"bm-169","kn":"ಶರಣಾಗತವತ್ಸಲ ಸರ್ವಸುಲಭ, ಶರಣಾಗತವತ್ಸಲ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-169.json"},{"id":"bm-170","kn":"ಜಯ ಜಯ ದೇವಾದಿದೇವ ವಿಭೋ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-170.json"},{"id":"bm-171","kn":"ಚೇಕೊನು ವಿಡಮು ಶ್ರೀರಾವi","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-171.json"},{"id":"bm-172","kn":"ಶೋಭಾನೇ ಶಭನಮೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-172.json"},{"id":"bm-173","kn":"ಜಯ ಜಯ ಆರತಿ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-173.json"},{"id":"bm-174","kn":"ಚಿತ್ತಜುನಿ ಕನ್ನಯ್ಯಕು ಜಯ ಮಂಗಳಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-174.json"},{"id":"bm-175","kn":"ಕಂಜದಳಾಕ್ಷಿಕಿ ಕರ್ಪೂರ ಗಂಧಿಕಿ ಮಂಜುಳವಾಣಿಕಿ ಮಂಗಳಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-175.json"},{"id":"bm-176","kn":"ಪತಿತ ಮೀ ಪಾಪಿ ಶರಣ ಅಲೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-176.json"},{"id":"bm-177","kn":"ಬಾಪ ಮಾಝಾ ದೀನ ನಾಥ, ವಾಟ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-177.json"},{"id":"bm-178","kn":"ಸುಂದರ ತೇ ಧ್ಯಾನ ಉಭಾ ವಿಟೇವರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-178.json"},{"id":"bm-179","kn":"ತು ಮಾಝೀ ಮಾವುಲಿ ಮೀ ತುಝ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-179.json"},{"id":"bm-180","kn":"ವದನ ಸುಹಾಸ್ಯ ರಸಾಳ ಹಾ ರಾಘವ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-180.json"},{"id":"bm-181","kn":"ದಾಸಾಂಚೀ ಸಂಪತ್ತಿ ರಾಮಸೀತಾಪತೀ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-181.json"},{"id":"bm-182","kn":"ಹೇ ದಯಾಳುವಾ (ರಾಮ) ಹೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-182.json"},{"id":"bm-183","kn":"ಬೋಳಾವ ವಿಠ್ಠಲ ಪಹಾವ ವಿಠ್ಠಲ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-183.json"},{"id":"bm-184","kn":"ಉಪಚಾರಮುಲನು ಚೇಕೊನವಯ್ಯ, ಉರಗರಾಜ ಶಯನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-184.json"},{"id":"bm-185","kn":"ಪಂಚ ಮಾತಂಗಮುಖ ಗಣಪತಿನಾ ಪರಿ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-185.json"},{"id":"bm-186","kn":"ಶರಣು ಸಿದ್ಧಿವಿನಾಯಕ ಶರಣು ವಿದ್ಯಾಪ್ರದಾಯಕ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-186.json"},{"id":"bm-187","kn":"ಗಜವದನ ಬೇಡುವೇ ಗೌರಿತನಯ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-187.json"},{"id":"bm-188","kn":"ಲಂಬೋದರ ರಕ್ತಾಂಬರಧರ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-188.json"},{"id":"bm-189","kn":"ಜಯ ಜಯ ಸ್ವಾಮಿನ್ ಜಯ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-189.json"},{"id":"bm-190","kn":"ಶ್ರೀ ಗಣಪತಿನಿ ಸೇವಿಂಚ ರಾರೇ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-190.json"},{"id":"bm-191","kn":"ತತ್ವ ಮರಿಯ ತರಮಾ ಮೂಲಾ-ಧರ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-191.json"},{"id":"bm-192","kn":"ಸ್ವಾಮಿನ್ ಗಜಮುಖ ವಿಭೋ ಮಾಮವ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-192.json"},{"id":"bm-193","kn":"ತಾಂಡವ ನೃತ್ಯ ಕರೀ ಗಜಾನನ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-193.json"},{"id":"bm-194","kn":"ಗಜಾನನ ಯನುಚು ಸದಾ ಭಜನ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-194.json"},{"id":"bm-195","kn":"ಭಜ ಗಜವದನಂ ಭಕ್ತಜನಾವನಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-195.json"},{"id":"bm-196","kn":"ವಾರಣಾನನ ವರದ ಜಯ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-196.json"},{"id":"bm-197","kn":"ಶ್ರೀ ಸರಸ್ವತಿ ನಮೋಸ್ತುತೇ ವರದೇ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-197.json"},{"id":"bm-198","kn":"ಪಾಲಿಸಮ್ಮ ಮುದ್ದು ಶಾರದೇ ಎನ್ನ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-198.json"},{"id":"bm-199","kn":"ಕೊಡು ಬೇಗ ದಿವ್ಯ ಮತಿ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-199.json"},{"id":"bm-200","kn":"ನಲಿದಾಡೇಯೆನ್ನ ನಾಲಿಗೆ ಮೇಲೇ-ದೇವಿ ಕುಣಿದಾಡೇಯೆನ್ನ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-200.json"},{"id":"bm-201","kn":"ಸರಸಿಜಭವ ರಮಣಿ ಸರಸ್ವತೀ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-201.json"},{"id":"bm-202","kn":"ಮಾಮವತು ಶ್ರೀ ಸರಸ್ವತಿ ಕಾಮಕೋಟಿ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-202.json"},{"id":"bm-203","kn":"ಸರಸ್ವತಿ ದಯೈನಿಧಿ ನೀಗತಿ ತಣ್ಣರುಳ್","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-203.json"},{"id":"bm-204","kn":"ದೇ ಮಜ ದಿವಯಮತಿ ಸರಸ್ವತೀ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-204.json"},{"id":"bm-205","kn":"ಸರಸ್ವತಿ ನಮೋಸ್ತುತೇ ಶಾರದೇ ವಿದ್ಯಾಪ್ರಾದೇ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-205.json"},{"id":"bm-206","kn":"ವಾಗೀಶ್ವರಿ ವಾಣಿ ಸರಸ್ವತಿ ವರದಾಯಕಿ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-206.json"},{"id":"bm-207","kn":"ಶರಣಂ ವಿಜಯೇ ಸರಸ್ವತಿ ಮಾಯೇ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-207.json"},{"id":"bm-208","kn":"ಬಾಲಸುಬ್ರಹ್ಮಣ್ಯಂ ಭಜೇಹಂ, ಭಕ್ತ ಕಲ್ಪ","deity":"subrahmanya","type":"b","file":"subrahmanya/bhakthigeethegalu/bm-208.json"},{"id":"bm-209","kn":"ಶರವಣಭವ ಮನಿಶಂ ಭಜ ಮನುಜ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-209.json"},{"id":"bm-210","kn":"ವ್ರಜ ಶಕ್ತಿಧರ ಕುಮಾರ ವರದ","deity":"subrahmanya","type":"b","file":"subrahmanya/bhakthigeethegalu/bm-210.json"},{"id":"bm-211","kn":"ಶರವಣಭವ ಬ್ರೊವ ರಾ, ಷಣ್ಮುಖ","deity":"subrahmanya","type":"b","file":"subrahmanya/bhakthigeethegalu/bm-211.json"},{"id":"bm-212","kn":"ವರಮುಲ್ಲಿಚ್ಚಿ ಬ್ರೋವುವಯ್ಯ ವಾರಿಜಾಸ್ತ್ರ ಕ್ರೂರಶಿಕ್ಷ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-212.json"},{"id":"bm-213","kn":"ಶರವಣಭವ ಸ್ಕಂದ ಶಂಕರನಂದನ, ಶಕ್ತಿಹಸ್ತ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-213.json"},{"id":"bm-214","kn":"ಓಂಕಾರ ರೂಪ ಲಂಕಾರಪ್ರತಾಪ ಮಾಮವ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-214.json"},{"id":"bm-215","kn":"ಶರವಣಭವ ಎನ್ನುಂ ತಿರುಮಂತಿರಂ ತನೈ","deity":"subrahmanya","type":"b","file":"subrahmanya/bhakthigeethegalu/bm-215.json"},{"id":"bm-216","kn":"ನೀಲಕಂಠಂ ಭಜೇಹಂ ನೀರಜಾಸನಾದಿ ವಿನುತಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-216.json"},{"id":"bm-217","kn":"ಶಂಭೋ ಮಹಾದೇವ ಶಂಕರ ಗಿರಿಜಾರಮಣ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-217.json"},{"id":"bm-218","kn":"ನಮಾಮಿ ಶಿವಂ ಸದಾ ದೇವಂ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-218.json"},{"id":"bm-219","kn":"ನತಿರಮೇ ಯಾಯಾಸ್ತು ವಿಭವೇ ಪತಿತಾವನಾಯ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-219.json"},{"id":"bm-220","kn":"ಭಜನಶೇಯಾವಾರಿಕಿ ಭಯಮುಲೇಟಿಕೇ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-220.json"},{"id":"bm-221","kn":"ಕಂಡೇ ಕರುಣಾನಿಧಿಯ ಗಂಗೆಯ ಮಂಡೆಯೊಳಿಟ್ಟ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-221.json"},{"id":"bm-222","kn":"ಚಂದ್ರಚೂಡ ಶಿವ ಶಂಕರ ಪಾರ್ವತಿರಮಣಾ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-222.json"},{"id":"bm-223","kn":"ಧವಳ ಗಂಗೆಯ ಗಂಗಾಧರ ಮಹಾಲಿಂಗ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-223.json"},{"id":"bm-224","kn":"ನೀರಜಾಕ್ಷಿ ಕಾಮಾಕ್ಷಿ ನೀರದ ಚಿಕುರೇ","deity":"saraswati","type":"b","file":"saraswati/bhakthigeethegalu/bm-224.json"},{"id":"bm-225","kn":"ಮಾಮವ ಶುಕವಾಣೀ ಕಾಮಾಕ್ಷಿ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-225.json"},{"id":"bm-226","kn":"ಪರಮೇಶ್ವರ ಹಿತಕಾರಿಣಿ ಗಿರಿರಾಟ್ವರ ತನಯೇ ಕರಿರಾಜವದನ","deity":"subrahmanya","type":"b","file":"subrahmanya/bhakthigeethegalu/bm-226.json"},{"id":"bm-227","kn":"ಮಂಗಳಮಸ್ತು ಗೌರಿ ಪರಮೇಶ್ವರಿ ಮಂಗಳಮಸ್ತು","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-227.json"},{"id":"bm-228","kn":"ದುರುಸುಗಾ ಕೃಪಜೂಚಿ ಸಂತತ-ಮರೋಗ ದೃಢ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-228.json"},{"id":"bm-229","kn":"ನನ್ನುಕರುಣಿಂಚಿ ಬ್ರೊವುವಮ್ಮ ಶಂಕರಿ ತ್ರಿಪುರಸುಂದರಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-229.json"},{"id":"bm-230","kn":"ಕಮಲಾಂಬಾ ನಾ ಚಿಂತ ತೀರ್ಚವಮ್ಮ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-230.json"},{"id":"bm-231","kn":"ಪಾಲಯಮಾಂ ಲಲಿತೇ ಭವದಯಿತೇ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-231.json"},{"id":"bm-232","kn":"ಸಾರಸಮುಖ ಸಕಲ ಭಾಗ್ಯದೇ- ಶ್ರೀ","deity":"devi","type":"b","file":"devi/bhakthigeethegalu/bm-232.json"},{"id":"bm-233","kn":"ಶ್ರೀಲಲಿತೇ ಅಂಬ ಶ್ರೀಲಲಿತೇ ಶಿವ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-233.json"},{"id":"bm-234","kn":"ಶ್ರೀನೃಸಿಂಹ ಪಾಹಿಮಾಂ – ಚಿನ್ಮಯಾನಂದ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-234.json"},{"id":"bm-235","kn":"ಎಂತ ಬೋಧನ ಜೇಸಿನಕಾನಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-235.json"},{"id":"bm-236","kn":"ಬ್ರೊಚುಟಕು ಎವರುನ್ನಾರು","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-236.json"},{"id":"bm-237","kn":"ನರಸಿಂಹ ನಮ್ಮಿತಿ (ಲಕ್ಷ್ಮೀ) ಮುಮ್ಮಾಟಿಕಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-237.json"},{"id":"bm-238","kn":"ನರಸಿಂಹ ದೇವರ ನನ್ನು ಬ್ರೊವುಶ್ರೀಧರ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-238.json"},{"id":"bm-239","kn":"ನರಸಿಂಹ ನನುಬ್ರೋವವೇ ಶ್ರೀಲಕ್ಷ್ಮೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-239.json"},{"id":"bm-240","kn":"ಸಿಂಹರೂಪನಾದ ಶ್ರೀಹರಿ ನಾಮಗಿರೀಶನೆ ಸಿಂರೂಪನಾದ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-240.json"},{"id":"bm-241","kn":"ಕರುಣಯಾವಲೋಕಯ ಮಾಂ ಶ್ರೀ ನರಸಿಂಹ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-241.json"},{"id":"bm-242","kn":"ನರಸಿಂಹ (ಆ) ಗಛ್ಛ, ಪರಬ್ರಹ್ಮ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-242.json"},{"id":"bm-243","kn":"ನರಸಿಂಹ ಮಾಮವ ಭಗವನ್ ನಿತ್ಯಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-243.json"},{"id":"bm-244","kn":"ನಾಥ ಕೈಸೀ ನರಸಿಂಗ ರೂಪ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-244.json"},{"id":"bm-245","kn":"ಪ್ರಹ್ಲಾದ ಕಾರಣೀಂ ನರಸಿಂಹ ಝಾಲಾಸೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-245.json"},{"id":"bm-246","kn":"ಲೋಕೋಪಕರ ಕಾರಣಾವತಾರ ರಾಘವ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-246.json"},{"id":"bm-247","kn":"ಭಜರೇ ರಘುವೀರಂ ಮಾನಸ, ಭಜರೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-247.json"},{"id":"bm-248","kn":"ಪ್ರತಿ ವಾರಂ ವಾರಂ ಮಾನಸ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-248.json"},{"id":"bm-249","kn":"ರಾಮಚಂದ್ರಂ ಭಾವಯಾಮಿ ರಘುಕುಲ ತಿಲಕಮುಪೇಂದ್ರಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-249.json"},{"id":"bm-250","kn":"ಶ್ರೀ ರಾಮಚಂದ್ರ ಪರಿಲಸ ಮಮಹೃದಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-250.json"},{"id":"bm-251","kn":"ಕಮಲಾಪ್ತಕುಲ ಕಲಶಾಬ್ದಿ ಚಂದ್ರ ಕಾವವಯ್ಯನನು","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-251.json"},{"id":"bm-252","kn":"ರಾಮ ನಾಮ ಭಜಿಸಿದವರಿಗೆ ಉಂಟೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-252.json"},{"id":"bm-253","kn":"ರಾಮಮಂತ್ರವ ಜಪಿಸೋ ಹೇ ಮನುಜಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-253.json"},{"id":"bm-254","kn":"ಶ್ರೀರಾಮಚಂದ್ರ ಕೃಪಾಳು ಭಜಮನ ಹರಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-254.json"},{"id":"bm-255","kn":"ಸೀತಾಪತಿ ರಾಮಚಂದ್ರ ರಘುಪತಿ ರಘುರಾಯಿ, ಭಜಲೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-255.json"},{"id":"bm-256","kn":"ತೂಮಾಝಾ ಯಜಮಾನ ರಾಮ ತೂಮಾಝಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-256.json"},{"id":"bm-257","kn":"ರಾಮ ಗಾವ ರಾಮಧ್ಯಾವಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-257.json"},{"id":"bm-258","kn":"ನಾಮಾರಾಮಾಯಣಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-258.json"},{"id":"bm-259","kn":"ಇಂದು ಎನಗೇ ಗೋವಿಂದ ನಿನ್ನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-259.json"},{"id":"bm-260","kn":"ಉಡಪಿಯ ಕೃಷ್ಣನ ಸಡಗರ ನೋಡ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-260.json"},{"id":"bm-261","kn":"ವೇಣುಗಾನಲೋಲುನಿ ಕನ ವೇಯಿಕನ್ನುಲು ಕಾವಲನೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-261.json"},{"id":"bm-262","kn":"ಮೋಮು ಜೂಪರಾ ಕೃಷ್ಣಾ ವೆನ್ನೆದೊಂಗ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-262.json"},{"id":"bm-263","kn":"ಕೃಷ್ಣ ನಾಮ ರಸನಾರಟತ ಸೋಈ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-263.json"},{"id":"bm-264","kn":"ಗೋಪಾಲ ಗೋಕುಲ ವಲ್ಲವೀ ಪ್ರಿಯ ಗೋಪ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-264.json"},{"id":"bm-265","kn":"ಆಯಾಹಿ ಮಮ ಮಂದಿರಂ ಮುರಾತೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-265.json"},{"id":"bm-266","kn":"ಶ್ರೀಕೃಷ್ಣಂ ಭಜಮಾನಸ ಸತತಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-266.json"},{"id":"bm-267","kn":"ಭಜರೇ ಗೋಪಾಲಂ ಮಾನಸ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-267.json"},{"id":"bm-268","kn":"ತಿರುಪತಿ ವೇಂಕಟರಮಣಾ ನಿನಗೇತಕೇ ಬಾರದು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-268.json"},{"id":"bm-269","kn":"ಶ್ರೀನಿವಾಸ ನೀನೇ ಪಾಲಿಸೋ ಶ್ರಿತಜನಪಾಲ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-269.json"},{"id":"bm-270","kn":"ಹರೇ ವೇಂಕಟ ಶೈಲ ವಲ್ಲಭ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-270.json"},{"id":"bm-271","kn":"ಬಾರಯ್ಯ ಶ್ರೀನಿವಾಸ ಭಕ್ತರ ಮನೆಗೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-271.json"},{"id":"bm-272","kn":"ಸಮಯಮಿದೇ ನನು ಬ್ರೊವ ಚಾಲ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-272.json"},{"id":"bm-273","kn":"ಶ್ರೀ ವೇಂಕಟಗಿರೀಶಮಾಲೋಕಯೇ, ವಿನಾಯಕ ತುರಗಾರೂಢಂ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-273.json"},{"id":"bm-274","kn":"ಶ್ರೀ ವೇಂಕಟೇಶಂ ವರಂ, ಚಿಂತಯಾಮ್ಯಹಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-274.json"},{"id":"bm-275","kn":"ಎಲ್ಲಾನು ಬಲ್ಲೆನೇಂಬುವಿರಲ್ಲ - ಅವಗುಣ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-275.json"},{"id":"bm-276","kn":"ನಾರಾಯಣ ನಳಿನಾಯತಲೋಚನ, ನಮೋನಮಃ ಪಾಹಿಪಾಹಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-276.json"},{"id":"bm-277","kn":"ಜಯ ಜಯ ಜಯತು ಹರೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-277.json"},{"id":"bm-278","kn":"ರಾಮ ಗೋವಿಂದಹರಿ ಕೃಷ್ಣ ಗೋವಿಂದ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-278.json"},{"id":"bm-279","kn":"ಬಾರಯ್ಯ ವೇಂಕಟರಮಣ, ಭಕ್ತರ ನಿಧಿಯೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-279.json"},{"id":"bm-280","kn":"ಜೂತಾಮು ರಾರೇ ಸುದತುಲಾರ, ರಂಗಪತಿನಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-280.json"},{"id":"bm-281","kn":"ಕಂಗಳಿದ್ಯಾತಕೋ ಕಾವೇರಿ (ಕಸ್ತುರಿ) ರಂಗನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-281.json"},{"id":"bm-282","kn":"ಪಾಂಡುರಗುಂನಿ ಪಾಡವೇ ಅಂಗನಾಮಣಿ ಪಾಂಡುರಗುಂನಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-282.json"},{"id":"bm-283","kn":"ಪಾಂಡುರಂಗ ಮನಮೋಹನನೇತ್ರ ಭರುನಿ ಪಾಹಿನಕಾಯ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-283.json"},{"id":"bm-284","kn":"ಎಕಮೂರ್ತಿ ವಿಠೋಭಾಯಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-284.json"},{"id":"bm-285","kn":"ಸಕಳ ದೇವಾಂಚ ನಿಯಂತ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-285.json"},{"id":"bm-286","kn":"ಪಾಯ ಜೋಡೂನಿ ವಿಟೇವರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-286.json"},{"id":"bm-287","kn":"ಮುಕುಟ ಕುಂಡಲೇಂ ವನಮಾಳಾ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-287.json"},{"id":"bm-288","kn":"ಭಾಗ್ಯಾದ ಲಕ್ಷ್ಮೀ ಬಾರಮ್ಮ ನಮ್ಮಮ್ಮ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-288.json"},{"id":"bm-289","kn":"ಏನುಧನ್ಯಳೋ ಲಕುಮಿ ಯೆಂಥ ಮಾನ್ಯಳೋ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-289.json"},{"id":"bm-290","kn":"ಪಾಲಿಸೆ ಎನ್ನ ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-290.json"},{"id":"bm-291","kn":"ಕಾಪಡಲೇ ಸಕಲಾಪಾದ ತರಳೇ, ಕೋಲ್ಲಾಪುರ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-291.json"},{"id":"bm-292","kn":"ಶ್ರೀ ವರಲಕ್ಷ್ಮೀ ನಮಸ್ತುಭ್ಯಂ ವಸುಪ್ರದೇ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-292.json"},{"id":"bm-293","kn":"ಹಿರಣ್ಮಯೀಂ ಲಕ್ಷ್ಮೀಂ ಸದಾ ಭಜಾಮಿ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-293.json"},{"id":"bm-294","kn":"ನನು ಬ್ರೋವಮನಿ ಚೆಪ್ಪವೇ ಸೀತಮ್ಮ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-294.json"},{"id":"bm-295","kn":"ಜನನಿ ರುಕ್ಮಿಣಿ ಬ್ರೋವವೇ ಅಖಿಲಲೋಕ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-295.json"},{"id":"bm-296","kn":"ಶ್ರೀ ರುಕ್ಮಿಣಿ ಶ್ರೇಯಂದೇಹಿ ಮೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-296.json"},{"id":"bm-297","kn":"ಮಾಧವ ಹೃದಿ ಖೇಲಿನಿ –ಮಧುರಿಪು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-297.json"},{"id":"bm-298","kn":"ವೃಷಭಾನು ಕುಂವರಿ ಜಬ ದೇಖೋಂ ತಬ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-298.json"},{"id":"bm-299","kn":"ಅಂಜಿಕೇ ಯಾತಕಯ್ಯಾ ಸಜ್ಜನರಿಗೆ- ಅಂಜಿಕೇ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-299.json"},{"id":"bm-300","kn":"ಸಾರಿ ಬಂದನೇ ಪ್ರಾಣೇಶ ಬಂದನೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-300.json"},{"id":"bm-301","kn":"ಗೆದ್ದಯೋ ಹನುಮಂತ ಅಸುರರ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-301.json"},{"id":"bm-302","kn":"ಎಂತ ಬಲವಂತನೋ ಕುಂತಿಯ ಸುಜಾತನೋ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-302.json"},{"id":"bm-303","kn":"ವರುಮಯಗಟ್ರಿ ಸುಖವಾಜ್ಹವನಕ್ಕಳಿತ್ತಿಡ, ವರುವಾಯ್ ಮಾರುತಿಯೇ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-303.json"},{"id":"bm-304","kn":"ಪಾಹಿ ರಾಮದೂತ ಜಗತ್ ಪ್ರಾಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-304.json"},{"id":"bm-305","kn":"ಭಜರೇ ಹನುಮಂತಂ ಮಾನಸ ಭಜರೇ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-305.json"},{"id":"bm-306","kn":"ವಂದೇ ಸಂತಂ ಶ್ರೀ ಹನುಮಂತಂ-ರಾಮದಾಸಮಮಲಂ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-306.json"},{"id":"bm-307","kn":"ಮುಖ್ಯಪ್ರಾಣ ಎನ್ನ ಮೂಲಗುರುವೇ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-307.json"},{"id":"bm-308","kn":"ವೀರ ಹನುಮತೇ ನಮೋ ನಮ-ಮಾರುತ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-308.json"},{"id":"bm-309","kn":"ಆಂಜನೇಯ ಪರಮಾನಂದ ಮೂರ್ತೇ ಅಗಣಿತಗುಣಕೀರ್ತೇ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-309.json"},{"id":"bm-310","kn":"ಕೂಸಿನ ಕಂಡಿರಾ ಮುಖ್ಯಪ್ರಾಣನ ಕಂಡಿರಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-310.json"},{"id":"bm-311","kn":"ಧನ್ಯ ಅಂಜನೀಚಸುತ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-311.json"},{"id":"bm-312","kn":"ಭಜ ವಿನತಾ ತನಯಂ ಸದಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-312.json"},{"id":"bm-313","kn":"ಪಕ್ಷಿರಾಜಮುಪಾಸ್ಮಹೇ-ಭಕ್ತಜನ ಸುರ ಪಾರಿಜಾತಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-313.json"},{"id":"bm-314","kn":"ಶ್ರೀನಾರಾಯಣ ವಾಹನ-ಶ್ರಿತ ಮುನಿಜನ ಮಂಡಲ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-314.json"},{"id":"bm-315","kn":"ಏಹಿ ವೈನತೇಯ ಮಮ, ದೇಹಿ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-315.json"},{"id":"bm-316","kn":"ವಿನತಾಸುತ ರಾರಾ ನಾ, ವಿನುತಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-316.json"},{"id":"bm-317","kn":"ಕುರ್ವನ್ ಆಖೇಟ ಲೀಲಾಂ ಪರಿಲಸತು ಮನಃ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-317.json"},{"id":"bm-318","kn":"ತುಂಗ ತುರಗಾರೂಢ ಪಾಲಕ ಪಾಹಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-318.json"},{"id":"bm-319","kn":"ಹರಿಹರಪುತ್ರಂ ಶಾಸ್ತಾರಂ ಸದಾ ಭಜೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-319.json"},{"id":"bm-320","kn":"ಜಯ ಸುವರ್ಣ ಗೌರಾಂಗ ಸುಂದರ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-320.json"},{"id":"bm-321","kn":"ನೃತ್ಯತಿ ಮಮ ಹೃದಯೇ ಶ್ರೀಗೌರಹ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-321.json"},{"id":"bm-322","kn":"ಚಂದ್ರಬಿಂಬ ಹಸಿತವದನ ಸುಂದರಗೌರ, ಮಂದಹಾಸ ರುಚಿರ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-322.json"},{"id":"bm-323","kn":"ದೇಖ ದೇಖ ಗೋರಾ ಗುಣ ಮಣಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-323.json"},{"id":"bm-324","kn":"ಶ್ರೀ ನಂದಿಕೇಶ್ವರಂ ಚಿಂತಯ ಸದಾ ಹೃದಯ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-324.json"},{"id":"bm-325","kn":"ಚಂಡೀಶ್ವರಂ ಭಾವಯೇ ಸದಾ ಹೃದಯೇ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-325.json"},{"id":"bm-326","kn":"ಬೇಗ ಬಾರೋ ಬೇಗ ಬಾರೋ ನೀಲಮೇಘವರ್ಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-326.json"},{"id":"bm-327","kn":"ದೇವ ಬಂದ ನಮ್ಮ ರಂಗ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-327.json"},{"id":"bm-328","kn":"ಆರತಿ ಶ್ರೀರಾಮಾಯಣ ಜೀಕೀ, ಕೀರತಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-328.json"},{"id":"bm-329","kn":"ಅಂಬೇ ಗೌರೀ ಮೈಯ್ಯಾ ಜಯ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-329.json"},{"id":"bm-330","kn":"ಬ್ರಹ್ಮಾ ಶಂಭು ಕುಬೇರ ಪ್ರಭಂಜನ, ಇಂದ್ರ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-330.json"},{"id":"bm-331","kn":"ಧನ್ಯ ಧನ್ಯ ಹೋ ಪ್ರದಿಕ್ಷಿಣಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-331.json"},{"id":"bm-332","kn":"ಕೃಷ್ಣ ರಾಮ ಗೋವಿಂದ ಹರೇ ರಾಮ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-332.json"},{"id":"bm-333","kn":"ಕಮಲಾವಲ್ಲಭ ಗೋವಿಂದ ಮಾಂ ಪಾಹಿ ಕಲ್ಯಾಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-333.json"},{"id":"bm-334","kn":"ದೇವ ದೇವಂ ಭಜೇ, ದೇವರಾಜಂ ಭಜೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-334.json"},{"id":"bm-335","kn":"ಕೃಷ್ಣ ಕೃಷ್ಣ ಗೋವಿಂದ ಕೃಷ್ಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-335.json"},{"id":"bm-336","kn":"ಗೋಪಿಕಾರಮಣ ಗೋಕುಲೋತ್ಸವ, ಗೋವಿಂದ ಜಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-336.json"},{"id":"bm-337","kn":"ಆಲೋಲತುಳಸೀ ವನಮಾಲಭೂಷಣ ಶ್ರೀರಾಮ ರಾಮ ಹರೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-337.json"},{"id":"bm-338","kn":"ನಾರಾಯಣ ಹರೇ ಗೋವಿಂದ ಮಾಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-338.json"},{"id":"bm-339","kn":"ನಂದಾತ್ಮಜಾನಂದ ಸಂದೋಹ ಯದುಬೃಂದ, ಮಂದಾರ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-339.json"},{"id":"bm-340","kn":"ಮುರಹರ ನಗಧರ ಗೋವಿಂದ ಮುಕುಂದ ಮಾಧವ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-340.json"},{"id":"bm-341","kn":"ಅಮಲಾಶಯನುತ ಕಮಲಾವಲ್ಲಭ ಯಮಳಾರ್ಜುನ ಭಂಜನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-341.json"},{"id":"bm-342","kn":"ಗೋಪಾಲ ರಾಮ ನಿತ್ಯಾನಂದ ಗೋವಿಂದ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-342.json"},{"id":"bm-343","kn":"ಗೋವಿಂದ ರಾಮಹರೇ ಜಯ ಗೋಪಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-343.json"},{"id":"bm-344","kn":"ಮಾಮವ ಗೋಪಾಲ ಶ್ರೀ ಹರೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-344.json"},{"id":"bm-345","kn":"ದೀನದಯಾಳೋ ದೀನದಯಾಳೋ, ದೀನದಯಾಪರ ದೇವ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-345.json"},{"id":"bm-346","kn":"ಮಾಧವ ಗೋವಿಂದ ಮಧುಸುದನಾನಂದ ಮಯಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-346.json"},{"id":"bm-347","kn":"ಪಾಹಿ ಮದನಗೋಪಾಲ ಮುಕುಂದ ಪಾಲಿತ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-347.json"},{"id":"bm-348","kn":"ಗೋವಿಂದ ಕೃಷ್ಣ ಪಾಹಿ ಯದುವೀರ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-348.json"},{"id":"bm-349","kn":"ಕೃಪಯಾ ಮಾಮುದ್ಧರ ಶ್ರೀ ಕೃಷ್ಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-349.json"},{"id":"bm-350","kn":"ಧನ್ಯಹೋಂ ಕೃಷ್ಣ ಕೃಷ್ಣ ಧನ್ಯೋಹಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-350.json"},{"id":"bm-351","kn":"ದೇವ ದೇವ ದೇವಕೀ ತನಯ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-351.json"},{"id":"bm-352","kn":"ಪಂಕಜಾಸನ ವಂದ್ಯ ಪದಯುಗ ಪರಮಪುರುಷ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-352.json"},{"id":"bm-353","kn":"ಏಹಿ ಮುದಂ ದೇಹಿ ಶ್ರೀ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-353.json"},{"id":"bm-354","kn":"ಏಹಿ ಮುದಂ ದೇಹಿ-ಜಗನ್ಮೋಹನಕೃಷ್ಣ ಮಾಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-354.json"},{"id":"bm-355","kn":"ಕೃಷ್ಣಂ ಕಲಯ ಸಖಿ ಸುಂದರಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-355.json"},{"id":"bm-356","kn":"ಕಲಯ ಯಶೋದೇ ತವಬಾಲಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-356.json"},{"id":"bm-357","kn":"ಆಲೋಕಯೇ ಶ್ರೀ ಬಾಲಕೃಷ್ಣಂ ಸಖಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-357.json"},{"id":"bm-358","kn":"ಗೋವರ್ಧನಗಿರಿಧರ ಗೋವಿಂದ, ಗೋಕುಲಪಾಲಕ ಪರಮಾನಂದ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-358.json"},{"id":"bm-359","kn":"ಪರಮಪುರಷಮನುಯಾಮ ವಯಂ ಸಖಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-359.json"},{"id":"bm-360","kn":"ಮಾಧವ ಮಾ ಮವ ದೇವ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-360.json"},{"id":"bm-361","kn":"ನಂದನಂದನಂ ನಿಜಭಕ್ತ ಚಂದನ ಮಾಕಲಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-361.json"},{"id":"bm-362","kn":"ವೀಕ್ಷೇಹಂ ಕದಾ ಗೋಪಾಲಮೂರ್ತಿಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-362.json"},{"id":"bm-363","kn":"ಗೋಪಾಲಮೇವದೈವತಂ ಭಜೇ ಸದಾ ಗೋಪಾಲಮೇವದೈವತಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-363.json"},{"id":"bm-364","kn":"ಆಲೋಕಯೇ ರುಕ್ಮಿಣೀ ಕಲ್ಯಾಣಗೋಪಾಲಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-364.json"},{"id":"bm-365","kn":"ಜಯ ಜಯ ರಮಾನಾಥ ಜಯ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-365.json"},{"id":"bm-366","kn":"ಚರಣಮುಲೇ ನಮ್ಮಿತಿ ನೀ ದಿವ್ಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-366.json"},{"id":"bm-367","kn":"ಶ್ರೀರಾಮ ನಾಮಮು ಮರವಮು ಮರವಮು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-367.json"},{"id":"bm-368","kn":"ಏತಿರುಗ ನನುದಯ ಜೂಚೇದವೋ ಇನವಂಶೋತ್ತಮ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-368.json"},{"id":"bm-369","kn":"ಜಾನಕೀ ರಮಣ ಕಲ್ಯಾಣ ಗುಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-369.json"},{"id":"bm-370","kn":"ರಾಮ ದಯಜೂಡವೇ ಭದ್ರಾಚಲಧಾಮ ನನು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-370.json"},{"id":"bm-371","kn":"ದಶರಥ ರಾಮ ಗೋವಿಂದ ನನ್ನು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-371.json"},{"id":"bm-372","kn":"ರಾಮಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ ಹರೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-372.json"},{"id":"bm-373","kn":"ಗರುಡಗಮನ ರಾರಾ ನನ್ನು ನೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-373.json"},{"id":"bm-374","kn":"ರಾಮ ರಾರಾ ಸೀತಾರಾಮ ರಾರಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-374.json"},{"id":"bm-375","kn":"ಏಡನುನ್ನಾಡೋ ಭದ್ರಾದ್ರಿವಾಸುಡೇಡನುನ್ನಾಡೋ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-375.json"},{"id":"bm-376","kn":"ಎಟುಬೋತಿವೋ ರಾಮ ಎಟುಬೋತಿವೋ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-376.json"},{"id":"bm-377","kn":"ಈ ವೇಳ ನನ್ನು ಬ್ರೋವರ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-377.json"},{"id":"bm-378","kn":"ಭಜರೇ ಶ್ರೀರಾಮಂ ಹೇ ಮಾನಸ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-378.json"},{"id":"bm-379","kn":"ರಾಮ ನಾಮ ಪಾಯಸಕ್ಕೆ ಕೃಷ್ಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-379.json"},{"id":"bm-380","kn":"ಓಡಿ ಬಾರಯ್ಯ ಶ್ರೀ ವೈಕುಂಠಪತಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-380.json"},{"id":"bm-381","kn":"ಹೋ (ಪೋ)ಗಾದಿರಲೋ ರಂಗ ಬಾಗಿಲಿಂದಾಚೆಗೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-381.json"},{"id":"bm-382","kn":"ನೀನೇ ಅನಾಥ ಬಂಧು ಕರುಣಾಸಿಂಧೋ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-382.json"},{"id":"bm-383","kn":"ವಿಠಲ ಸಲಹೋ ಸ್ವಾಮಿ ನಮ್ಮನು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-383.json"},{"id":"bm-384","kn":"ದೇವಕಿನಂದನ ನಂದ ಮುಕುಂದ, ನಂದಿತ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-384.json"},{"id":"bm-385","kn":"ಕಂಡು ಕಂಡು ನೀ ಯೆನ್ನ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-385.json"},{"id":"bm-386","kn":"ಕಲಿಯುಗದಲಿ ಹರಿನಾಮವ ನೆನೆದರೆ ಕುಲಕೋಟಿಗಳುದ್ಧರಿಸುವವು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-386.json"},{"id":"bm-387","kn":"ಮರೆಯಬೇಡಾ ಮನವೇ ನೀನು, ಹರಿಯ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-387.json"},{"id":"bm-388","kn":"ಇನ್ನು ದಯಬಾರದೇ ದಾಸನ ಮೇಲೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-388.json"},{"id":"bm-389","kn":"ನೀನೇ ದಯಾಳು ನಿರ್ಮಲ ಚಿತ್ತ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-389.json"},{"id":"bm-390","kn":"ತಾರಕ್ಕ ಬಿಂದಿಗೆ ನಾ ನೀರಿಗೆ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-390.json"},{"id":"bm-391","kn":"ಸಕಲ ಗ್ರಹ ಬಲ ನೀನೆ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-391.json"},{"id":"bm-392","kn":"ರಾಮ ನಾಮವ ನುಡಿ ನುಡೀ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-392.json"},{"id":"bm-393","kn":"ಬಾರೋ ನಮ್ಮ ಮನೆಗೆ ಗೋಪಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-393.json"},{"id":"bm-394","kn":"ಪೋಪೋ ಹೋಗೋಣ ಬಾರೋ ರಂಗ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-394.json"},{"id":"bm-395","kn":"ಯಾಕೇ ಬಂದಯೋ ಜೀವ, ಯಾಕೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-395.json"},{"id":"bm-396","kn":"ಕೃಷ್ಣ ನೀ ಬೇಗನೆ ಬಾರೋ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-396.json"},{"id":"bm-397","kn":"ಮುಟ್ಟಬೇಡಿ ಮುಟ್ಟಬೇಡಿ ಮುರಹರನದಾಸರನು ಕಟ್ಟುಮಾಡಿನಂತೆ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-397.json"},{"id":"bm-398","kn":"ಬಾಗಿಲನು ತೆರೆದು ಸೇವೆಯನು ಕೊಡು","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-398.json"},{"id":"bm-399","kn":"ಬಿನಾ ಕೃಷ್ಣ ದರ್ಶನಕೇ ಶಾಂತಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-399.json"},{"id":"bm-400","kn":"ಭಜಗೋವಿಂದಂ ಭಜಗೋವಿಂದಂ ಗೋವಿಂದಂ ಭಜ ಮೂಢಮತೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-400.json"},{"id":"bm-401","kn":"ಕೃಷ್ಣ ಪ್ರೇಮಮಯೀ ರಾಧಾ, ರಾಧಾಪ್ರೇಮಮಯೋ ಹರಿಃ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-401.json"},{"id":"bm-402","kn":"ಪಾಹಿ ಕಲ್ಯಾಣರಾಮ ಪಾವನ ಗುಣರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-402.json"},{"id":"bm-403","kn":"ಜಯಜಯ ಶ್ರೀ ರಘುರಾಮ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-403.json"},{"id":"bm-404","kn":"ಪಾಹಿ ರಾಮಚಂದ್ರ ರಾಘವ ಹರೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-404.json"},{"id":"bm-405","kn":"ರಾಮ ಕೋದಂಡ ರಾಮ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-405.json"},{"id":"bm-406","kn":"ಶ್ರೀರಾಮ ಜಯರಾಮ (ರಘುರಾಮ) ಶೃಂಗಾರ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-406.json"},{"id":"bm-407","kn":"ತವ ದಾಸೋಹಂ ತವ ದಾಸೋಹಂ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-407.json"},{"id":"bm-408","kn":"ಸುಂದರತರ ದೇಹಂ ವಂದೇ„ಹಂ ರಾಮಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-408.json"},{"id":"bm-409","kn":"ಜಯ ಜಯ ಸೀತಾರಾಮ ಜಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-409.json"},{"id":"bm-410","kn":"ಶ್ರೀ ರಾಮ ಶ್ರೀ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-410.json"},{"id":"bm-411","kn":"ಶ್ರೀರಾಮ ಜಯರಾಮ ಶೃಂಗಾರ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-411.json"},{"id":"bm-412","kn":"ಎನ್ನಾಳ್ಳು ನೀ ತ್ರೋವ ಜೂತು","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-412.json"},{"id":"bm-413","kn":"ರಘುನಂದನ ರಘುನಂದನ ರಘುನಂದನ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-413.json"},{"id":"bm-414","kn":"ನಮೋ ನಮೋ ರಾಘವಾಯ ಅನಿಶಂ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-414.json"},{"id":"bm-415","kn":"ತ್ವಮೇವ ಮಮ ಶರಣಂ, ತ್ವಾಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-415.json"},{"id":"bm-416","kn":"ಬಂದು ನಿಲ್ಲೋ ಕಣ್ಣ ಮುಂದೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-416.json"},{"id":"bm-417","kn":"ಬಂದು ನಿಂತ ಕಣ್ಣ ಮುಂದೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-417.json"},{"id":"bm-418","kn":"ನಂದ ನಂದನ ಪಾಹಿ ಗುಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-418.json"},{"id":"bm-419","kn":"ಗೋಪೀ ಗೋಪಾಲಲಾಲ ರಾಸಮಂಡಲ ಮಾಹೀಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-419.json"},{"id":"bm-420","kn":"ಝೂಲತ ರಾಧಾ ಸಂಗ ಗಿರಿಧರ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-420.json"},{"id":"bm-421","kn":"ಕೃಷ್ಣ ಕರೋ ಯಜಮಾನ ಪ್ರಭು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-421.json"},{"id":"bm-422","kn":"ಹರಿಗುಣ ಗಾವತ ನಾಚುಂಗೀ ಮೈತೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-422.json"},{"id":"bm-423","kn":"ಸಾಂಬ ಸದಾಶಿವ ಸಾಂಬ ಸದಾಶಿವ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-423.json"},{"id":"bm-424","kn":"ದೇವಾಚಿಯೇ ದ್ವಾರೀ ಉಭಾ ಕ್ಷಣಭರೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-424.json"},{"id":"bm-425","kn":"ಆತ್ಮಯಾ ರಾಮ ಅಗೋಚರ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-425.json"},{"id":"bm-426","kn":"ದೇಹ ಜಾವೋ ಅಥವಾ ರಾಹೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-426.json"},{"id":"bm-427","kn":"ಜಾಯ ಜಾಯ ತೂ ಪಂಢರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-427.json"},{"id":"bm-428","kn":"ವಿಠ್ಠಲ ವಿಠ್ಠಲ ಗಜರೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-428.json"},{"id":"bm-429","kn":"ಅಗಾ ! ವೈಕುಂಠಿಚ್ಯಾ ರಾಯಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-429.json"},{"id":"bm-430","kn":"ಯೋಗ ಯೋಗ ವಿಠಾಭಾಯಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-430.json"},{"id":"bm-431","kn":"ಸದಾ ಸರ್ವಕಾಲ ಬೋಲೋ ವಾಯ ರಾಮ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-431.json"},{"id":"bm-432","kn":"ಶಿವ ಶಿವ ಭವ ಭವ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-432.json"},{"id":"bm-433","kn":"ಶಿವ ಶಿವ ಗಿರಿಜಾರಮಣ ಮಾಂ ಪಾಹಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-433.json"},{"id":"bm-434","kn":"ಬೋಲಾನಾಥ ಉಮಾಪತೇ, ಶಂಭೋ ಶಂಕರ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-434.json"},{"id":"bm-435","kn":"ದಾರೋ ಜಗನ್ನಾಥ ದಾರೋ ಹರೇ, ದಾರೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-435.json"},{"id":"bm-436","kn":"ಕ್ಷೀರಸಾಗರಾಂತ ಅಸಸಿ ಬೈಸಲಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-436.json"},{"id":"bm-437","kn":"ಕಿಂ ತಾತ ವೇದಾಗಮ ಶಸ್ತ್ರ ವಿಸ್ತರೈಃ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-437.json"},{"id":"bm-438","kn":"ಶ್ರೀ ಹರಿಪಾದ ತೀರ್ಥಮೇ ಚೆಡನಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-438.json"},{"id":"bm-439","kn":"ಕೋಟಿ ಜನ್ಮ ಪುಣ್ಯ ಸಾಧನ ಸಾಧಿಲೇಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-439.json"},{"id":"bm-440","kn":"ಗಜಾನನಾ ಪಾಹಿ ಪಾರ್ವತಿಬಾಲ ಹೇ, ಆಮರೇ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-440.json"},{"id":"bm-441","kn":"ಗೋವಿಂದ ಗೋಪಾಲ ಗೋವರ್ಧನೋದ್ಧಾರ, ಗೋಪೀಮನೋಹರ ಕೃಷ್ಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-441.json"},{"id":"bm-442","kn":"ರತ್ನಜಡಿತ ಸಿಂಹಾಸನ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-442.json"},{"id":"bm-443","kn":"ತುಝೇ ನಾಮಾಗಾಯಿನ ವೇಳೋ ವೇಲಾಂ, ತುಝೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-443.json"},{"id":"bm-444","kn":"ದೇವಾ ಹೋಯಿನ ಭಿಕಾರಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-444.json"},{"id":"bm-445","kn":"ಜನ್ಮವರೀ ಕೇಲೇಧ್ಯಾನ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-445.json"},{"id":"bm-446","kn":"ಹೆಚ್ಚರಿಕಗಾ ರಾರಾ ಹೇ ರಾಮಚಂದ್ರ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-446.json"},{"id":"bm-447","kn":"ಆರಗಿಂಪವೇ ಪಾಲಾರಗಿಂಪವೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-447.json"},{"id":"bm-448","kn":"ವಿಡೆಮು ಶಾಯವೇ ನನ್ನು ವಿಡನಾಡಕವೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-448.json"},{"id":"bm-449","kn":"ಸದಾ ಎನ್ನ ಹೃದಯದಲ್ಲಿ ವಾಸಮಾಡೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-449.json"},{"id":"bm-450","kn":"ಸೀತಾ ಕಲ್ಯಾಣ ವೈಭವಮೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-450.json"},{"id":"bm-451","kn":"ಶ್ರೀರಾಮ ಜಯ ಜಯ ಸೀತಾಮನೋಹರ, ಕಾರುಣ್ಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-451.json"},{"id":"bm-452","kn":"ನಗುಮೋಮು ಗಲವಾನಿ ನಾ ಮನೋಹರುನಿ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-452.json"},{"id":"bm-453","kn":"ರಾರಾ ರಾಜಕುಮಾರ ರಾರಾ ನಾ ಸಾಮಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-453.json"},{"id":"bm-454","kn":"ಶ್ರೀಮನೋಹರ ಸುರಾರ್ಚಿತ ಗಂಭೀರ, ಭಕ್ತವತ್ಸಲ ಕೋಟಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-454.json"},{"id":"bm-455","kn":"ಶರಣಂಬು ಕರಿರಾಜ ಪರಿರಕ್ಷಣೋದಾರ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-455.json"},{"id":"bm-456","kn":"ಪೂರ್ಣೇಂದು ವದನಯಾ ಪೊಲತಿ ಪೂಬಂತಿರಾ 2.","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-456.json"},{"id":"bm-457","kn":"ಪೂಲ ಚಂಡ್ಲಾಡೆನೇ ಶ್ರೀರಾಮುಡು ಪುಷ್ಪಚಂಡ್ಲಾಡೆನೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-457.json"},{"id":"bm-458","kn":"ಗೋಧೂಳಿ ಧೂಸರಿತ ಕೋಮಳ ಕುಂತಳಾಗ್ರಂ, ಗೋವರ್ಧನೋದ್ಧರಣ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-458.json"},{"id":"bm-459","kn":"ಬ್ರಹ್ಮಾದಿಗಳು ಕ್ಷೀರಸಾಗರಕ್ಕೆ ಪೋಗಿ ಲಕ್ಷ್ಮೀನಾರಾಯಣನ ಚರಣಕ್ಕೆ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-459.json"},{"id":"bm-460","kn":"ಲಾಲಿ ಲಾಲಯ್ಯ ಲಾಲಿ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-460.json"},{"id":"bm-461","kn":"ಲಾಲಿ ಲಾಲಿಯನಿ ಊಚಿದರ ವನಮಾಲಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-461.json"},{"id":"bm-462","kn":"ನೀಲ ಘನಲೀಲ ಜೋ ಜೋ ಕರುಣಾಲವಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-462.json"},{"id":"bm-463","kn":"ಜೋಜೋ ಜೋಜೋ ರೇ ಸುಮುಖ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-463.json"},{"id":"bm-464","kn":"ಎಂತ ಲೇದು ವೈಭವಂಬು ಇಪುಡು","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-464.json"},{"id":"bm-465","kn":"ಕಾಚು ಕೊನ್ನಾಡದುಗೋ ನೀ ಕಾಂತುಡೇಕಾಂತಮುನನು","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-465.json"},{"id":"bm-466","kn":"ಪೂಲ ಪಾನ್ಪು ಪೈನಿ (ಮೀದ)","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-466.json"},{"id":"bm-467","kn":"ಜಯ ಮಂಗಳಂ ನಿತ್ಯ ಶುಭ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-467.json"},{"id":"bm-468","kn":"ಗಣನಾಥುನಿ ಮ್ರೊಕ್ಕಿ ಗಾಂಭೀರ್ಯಮುನು ರಾಮಗುಣಮುಲು","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-468.json"},{"id":"bm-469","kn":"ದೃಷ್ಟಿತಾಕು ಮಾಯಯ್ಯಕು ತೆರ ವೇಯರೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-469.json"},{"id":"bm-470","kn":"ರಾಧಾ: ಅಂತಃಕೋಯಂ ನೀಲಕಳೇಬರ, ಕಿಂ ತಸ್ಕರಸಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-470.json"},{"id":"bm-471","kn":"ಸಚ್ಚಿತ್ತ ಶಾಯೀ ಭುಜಗೇಂದ್ರ ಶಾಯೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-471.json"},{"id":"bm-472","kn":"ಸಮಯ ಮೇ ಮೇ ಸ್ವಾಮಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-472.json"},{"id":"bm-473","kn":"ಕಾವೇರೀತೀರೇ ಕಮನೀಯ ಗೇಹೇ ನವತುಳಸೀವನಮಾಲಿಕೇ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-473.json"},{"id":"bm-474","kn":"ಸನಕಾದಿ ಯೋಗೀಂದ್ರ ತುಂಬುರು ನಾರದ ಜನನುತ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-474.json"},{"id":"bm-475","kn":"ಕುಂಕುಮ ಚಂದನ ಪಂಕಿಲ ಹೃದಯ ಕಿಂಕಿಣಿ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-475.json"},{"id":"bm-476","kn":"ನಿದುರ ಮೇಲ್ ಕೊನವಯ್ಯ ಗೋಪಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-476.json"},{"id":"bm-477","kn":"ನಿದುರಮೇಲ್ ಕೊನವಯ್ಯ ಶ್ರೀ ರಾಮಚಂದ್ರ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-477.json"},{"id":"bm-478","kn":"ರಂಗನಾಯಕ ರಾಜೀವ ಲೋಚನ ರಮಣ ತೆಲ್ಲವಾರೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-478.json"},{"id":"bm-479","kn":"ಮೇಲುಕೊನವೇ ಶ್ರೀ ಲಕ್ಷ್ಮೀ ಮೇಲುಕೊನವೇ","deity":"lakshmi","type":"b","file":"lakshmi/bhakthigeethegalu/bm-479.json"},{"id":"bm-480","kn":"ಗೋಕುಲಾಬ್ಧಿಚಂದ್ರ ಗೋಪಿಕಾ ಯದುವಂದ್ಯ, ಗೋಪಿನಾಥಾ ಸ್ವಾಮಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-480.json"},{"id":"bm-481","kn":"ಹೇ ರಾಮ ಹೇ ಕೃಷ್ಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-481.json"},{"id":"bm-482","kn":"ಪೂರಯ ಮಮ ಕಾಮಂ ಗೋಪಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-482.json"},{"id":"bm-483","kn":"ಕ್ಷೇಮಂ ಕುರು ಗೋಪಾಲ ಸಂತತಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-483.json"},{"id":"bm-484","kn":"ಕ್ಷೇಮಂ ಕುರು ಶಂಕರ ಸಂತತಂ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-484.json"},{"id":"bm-485","kn":"ಮಂಗಳಂ ಮಂಗಳಂ ಮಂಗಳಂ ಜಯ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-485.json"},{"id":"bm-486","kn":"ಜಯ ಮಂಗಳಂ ನಿತ್ಯ ಶೂಭಮಂಗಳಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-486.json"},{"id":"bm-487","kn":"ಜಯ ಮಂಗಳಂ ನಿತ್ಯ ಶೂಭ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-487.json"},{"id":"bm-488","kn":"ಮಾಕುಲಮುನಕಿಹ ಪರಮೊಸಗಿನ ನೀಕು ಮಂಗಳಂ ಶುಭಮಂಗಳಂ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-488.json"},{"id":"bm-489","kn":"ನೀ ನಾಮ ರೂಪಮುಲಕು ನಿತ್ಯ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-489.json"},{"id":"bm-490","kn":"ರಾಮಚಂದ್ರಾಯ ಜನಕ ರಾಜಜಾ ಮನಹೋರಾಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-490.json"},{"id":"bm-491","kn":"ಮಕುಟಕೆ ಮಂಗಳಂ ಮತ್ಸ್ಯಾವತಾರಗೆ, ಮುಖಕೆ ಮಂಗಳಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-491.json"},{"id":"bm-492","kn":"ಜಾನಕೀಮನೋಹರಾಯ ಜಯ ಮಂಗಳಂ ಪವನಸೂನುಹಿತಕರಾಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-492.json"},{"id":"bm-493","kn":"ಕಸ್ತೂರಿಕಾತಿಲಕ ಶೋಭಿತಮುಖಾಬ್ಜಾಯ ಕಮನೀಯಶಿಖಿಪಿಂಛಲಾಂಛಿತಾಯ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-493.json"},{"id":"bm-494","kn":"ಪಾಂಡುರಂಗಾಯ ತೇ ಮಂಗಳಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-494.json"},{"id":"bm-495","kn":"ಗಣಪತೇ ಗಾನಲೋಲ ವಿನಾಯಕ ದಯಾನಿಧೇ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-495.json"},{"id":"bm-496","kn":"ರಾಜ ಗಣಪತಿ ರಾಯಾ ಹೋ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-496.json"},{"id":"bm-497","kn":"ಸುಖಾ ಸಾಠೀ ಕರಿಸೀ ತಳಮಳ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-497.json"},{"id":"bm-498","kn":"ಚಲಾ ಪಂಢರೀಸೀ ಜಾಊಂ ರಖುಮಾದೇವೀ ವರಾ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-498.json"},{"id":"bm-499","kn":"ಧನ್ಯ ಜಾಹಲೋಂ ಹೋ ಸಂಸಾರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-499.json"},{"id":"bm-500","kn":"ವಿಠ್ಠಲಯೇ ರೇ ಪಂಢರೀರಾಯಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-500.json"},{"id":"bm-501","kn":"ಪಂಢರೀಚಾ ವಾಸ ಚಂದ್ರಭಾಗೇ ಸ್ನಾನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-501.json"},{"id":"bm-502","kn":"ಹೇಚಿ ಹೇಚಿ ಮಾಝೀ ಆಸ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-502.json"},{"id":"bm-503","kn":"ಆಮ್ಹೀಂ ಅಪರಾಧೀ ಅಪರಾಧೀ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-503.json"},{"id":"bm-504","kn":"ಜ್ಯಾಚೇ ವಂಶೀಂ ಕುಲಧರ್ಮ ರಾಮಸೇವಾ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-504.json"},{"id":"bm-505","kn":"ಗಣರಾಜ ಗಜಾನನ ಗಾವಾ ಹೋ","deity":"ganesha","type":"b","file":"ganesha/bhakthigeethegalu/bm-505.json"},{"id":"bm-506","kn":"ಸದ್ಗುರು ವಾಂಚೋನೀ ಸಾಂಪಡೇ ನಾ ಸೋಯ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-506.json"},{"id":"bm-507","kn":"ಗುರುಧ್ಯಾಯೀ ಗುರುಧ್ಯಾಯೀ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-507.json"},{"id":"bm-508","kn":"ಆತಾಂ ತರೀ ಜಾಯ ಜಾಯ ಜಾಯ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-508.json"},{"id":"bm-509","kn":"ಗುರು ಮಾತಾ ಗುರು ಪಿತಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-509.json"},{"id":"bm-510","kn":"ದೇವಪೂಜಾ ಮಾಝೀ ದೇವಪೂಜಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-510.json"},{"id":"bm-511","kn":"ಗುರುಬಿನ ಕೌನ ಬತಾವೇ ಬಾಟ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-511.json"},{"id":"bm-512","kn":"ಹರಿಭಕ್ತ ಸಂತ ಝಾಲೇ ಹೋ ಅನೇಕ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-512.json"},{"id":"bm-513","kn":"ಉದಾರ ತುಮ್ಹೀಂ ಸಂತ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-513.json"},{"id":"bm-514","kn":"ಪರ್ವತರಾಜಕುಮಾರೀ ಭವಾನೀ","deity":"eshwara","type":"b","file":"eshwara/bhakthigeethegalu/bm-514.json"},{"id":"bm-515","kn":"ಆನಂದಾಚಾ ಕಂದ ಹರಿ ಹಾ ದೇವಕೀನಂದನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-515.json"},{"id":"bm-516","kn":"ಯೇಈ ಗಾ ತೂ ಮಾಯಬಾಪಾ ಪಂಢರೀಚ್ಯಾ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-516.json"},{"id":"bm-517","kn":"ಬಾ ರೇ ಪಾಂಡುರಂಗ ಕೇವ್ಹಾಂ ಭೇಟ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-517.json"},{"id":"bm-518","kn":"ಸದಾ ಮಾಝೇ ಡೋಳಾ ಜಡೋ ತುಝೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-518.json"},{"id":"bm-519","kn":"ರೂಪ ಪಾಹತಾಂ ಲೋಚನೀಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-519.json"},{"id":"bm-520","kn":"ಧನ್ಯ ತೇ ಪಂಢರೀ ಧನ್ಯ ಭೀಮಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-520.json"},{"id":"bm-521","kn":"ನಾಮಾಚಾ ಬಜಾರ, ಪಂಢರೀ ನಾಮಾಚಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-521.json"},{"id":"bm-522","kn":"ಪಂಢರೀ ಪಂಢರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-522.json"},{"id":"bm-523","kn":"ಧನ್ಯ ಧನ್ಯ ಹೇಂ ನಗರ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-523.json"},{"id":"bm-524","kn":"ಹರಿ ಬೋಲಾ ದೇತಾಂ ಹರಿ ಬೋಲಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-524.json"},{"id":"bm-525","kn":"ತು ಮಾಝಾ ಯಜಮಾನ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-525.json"},{"id":"bm-526","kn":"ಸ್ಮರತಾಂ ನಿತ್ಯ ಹರಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-526.json"},{"id":"bm-527","kn":"ಬೃಂದಾವನೀ ವೇಣು ಕವಣಾಚಾ ಮಾಯೇ ವಾಜೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-527.json"},{"id":"bm-528","kn":"ಅಧರೀಂ ಧರುನಿ ವೇಣು","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-528.json"},{"id":"bm-529","kn":"ಗಾಈ ಗೋಪಾಳ ಯಮುನೇಚೇ ತಟೀ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-529.json"},{"id":"bm-530","kn":"ಕೈವಲ್ಯಾಚಾ ಪುತಲಾ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-530.json"},{"id":"bm-531","kn":"ಕಾಳವೇಳ ನಾಮ ಉಚ್ಚಾರಿತಾಂ ನಾಹೀಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-531.json"},{"id":"bm-532","kn":"ಪೈಲ ಆಲೇ ಹರಿ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-532.json"},{"id":"bm-533","kn":"ಆಣಿಕಾ ದುಸರೇಂ ಮಜ ನಾಹೀಂ ಆತಾಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-533.json"},{"id":"bm-534","kn":"ನಾಮ ಘೇತಾಂ ಉಠಾಉಠೀಂ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-534.json"},{"id":"bm-535","kn":"ಪವಿತ್ರ ತೋ ದೇಹೇ ವಾಣೀ ಪುಣ್ಯವಂತ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-535.json"},{"id":"bm-536","kn":"ಪಾವಲೋಂ ಪಂಢರೀಂ ವೈಕುಂಠ-ಭುವನ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-536.json"},{"id":"bm-537","kn":"ಕುರುಮೇ ರಘುವರ ಕಲ್ಯಾಣಂ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-537.json"},{"id":"bm-538","kn":"ಬಲಭೀಮ ಹಾ ಮಾರುತಿ ಬಲಭೀಮ ಹಾ","deity":"anjaneya","type":"b","file":"anjaneya/bhakthigeethegalu/bm-538.json"},{"id":"bm-539","kn":"ಆಧೀ ಬೀಜ ಏಕಲೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-539.json"},{"id":"bm-540","kn":"ಹರಿ ಆಲಾ ರೇ ಹರಿ ಆಲಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-540.json"},{"id":"bm-541","kn":"ಮಾಝೇ ಮಾಹೇರ ಪಂಢರೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-541.json"},{"id":"bm-542","kn":"ಭಜ ಮನ ರಾಮ ಚರಣ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-542.json"},{"id":"bm-543","kn":"ಬೃಂದಾವನ ಮೇ ಕುಂಜಭವನ ಮೇ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-543.json"},{"id":"bm-544","kn":"ಸಿಯಾಪತೀ ರಾಮಚಂದ್ರ ಕೀ ಜಯ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-544.json"},{"id":"bm-545","kn":"ಶಂಭೂ ನಾಮ ಚಂದ್ರ ಚೂಡ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-545.json"},{"id":"bm-546","kn":"ಅವಘೀಚ ತೀರ್ಥೇಂ ಘಡಲೀ ಏಕವೇಳಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-546.json"},{"id":"bm-547","kn":"ಕಸ್ತುರೀಚೀ ಉಟೀ ತಿಲಕ ಲಲಾಟಿ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-547.json"},{"id":"bm-548","kn":"ನಾಮ ಹೇ ನಗರೀ ವೈಕುಂಠ ಪಂಢರೀ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-548.json"},{"id":"bm-549","kn":"ನೀಲ ಮೇಘ ಶ್ಯಾಮಲ ರೂಪ ಗೋಪಾಲ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-549.json"},{"id":"bm-550","kn":"ಮಾಝೇ ಮನೋರಥ ಪೂರ್ಣ ಕೀಜೇ ದೇವಾ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-550.json"},{"id":"bm-551","kn":"ನಿಜಲ್ಯಾನೇಂ ಗಾತಾಂ ಉಭಾ ನಾರಾಯಣ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-551.json"},{"id":"bm-552","kn":"ಸಜ್ಜನ ಸಂಗಂ ಭಜರೇ ಕ್ಷಣಮಪಿ ದುರ್ಜನ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-552.json"},{"id":"bm-553","kn":"ಪದ್ಮಾವತಿ ರಮಣಂ ಜಯದೇವ ಕವಿರಜ-ಭೋಜ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-553.json"},{"id":"bm-554","kn":"ಭಾವಯಾಮಿ ಗೋಪಾಲಬಾಲಂ ಮನಸೇವಿತಂ ತತ್","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-554.json"},{"id":"bm-555","kn":"ರಾಧೇ ಶ್ಯಾಮ ಕೃಷ್ಣ ಹರೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-555.json"},{"id":"bm-556","kn":"ಪ್ರೇಮ ಮುದಿತ ಮನ ಸೇ ಕಹೋ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-556.json"},{"id":"bm-557","kn":"ನಾಮ ಭಜೋರೇ ಅನಿಶಂ ಮಾನಸ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-557.json"},{"id":"bm-558","kn":"ಭೋಗೀಂದ್ರಶಾಯಿನಂ ಪುರುಕುಶಲದಾಯಿನಂ","deity":"gurudeva","type":"b","file":"gurudeva/bhakthigeethegalu/bm-558.json"},{"id":"bm-559","kn":"ಚಪಲ ಚರಣ ಹರಿ ಆಯೇ ಹೋ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-559.json"},{"id":"bm-560","kn":"ವೇಢಾ ವೇಢಾ ರೇ ಪಂಢರೀ","deity":"devaranama","type":"b","file":"devaranama/bhakthigeethegalu/bm-560.json"},{"id":"bm-561","kn":"ಅನಾಥಾಚಾನಾಥ ದೀನಾಚಾ ದಯಾಳ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-561.json"},{"id":"bm-562","kn":"ನೀರಜದಳನಯನ ಹರೇ ಕೃಷ್ಣ ನಿರುಪಮಗುಣ ನಿಧೇ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-562.json"},{"id":"bm-563","kn":"ಗೋವಿಂದ ಗೋವಿಂದ ಮನಾ ಲಾಗಲಿಯಾ ಛಂದ","deity":"krishna","type":"b","file":"krishna/bhakthigeethegalu/bm-563.json"},{"id":"bm-564","kn":"ನಾಮದೇವ ಕೀರ್ತನ ಕರೀ ಪ್ರೇಮಭರೇಂ ನಾಚೇ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-564.json"},{"id":"bm-565","kn":"ತುಂಹೀ ಸಂತ ಮಾಯಬಾಪ ಕೃಪಾವಂತ","deity":"rama","type":"b","file":"rama/bhakthigeethegalu/bm-565.json"},{"id":"bm-566","kn":"ರಾಗಿ ತಂದೀರ್ಯಾ ಭಿಕ್ಷಕೆ 70 ವಿಠಲ","deity":"vishnu","type":"b","file":"vishnu/bhakthigeethegalu/bm-566.json"}]}
+{
+"deities": [
+{
+"id": "ganesha",
+"kn": "ಗಣೇಶ",
+"en": "Ganesha"
+},
+{
+"id": "gayatri",
+"kn": "ಗಾಯತ್ರಿ",
+"en": "Gayatri"
+},
+{
+"id": "devi",
+"kn": "ದೇವಿ",
+"en": "Devi"
+},
+{
+"id": "lakshmi",
+"kn": "ಲಕ್ಷ್ಮೀ",
+"en": "Lakshmi"
+},
+{
+"id": "saraswati",
+"kn": "ಸರಸ್ವತಿ",
+"en": "Saraswati"
+},
+{
+"id": "vishnu",
+"kn": "ವಿಷ್ಣು",
+"en": "Vishnu"
+},
+{
+"id": "rama",
+"kn": "ಶ್ರೀರಾಮ",
+"en": "Rama"
+},
+{
+"id": "krishna",
+"kn": "ಶ್ರೀಕೃಷ್ಣ",
+"en": "Krishna"
+},
+{
+"id": "anjaneya",
+"kn": "ಆಂಜನೇಯ",
+"en": "Anjaneya"
+},
+{
+"id": "eshwara",
+"kn": "ಈಶ್ವರ",
+"en": "Eshwara"
+},
+{
+"id": "ayyappa",
+"kn": "ಅಯ್ಯಪ್ಪ",
+"en": "Ayyappa"
+},
+{
+"id": "subrahmanya",
+"kn": "ಸುಬ್ರಹ್ಮಣ್ಯ",
+"en": "Subrahmanya"
+},
+{
+"id": "bhagavadgite",
+"kn": "ಭಗವದ್ಗೀತೆ",
+"en": "Bhagavad Gita"
+},
+{
+"id": "gurudeva",
+"kn": "ಗುರುದೇವ",
+"en": "Gurudeva"
+},
+{
+"id": "raghavendra",
+"kn": "ಗುರು ರಾಘವೇಂದ್ರ",
+"en": "Guru Raghavendra"
+},
+{
+"id": "devaranama",
+"kn": "ದೇವರನಾಮ",
+"en": "Devaranama"
+},
+{
+"id": "prarthane",
+"kn": "ಪ್ರಾರ್ಥನೆ",
+"en": "Prayer"
+},
+{
+"id": "mangalam",
+"kn": "ಮಂಗಳಂ",
+"en": "Mangalam"
+},
+{
+"id": "nitya",
+"kn": "ನಿತ್ಯ ಪೂಜೆ",
+"en": "Nitya Pooja"
+},
+{
+"id": "sahasranama",
+"kn": "ಸಹಸ್ರನಾಮ",
+"en": "Sahasranama"
+},
+{
+"id": "navagraha",
+"kn": "ನವಗ್ರಹ",
+"en": "Navagraha"
+}
+],
+"stotras": [
+{
+"id": "gayatri",
+"title": "Gayatri Mantra",
+"kn": "ಗಾಯತ್ರೀ ಮಂತ್ರ",
+"deity": "gayatri",
+"type": "s",
+"file": "gayatri/shlokagalu/gayatri.json"
+},
+{
+"id": "ganesha-ashtakam",
+"title": "Ganesha Ashtakam",
+"kn": "ಶ್ರೀ ಗಣೇಶಾಷ್ಟಕಂ",
+"deity": "ganesha",
+"type": "s",
+"file": "ganesha/shlokagalu/ganesha-ashtakam.json"
+},
+{
+"id": "ganesha-sankashta",
+"title": "Sankashta Nashana Ganesha Stotram",
+"kn": "ಸಂಕಟ ನಾಶನ ಗಣೇಶ ಸ್ತೋತ್ರಂ",
+"deity": "ganesha",
+"type": "s",
+"file": "ganesha/shlokagalu/ganesha-sankashta.json"
+},
+{
+"id": "ganesha-vandipe",
+"title": "Vandipe Ninage Gananatha",
+"kn": "ವಂದಿಪೆ ನಿನಗೆ ಗಣನಾಥ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/vandipe-ninage.json"
+},
+{
+"id": "ganesha-sharavu",
+"title": "Sharavu Maha Ganapati",
+"kn": "ಶರವು ಮಹಾ ಗಣಪತಿ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/sharavu-maha-ganapati.json"
+},
+{
+"id": "ganesha-sharanu",
+"title": "Sharanu Sharanayya Sharanu Benaka",
+"kn": "ಶರಣು ಶರಣಯ್ಯ ಶರಣು ಬೆನಕಾ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/sharanu-sharanayya.json"
+},
+{
+"id": "ganesha-gajamukhane",
+"title": "Gajamukhane Ganapatiye",
+"kn": "ಗಜಮುಖನೆ ಗಣಪತಿಯೇ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/gajamukhane-ganapatiye.json"
+},
+{
+"id": "prarthane-s01",
+"kn": "ಪ್ರಾರ್ಥನಾ ಶ್ಲೋಕ",
+"deity": "prarthane",
+"type": "s",
+"file": "prarthane/shlokagalu/prarthane-s01.json"
+},
+{
+"id": "ganesha-s01",
+"kn": "ಗಣಪತಿ ಸ್ತೋತ್ರಂ",
+"deity": "ganesha",
+"type": "s",
+"file": "ganesha/shlokagalu/ganesha-s01.json"
+},
+{
+"id": "ganesha-b01",
+"kn": "ಗಜವದನಾ ಬೇಡುವೆ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b01.json"
+},
+{
+"id": "ganesha-b02",
+"kn": "ಶರಣು ಸಿದ್ಧಿ ವಿನಾಯಕ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b02.json"
+},
+{
+"id": "ganesha-b03",
+"kn": "ಎಲೆಲೋ ನೀನೆ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b03.json"
+},
+{
+"id": "ganesha-b04",
+"kn": "ಗಜವದನಾ ಹೇ ರಂಭಾ",
+"deity": "ganesha",
+"type": "b",
+"file": "ganesha/bhakthigeethegalu/ganesha-b04.json"
+},
+{
+"id": "raghavendra-s01",
+"kn": "ಶ್ರೀ ಗುರು ಸ್ತೋತ್ರಂ",
+"deity": "raghavendra",
+"type": "s",
+"file": "raghavendra/shlokagalu/raghavendra-s01.json"
+},
+{
+"id": "raghavendra-b01",
+"kn": "ರಾಘವೇಂದ್ರ ರಾಘವೇಂದ್ರ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b01.json"
+},
+{
+"id": "raghavendra-b02",
+"kn": "ವಾರ ಬಂತಮ್ಮ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b02.json"
+},
+{
+"id": "raghavendra-b03",
+"kn": "ಎಲ್ಲಿ ನಿನ್ನ ಭಕ್ತರೋ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b03.json"
+},
+{
+"id": "raghavendra-b04",
+"kn": "ಮಂತ್ರಾಲಯಕೆ ಹೋಗೋಣ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b04.json"
+},
+{
+"id": "raghavendra-b05",
+"kn": "ರಾಯ ಬಾರೋ ರಾಘವೇಂದ್ರ",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b05.json"
+},
+{
+"id": "raghavendra-b06",
+"kn": "ಹಾಲಲ್ಲಾದರು ಹಾಕು",
+"deity": "raghavendra",
+"type": "b",
+"file": "raghavendra/bhakthigeethegalu/raghavendra-b06.json"
+},
+{
+"id": "ayyappa-s01",
+"kn": "ಶ್ರೀ ಅಯ್ಯಪ್ಪ ಸ್ತೋತ್ರಂ",
+"deity": "ayyappa",
+"type": "s",
+"file": "ayyappa/shlokagalu/ayyappa-s01.json"
+},
+{
+"id": "ayyappa-b01",
+"kn": "ಅಯ್ಯಪ್ಪ ಅಯ್ಯಪ್ಪ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b01.json"
+},
+{
+"id": "ayyappa-b02",
+"kn": "ಬಾಲಕನಿವನು ಅಲ್ಲಪ್ಪಾ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b02.json"
+},
+{
+"id": "ayyappa-b03",
+"kn": "ಉದಿಸುವುದೆಂದು",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b03.json"
+},
+{
+"id": "ayyappa-b04",
+"kn": "ದೇವರೇ ನೀನು ನಿಜವಪ್ಪ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b04.json"
+},
+{
+"id": "ayyappa-b05",
+"kn": "ಸ್ವಾಮಿ ನಿನ್ನ ಪಾದವೇ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b05.json"
+},
+{
+"id": "ayyappa-b06",
+"kn": "ಓಲು ನಿನ್ನ ಭಕ್ತರೋ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b06.json"
+},
+{
+"id": "ayyappa-b07",
+"kn": "ಗುಡಿ ಗಂಟೆ ಫಳಿರೆಂದು",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b07.json"
+},
+{
+"id": "ayyappa-b08",
+"kn": "ಏನು ಅಂದ ಏನು ಚಂದ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b08.json"
+},
+{
+"id": "ayyappa-b09",
+"kn": "ಶಬರಿ ಮಲೆಯಾತ್ರೆ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b09.json"
+},
+{
+"id": "ayyappa-b10",
+"kn": "ಸ್ವಾಮಿ ಅಯ್ಯಪ್ಪಾ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b10.json"
+},
+{
+"id": "ayyappa-b11",
+"kn": "ಪೂಜಿಸಲೆಂದೇ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b11.json"
+},
+{
+"id": "ayyappa-b12",
+"kn": "ನಿನ್ನ ದಾಸನಾದೆ ಸ್ವಾಮಿ",
+"deity": "ayyappa",
+"type": "b",
+"file": "ayyappa/bhakthigeethegalu/ayyappa-b12.json"
+},
+{
+"id": "saraswati-s01",
+"kn": "ಶ್ರೀ ಸರಸ್ವತಿ ಸ್ತೋತ್ರಂ",
+"deity": "saraswati",
+"type": "s",
+"file": "saraswati/shlokagalu/saraswati-s01.json"
+},
+{
+"id": "saraswati-b01",
+"kn": "ಎಂಥ ಅಂದ ಎಂಥ ಚಂದ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b01.json"
+},
+{
+"id": "saraswati-b02",
+"kn": "ನಮ್ಮವು ಶಾರದೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b02.json"
+},
+{
+"id": "saraswati-b03",
+"kn": "ಭಾವದೆಲೆಯಲಿ ಶಾರದೆಗಾನ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b03.json"
+},
+{
+"id": "saraswati-b04",
+"kn": "ಅಮ್ಮ ನಿನ್ನ ನಾಮದಿಂದ ಜನುಮ ಪಾವನ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b04.json"
+},
+{
+"id": "saraswati-b05",
+"kn": "ನಮೋ ಶಾರದಾಂಬೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b05.json"
+},
+{
+"id": "saraswati-b06",
+"kn": "ವರವ ಕೊಡು ಎನಗೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b06.json"
+},
+{
+"id": "saraswati-b07",
+"kn": "ಶ್ರೀ... ಶಾರದಾಂಬೆ ಪೂಜಿಷೆ",
+"deity": "saraswati",
+"type": "b",
+"file": "saraswati/bhakthigeethegalu/saraswati-b07.json"
+},
+{
+"id": "lakshmi-s01",
+"kn": "ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ ಸ್ತೋತ್ರಂ",
+"deity": "lakshmi",
+"type": "s",
+"file": "lakshmi/shlokagalu/lakshmi-s01.json"
+},
+{
+"id": "lakshmi-b01",
+"kn": "ಕಣ್ಣುಗಳೆರಡು ಸಾಲದಮ್ಮ",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-b01.json"
+},
+{
+"id": "lakshmi-b02",
+"kn": "ಭಾಗ್ಯದಾ ಲಕ್ಷಿ ೯ ಬಾರಮ್ಮ",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-b02.json"
+},
+{
+"id": "lakshmi-b03",
+"kn": "ಏನು ಧನ್ಯಳೋ",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-b03.json"
+},
+{
+"id": "devi-s01",
+"kn": "ಶ್ರೀ ದೇವಿ ಸ್ತೋತ್ರಂ",
+"deity": "devi",
+"type": "s",
+"file": "devi/shlokagalu/devi-s01.json"
+},
+{
+"id": "devi-b01",
+"kn": "ಪಾಹಿಶಿವೆ ಪಾಹಿಶಿವೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b01.json"
+},
+{
+"id": "devi-b02",
+"kn": "ನೋಡು ನೋಡು ಕಣ್ಣಾರೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b02.json"
+},
+{
+"id": "devi-b03",
+"kn": "ದುಂಬಿಯಂತೆ ಹಾರಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b03.json"
+},
+{
+"id": "devi-b04",
+"kn": "ಕೊಲ್ಲೂರ ಸಿರಿದೇವಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b04.json"
+},
+{
+"id": "devi-b05",
+"kn": "ತಾಂಬೂಲ ಕಾಣಿಕೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b05.json"
+},
+{
+"id": "devi-b06",
+"kn": "ಆಂದು ಶುಕ್ರವಾರ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b06.json"
+},
+{
+"id": "devi-b07",
+"kn": "ಭಾಗ್ಯವ ಕೊಡೆ ಗಾರುತಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b07.json"
+},
+{
+"id": "devi-b08",
+"kn": "ದೇವಿ ಎಂಕ್ಷೆ ಮೇಲುಡೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b08.json"
+},
+{
+"id": "devi-b09",
+"kn": "ಶರಣು ಶರಣು ಜಯದುರ್ಗೆೇ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b09.json"
+},
+{
+"id": "devi-b10",
+"kn": "ಪರಮ ಪಾವನ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b10.json"
+},
+{
+"id": "devi-b11",
+"kn": "ನಮೋ ಭ್ರಾಮರೀ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b11.json"
+},
+{
+"id": "devi-b12",
+"kn": "ರುಣಕ್‌ ರುಣಕ್‌ ಗೆಜ್ಜೆದ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b12.json"
+},
+{
+"id": "devi-b13",
+"kn": "ಅಮ್ಮ ಅರೆನ ಜೋಕುಲೆಂಕುಲು",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b13.json"
+},
+{
+"id": "devi-b14",
+"kn": "ಭಜನೆ ಮಲ್ಬುಗ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b14.json"
+},
+{
+"id": "devi-b15",
+"kn": "ಜಯವಾಗಲಿ ನಿತ್ಯ ಶುಭವಾಗಲಿ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b15.json"
+},
+{
+"id": "devi-b16",
+"kn": "ಯೇತ್‌ ಹೊರ್ಲು ತೋಜುವರಮ್ಮ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b16.json"
+},
+{
+"id": "devi-b17",
+"kn": "ಮರುಳು ಮಾಡಿಕೊಂಡೆಯಲ್ಲೆ",
+"deity": "devi",
+"type": "b",
+"file": "devi/bhakthigeethegalu/devi-b17.json"
+},
+{
+"id": "eshwara-s01",
+"kn": "ಶ್ರೀ ಶಿವ ಸ್ತೋತ್ರಂ",
+"deity": "eshwara",
+"type": "s",
+"file": "eshwara/shlokagalu/eshwara-s01.json"
+},
+{
+"id": "eshwara-b01",
+"kn": "ನಂಬಿದೆ ನಿನ್ನಾ ನಾಗಭರಣ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b01.json"
+},
+{
+"id": "eshwara-b02",
+"kn": "ಮನಸ್ಸಿನಲ್ಲಿ ನಿಂತಿರಲು",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b02.json"
+},
+{
+"id": "eshwara-b03",
+"kn": "ನ್ಯಾಯ ನೀತಿ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b03.json"
+},
+{
+"id": "eshwara-b04",
+"kn": "ಧರ್ಮಸ್ಥಳಕೆ ಹೋಗೋಣ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b04.json"
+},
+{
+"id": "eshwara-b05",
+"kn": "ಕಾಶಿಯಿಂದ ಬಂದನಿಲ್ಲಿ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b05.json"
+},
+{
+"id": "eshwara-b06",
+"kn": "ಬ್ರಹ್ಮ ಮುರಾರಿ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b06.json"
+},
+{
+"id": "eshwara-b07",
+"kn": "ನೀಡು ಶಿವ ನೀಡದಿರೂ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b07.json"
+},
+{
+"id": "eshwara-b08",
+"kn": "ಓಂ ನಮಃ ಶಿವಾಯೋ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/eshwara-b08.json"
+},
+{
+"id": "rama-s01",
+"kn": "ಶ್ರೀ ರಾಮ ಸ್ತೋತ್ರಂ",
+"deity": "rama",
+"type": "s",
+"file": "rama/shlokagalu/rama-s01.json"
+},
+{
+"id": "rama-b01",
+"kn": "ಭಜನೆಗೆ ಪ್ರಾರಂಭ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b01.json"
+},
+{
+"id": "rama-b02",
+"kn": "ಓಂ ಶ್ರೀ ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b02.json"
+},
+{
+"id": "rama-b03",
+"kn": "ತೆರೆಯೋ ಬಾಗಿಲನು ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b03.json"
+},
+{
+"id": "rama-b04",
+"kn": "ರಾಮ ರಾಮ ಎಂಬೆರಡಕ್ಟ ರ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b04.json"
+},
+{
+"id": "rama-b05",
+"kn": "ರಾಮಕ್ಷಷ ಹರೇ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b05.json"
+},
+{
+"id": "rama-b06",
+"kn": "ಆದೇ ರಾಮ ನಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b06.json"
+},
+{
+"id": "rama-b07",
+"kn": "ನಾ ನಿನ್ನ ದಾಸನಯ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b07.json"
+},
+{
+"id": "rama-b08",
+"kn": "ಅಲ್ಲಿ ನೋಡಲು ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b08.json"
+},
+{
+"id": "rama-b09",
+"kn": "ಧನ್ಯನಾದೆನು ರಾಮ",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b09.json"
+},
+{
+"id": "rama-b10",
+"kn": "ರಾಮ ರಾಮ ರಾಮ್‌ ರಾಮ್‌",
+"deity": "rama",
+"type": "b",
+"file": "rama/bhakthigeethegalu/rama-b10.json"
+},
+{
+"id": "krishna-s01",
+"kn": "ಶ್ರೀ ಕೃಷ್ಣ ಸ್ತೋತ್ರಂ",
+"deity": "krishna",
+"type": "s",
+"file": "krishna/shlokagalu/krishna-s01.json"
+},
+{
+"id": "krishna-b01",
+"kn": "ಗೆಜ್ಜೆಯ ಕಟ್ಟಿ ಓಡಿ ಬಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b01.json"
+},
+{
+"id": "krishna-b02",
+"kn": "ನಿನ್ನ ಪುಟ್ಟ ಪಾದ ತೋರಲೆಂದೆ ಬಾರೋ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b02.json"
+},
+{
+"id": "krishna-b03",
+"kn": "ಜಯ ಜಯ ಕ್ಷಷ್ಟಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b03.json"
+},
+{
+"id": "krishna-b04",
+"kn": "ಬೇಗ ಬಾರೋ ನೀಲ ಮೇಘ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b04.json"
+},
+{
+"id": "krishna-b05",
+"kn": "ದಾನವ ಕದಳಿಯ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b05.json"
+},
+{
+"id": "krishna-b06",
+"kn": "ಮೆಲ ಮೆಲ್ಲನೆ ಬಂದನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b06.json"
+},
+{
+"id": "krishna-b07",
+"kn": "ರಂಗ ಕೊಳಲನೂದಲಾಗಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b07.json"
+},
+{
+"id": "krishna-b08",
+"kn": "ಜಯಜನಾರ್ಧನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b08.json"
+},
+{
+"id": "krishna-b09",
+"kn": "ಯಾದವ ನೀ ಬಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b09.json"
+},
+{
+"id": "krishna-b10",
+"kn": "ಪೋಷಪು ಹೋಗೋಣ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b10.json"
+},
+{
+"id": "krishna-b11",
+"kn": "ದಯಾಮಾಡೋ ರಂಗಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b11.json"
+},
+{
+"id": "krishna-b12",
+"kn": "ಈ ಮುದು ಕಷ್ಣನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b12.json"
+},
+{
+"id": "krishna-b13",
+"kn": "ಬಾರಯ್ಯ ಬಾರೋ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b13.json"
+},
+{
+"id": "krishna-b14",
+"kn": "ಮಧುಕರ ವತ್ತಿ ಎನ್ನದು",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b14.json"
+},
+{
+"id": "krishna-b15",
+"kn": "ನೋಡು ನೋಡು ಗೋಪಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b15.json"
+},
+{
+"id": "krishna-b16",
+"kn": "ಹುಟ್ಟಿದೇಳು ದಿವಸದಲಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b16.json"
+},
+{
+"id": "krishna-b17",
+"kn": "ಕಂಡು ಕಂಡು ನೀಯೆನ್ನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b17.json"
+},
+{
+"id": "krishna-b18",
+"kn": "ಗುಮ್ಮನ ಕರೆಯದಿರೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b18.json"
+},
+{
+"id": "krishna-b19",
+"kn": "ಕಂಡೆ ನಾ ಗೋವಿಂದನಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b19.json"
+},
+{
+"id": "krishna-b20",
+"kn": "ದೇವಕಿ ಕಂದ ಮುಕುಂದ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b20.json"
+},
+{
+"id": "krishna-b21",
+"kn": "ನಂದಗೋಪ ನಂದನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b21.json"
+},
+{
+"id": "krishna-b22",
+"kn": "ನಾನೇ ಎಂಬ ಭಾವ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b22.json"
+},
+{
+"id": "krishna-b23",
+"kn": "ಈ ಪರಿಯ ಸೊಬಗಾವ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b23.json"
+},
+{
+"id": "krishna-b24",
+"kn": "ತಲೆಯ ಮೆಟ್ಟಿ ನಾಟ್ಯವಾಡಿದ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b24.json"
+},
+{
+"id": "krishna-b25",
+"kn": "ಲಾಲಿಸಿದಳು ಮಗನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b25.json"
+},
+{
+"id": "krishna-b26",
+"kn": "ಕೃಷ್ಣಾ ನೀ ಬೇಗನೇ ಬಾರೋ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b26.json"
+},
+{
+"id": "krishna-b27",
+"kn": "ಭಕುತ ಜನ ಮುಂದೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/krishna-b27.json"
+},
+{
+"id": "vishnu-s01",
+"kn": "ಶ್ರೀ ವಿಷ್ಣು ಸ್ತೋತ್ರಂ",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/vishnu-s01.json"
+},
+{
+"id": "vishnu-b01",
+"kn": "ಹರಿ ಕುಣಿದಾ ನಮ್ಮ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b01.json"
+},
+{
+"id": "vishnu-b02",
+"kn": "ಕಾಪಾಡು ಶ್ರೀ ಸತ್ಯನಾರಾಯಣ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b02.json"
+},
+{
+"id": "vishnu-b03",
+"kn": "ನಂಬದಿರು ಈ ದೇಹ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b03.json"
+},
+{
+"id": "vishnu-b04",
+"kn": "ಬಾಗಿಲನು ತೆರೆದು ಸೇವೆಯನು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b04.json"
+},
+{
+"id": "vishnu-b05",
+"kn": "ದೇವ ಬಂದ ನಮ್ಮ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b05.json"
+},
+{
+"id": "vishnu-b06",
+"kn": "ಅಷ್ಟು ದಿನ ಈ ವೈಕುಂಟ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b06.json"
+},
+{
+"id": "vishnu-b07",
+"kn": "ನೀನ್ಯಾಕೋ ನಿನ್ನ ಹಂಗ್ಯಾಕೋ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b07.json"
+},
+{
+"id": "vishnu-b08",
+"kn": "ನೀ ಮಾಯೆಯೊಳಗೋ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b08.json"
+},
+{
+"id": "vishnu-b09",
+"kn": "ಕಣ್ಣಿನೊಳಗೆ ನೋಡು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b09.json"
+},
+{
+"id": "vishnu-b10",
+"kn": "ಯಮನೆಲ್ಲೂ ಕಾಣನೆಂದು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b10.json"
+},
+{
+"id": "vishnu-b11",
+"kn": "ಯಾರಿಗೆ ಯಾರುಂಟು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b11.json"
+},
+{
+"id": "vishnu-b12",
+"kn": "ಅಂಬಿಗಾ ನಾ ನಿನ್ನ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b12.json"
+},
+{
+"id": "vishnu-b13",
+"kn": "ಆಚಾರವಿಲ್ಲದ ನಾಲಿಗೆ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b13.json"
+},
+{
+"id": "vishnu-b14",
+"kn": "ರಘುರಾಮ ಚಂದಿರನೆ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b14.json"
+},
+{
+"id": "vishnu-b15",
+"kn": "ಹಕ್ಕಿಯ ಹೆಗಲೇರಿ ಬಂದವಗೆ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b15.json"
+},
+{
+"id": "vishnu-b16",
+"kn": "ಭೂಷಣಕೆ ಭೂಷಣ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b16.json"
+},
+{
+"id": "vishnu-b17",
+"kn": "ತಿರುಪತಿ ವೆಂಕಟರಮಣ",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b17.json"
+},
+{
+"id": "vishnu-b18",
+"kn": "ಎಕ್ಕಲಾರೆ ಕೈ ಎಂಜಲು",
+"deity": "vishnu",
+"type": "b",
+"file": "vishnu/bhakthigeethegalu/vishnu-b18.json"
+},
+{
+"id": "anjaneya-s01",
+"kn": "ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ಸ್ತೋತ್ರಂ",
+"deity": "anjaneya",
+"type": "s",
+"file": "anjaneya/shlokagalu/anjaneya-s01.json"
+},
+{
+"id": "anjaneya-b01",
+"kn": "ನಂಬಿ ಬಂದೆ ಮುಖ್ಯಪ್ರಾಣ",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b01.json"
+},
+{
+"id": "anjaneya-b02",
+"kn": "ಕೂಸಿನ ಕಂಡೀರಾ",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b02.json"
+},
+{
+"id": "anjaneya-b03",
+"kn": "ಎಲ್ಲಿ ಹನುಮನೋ ಅಲ್ಲೇ",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b03.json"
+},
+{
+"id": "anjaneya-b04",
+"kn": "ಜೈ ಜೈ ಹನುಮಾನ್‌",
+"deity": "anjaneya",
+"type": "b",
+"file": "anjaneya/bhakthigeethegalu/anjaneya-b04.json"
+},
+{
+"id": "vitthala-s01",
+"kn": "ಶ್ರೀ ವಿಠಲ ಸ್ತೋತ್ರಂ",
+"deity": "vishnu",
+"type": "s",
+"file": "vitthala/shlokagalu/vitthala-s01.json"
+},
+{
+"id": "vitthala-b01",
+"kn": "ಡಂಗುರವ ಸಾರಿರಯ್ಯ",
+"deity": "vishnu",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b01.json"
+},
+{
+"id": "vitthala-b02",
+"kn": "ಚಿಂತ್ತಾಕೆ ಮಾಡುತಿದಿ",
+"deity": "vishnu",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b02.json"
+},
+{
+"id": "vitthala-b03",
+"kn": "ನಾ ಡೊಂಕಾದರೆ ನಿನ್ನ ನಾಮ",
+"deity": "vishnu",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b03.json"
+},
+{
+"id": "vitthala-b04",
+"kn": "ಜಯತು ಜಯ ವಿಠಲಾ",
+"deity": "vishnu",
+"type": "b",
+"file": "vitthala/bhakthigeethegalu/vitthala-b04.json"
+},
+{
+"id": "mangalam-b01",
+"kn": "ಮಂಗಳಂ ಶ್ರೀ ಪಂಚದುರ್ಗೆ",
+"deity": "mangalam",
+"type": "b",
+"file": "mangalam/bhakthigeethegalu/mangalam-b01.json"
+},
+{
+"id": "mangalam-b02",
+"kn": "ಮಂಗಳಂ ಜಯ ಮಂಗಳಂ",
+"deity": "mangalam",
+"type": "b",
+"file": "mangalam/bhakthigeethegalu/mangalam-b02.json"
+},
+{
+"id": "hanuman-chalisa",
+"kn": "ಹನುಮಾನ್ ಚಾಲೀಸಾ",
+"deity": "anjaneya",
+"type": "s",
+"file": "anjaneya/shlokagalu/hanuman-chalisa.json"
+},
+{
+"id": "venkateshwara-suprabhatam",
+"kn": "ವೇಂಕಟೇಶ್ವರ ಸುಪ್ರಭಾತಂ",
+"deity": "vishnu",
+"type": "s",
+"file": "srinivasa/shlokagalu/venkateshwara-suprabhatam.json"
+},
+{
+"id": "daily-shlokas",
+"kn": "ನಿತ್ಯ ಶ್ಲೋಕಗಳು",
+"deity": "nitya",
+"type": "s",
+"file": "nitya/shlokagalu/daily-shlokas.json"
+},
+{
+"id": "sandhyavandane-s01",
+"kn": "ಸಂಧ್ಯಾವಂದನೆ (ಯಜುರ್ವೇದ ಸ್ಮಾರ್ತ, ಪ್ರಾತಃ)",
+"deity": "nitya",
+"type": "s",
+"file": "nitya/shlokagalu/sandhyavandane.json"
+},
+{
+"id": "bhagavad-gita-01",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 1",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-01.json"
+},
+{
+"id": "bhagavad-gita-02",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 2",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-02.json"
+},
+{
+"id": "bhagavad-gita-03",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 3",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-03.json"
+},
+{
+"id": "bhagavad-gita-04",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 4",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-04.json"
+},
+{
+"id": "bhagavad-gita-05",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 5",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-05.json"
+},
+{
+"id": "bhagavad-gita-06",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 6",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-06.json"
+},
+{
+"id": "bhagavad-gita-07",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 7",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-07.json"
+},
+{
+"id": "bhagavad-gita-08",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 8",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-08.json"
+},
+{
+"id": "bhagavad-gita-09",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 9",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-09.json"
+},
+{
+"id": "bhagavad-gita-10",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 10",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-10.json"
+},
+{
+"id": "bhagavad-gita-11",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 11",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-11.json"
+},
+{
+"id": "bhagavad-gita-12",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 12",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-12.json"
+},
+{
+"id": "bhagavad-gita-13",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 13",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-13.json"
+},
+{
+"id": "bhagavad-gita-14",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 14",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-14.json"
+},
+{
+"id": "bhagavad-gita-15",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 15",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-15.json"
+},
+{
+"id": "bhagavad-gita-16",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 16",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-16.json"
+},
+{
+"id": "bhagavad-gita-17",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 17",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-17.json"
+},
+{
+"id": "bhagavad-gita-18",
+"kn": "ಭಗವದ್ಗೀತೆ - ಅಧ್ಯಾಯಾ 18",
+"deity": "bhagavadgite",
+"type": "s",
+"file": "bhagavadgite/shlokagalu/bhagavad-gita-18.json"
+},
+{
+"id": "sahasranama-krishna",
+"kn": "ಶ್ರೀಕೃಷ್ಣಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/krishna-sahasranama.json"
+},
+{
+"id": "sahasranama-durga",
+"kn": "ದಕಾರಾದಿ ಶ್ರೀ ದುರ್ಗಾ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/durga-sahasranama.json"
+},
+{
+"id": "sahasranama-subrahmanya",
+"kn": "ಶ್ರೀ ಸುಬ್ರಹ್ಮಣ್ಯ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/subrahmanya-sahasranama.json"
+},
+{
+"id": "sahasranama-vishnu",
+"kn": "ಶ್ರೀವಿಷ್ಣುಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/vishnu-sahasranama.json"
+},
+{
+"id": "sahasranama-rama",
+"kn": "ಶ್ರೀರಾಮಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/rama-sahasranama.json"
+},
+{
+"id": "sahasranama-lalita",
+"kn": "ಶ್ರೀಲಲಿತಾಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/lalita-sahasranama.json"
+},
+{
+"id": "sahasranama-ganapati",
+"kn": "ಗಕಾರಾದಿ ಶ್ರೀಗಣಪತಿ ಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/ganapati-sahasranama.json"
+},
+{
+"id": "sahasranama-shiva",
+"kn": "ಶ್ರೀ ಶಿವ ಸಹಸ್ರನಾಮ ಸ್ತೋತ್ರಮ್",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/shiva-sahasranama.json"
+},
+{
+"id": "sahasranama-mahalakshmi",
+"kn": "ಶ್ರೀಮಹಾಲಕ್ಷ್ಮೀಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/mahalakshmi-sahasranama.json"
+},
+{
+"id": "sahasranama-hanuman",
+"kn": "ಶ್ರೀಹನುಮತ್ಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂ ಮತ್ತು ನಾಮಾವಳಿ",
+"deity": "sahasranama",
+"type": "s",
+"file": "sahasranama/shlokagalu/hanuman-sahasranama.json"
+},
+{
+"id": "np-vishnu-stuti",
+"kn": "ಶ್ರೀವಿಷ್ಣುಸ್ತುತಿಃ",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/vishnu-stuti.json"
+},
+{
+"id": "np-venkatesha-stotra",
+"kn": "ಶ್ರೀವೇಂಕಟೇಶಸ್ತೋತ್ರಮ್‌",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/venkatesha-stotra.json"
+},
+{
+"id": "np-krishna-ashtottara",
+"kn": "ಶ್ರೀ ಕೃಷ್ಣಾಷ್ಟೋತ್ತರ ಸ್ತೋತ್ರಂ",
+"deity": "krishna",
+"type": "s",
+"file": "krishna/shlokagalu/krishna-ashtottara.json"
+},
+{
+"id": "np-tulasi-sankeertane",
+"kn": "ತುಳಸಿ ಸಂಕೀರ್ತನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/tulasi-sankeertane.json"
+},
+{
+"id": "np-shiva-stuti",
+"kn": "ಶಿವಸ್ತುತಿಃ",
+"deity": "eshwara",
+"type": "s",
+"file": "eshwara/shlokagalu/shiva-stuti.json"
+},
+{
+"id": "np-rama-raksha",
+"kn": "ಧ್ಯಾನಮ್‌",
+"deity": "rama",
+"type": "s",
+"file": "rama/shlokagalu/rama-raksha.json"
+},
+{
+"id": "np-raghavendra-stotra",
+"kn": "ಶ್ರೀಗುರುರಾಘವೇಂದ್ರಸ್ತೋತ್ರಮ್‌",
+"deity": "raghavendra",
+"type": "s",
+"file": "raghavendra/shlokagalu/raghavendra-stotra.json"
+},
+{
+"id": "np-narasimha-stuti",
+"kn": "ನರಸಿಂಹ ಸ್ತುತಿ",
+"deity": "vishnu",
+"type": "s",
+"file": "vishnu/shlokagalu/narasimha-stuti.json"
+},
+{
+"id": "np-mangalashtaka-udupi",
+"kn": "ಮಂಗಲಾಷ್ಟಕಮ್‌",
+"deity": "mangalam",
+"type": "s",
+"file": "mangalam/shlokagalu/mangalashtaka-udupi.json"
+},
+{
+"id": "np-lakshmi-shobane",
+"kn": "ಲಕ್ಷ್ಮೀ ಶೋಭಾನೆ ಹಾಡು",
+"deity": "lakshmi",
+"type": "b",
+"file": "lakshmi/bhakthigeethegalu/lakshmi-shobane.json"
+},
+{
+"id": "np-lakshmi-ashtottara",
+"kn": "ಶ್ರೀ ಲಕ್ಷ್ಮೀ ಅಷ್ಟೋತ್ತರಶತನಾಮ ಸ್ತೋತ್ರಂ",
+"deity": "lakshmi",
+"type": "s",
+"file": "lakshmi/shlokagalu/lakshmi-ashtottara.json"
+},
+{
+"id": "np-aditya-hridaya",
+"kn": "ಆದಿತ್ಯ ಹೃದಯಂ",
+"deity": "navagraha",
+"type": "s",
+"file": "navagraha/shlokagalu/aditya-hridaya.json"
+},
+{
+"id": "np-navagraha-stotra",
+"kn": "ನವಗ್ರಹ ಸ್ತೋತ್ರಂ",
+"deity": "navagraha",
+"type": "s",
+"file": "navagraha/shlokagalu/navagraha-stotra.json"
+},
+{
+"id": "np-navagraha-kavacha",
+"kn": "ನವಗ್ರಹ ಕವಚಗಳು",
+"deity": "navagraha",
+"type": "s",
+"file": "navagraha/shlokagalu/navagraha-kavacha.json"
+},
+{
+"id": "np-mahadeva-baro",
+"kn": "ದೇವಾ ಮಾದೇವ ಬಾರೋ",
+"deity": "eshwara",
+"type": "b",
+"file": "eshwara/bhakthigeethegalu/mahadeva-baro.json"
+},
+{
+"id": "np-kirtane-01",
+"kn": "ಬುದ್ಧಿ ಪೇಳಬಾರದೇನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-01.json"
+},
+{
+"id": "np-kirtane-02",
+"kn": "ಬಾರೋ ಕೃಷ್ಣಯ್ಯಾ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-02.json"
+},
+{
+"id": "np-kirtane-03",
+"kn": "ನನ್ನಿಂದ ನಾನೇ ಜನಿಸಿ ಬಂದೆನೆ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-03.json"
+},
+{
+"id": "np-kirtane-04",
+"kn": "ಅಕ್ಕಾ ನಂದಗೋಪನ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-04.json"
+},
+{
+"id": "np-kirtane-05",
+"kn": "ಅಮ್ಮ ನಿಮ್ಮ ಮನೆಗಳಲ್ಲಿ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-05.json"
+},
+{
+"id": "np-kirtane-06",
+"kn": "ಬಾರೇ ಗೋಪಮ್ಮ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-06.json"
+},
+{
+"id": "np-kirtane-07",
+"kn": "ಎಂಥಾ ಪುಣ್ಯವೇ ಗೋಪೀ",
+"deity": "krishna",
+"type": "b",
+"file": "krishna/bhakthigeethegalu/kirtane-07.json"
+}
+]
+}
